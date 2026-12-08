@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-50: #f2f5fa;
+  --color-navy-100: #e1e8f3;
+  --color-navy-200: #c3d0e5;
+  --color-navy-600: #2b4170;
+  --color-navy-700: #213458;
+  --color-navy-800: #1a2a47;
+  --color-navy-900: #121e34;
+  --color-safety-50: #fff4ec;
+  --color-safety-100: #ffe3cf;
+  --color-safety-500: #f26b1d;
+  --color-safety-600: #d95812;
+  --color-safety-700: #b4460d;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-800 antialiased;
+}
+
+/* A thin hazard stripe used as a section divider. */
+.hazard {
+  background-image: repeating-linear-gradient(-45deg, var(--color-safety-500) 0 14px, var(--color-navy-900) 14px 28px);
+}

@@ -1,0 +1,3600 @@
+[
+  {
+    "slug": "industrial-uniform",
+    "name": "Industrial Uniforms",
+    "description": "Boiler suits, coveralls and pant-shirt sets for refineries, plants, oil & gas and housekeeping teams.",
+    "products": [
+      {
+        "name": "Orange Cotton Boiler Suit",
+        "price": 485,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Color",
+            "Orange"
+          ],
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Sleeves Type",
+            "Full Sleeves"
+          ],
+          [
+            "Usage/Application",
+            "Industrial"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Size",
+            "M-4XL"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Type",
+            "Classic"
+          ]
+        ],
+        "features": [
+          "Two-way front zipper with storm flap",
+          "Storm flap with velcro/button closure",
+          "No. of pockets : 6",
+          "Colours: Navy Blue, Orange",
+          "Comfort flexible waistband",
+          "Multiple utility pockets",
+          "One inch wide grey reflector on sleeves, knees and both sides of chest",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "orange-cotton-boiler-suit",
+        "images": [
+          "/images/products/orange-cotton-boiler-suit-1.webp",
+          "/images/products/orange-cotton-boiler-suit-2.webp",
+          "/images/products/orange-cotton-boiler-suit-3.webp",
+          "/images/products/orange-cotton-boiler-suit-4.webp"
+        ]
+      },
+      {
+        "name": "Indian Oil Uniform",
+        "price": 485,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Sleeves Type",
+            "Full Sleeves"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Color",
+            "Orange"
+          ],
+          [
+            "Usage/Application",
+            "Refinery"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ],
+          [
+            "Type",
+            "Classic"
+          ]
+        ],
+        "features": [
+          "Two-way front zipper with storm flap",
+          "Storm flap with velcro/button closure",
+          "No. of pockets : 6",
+          "Comfort flexible waistband",
+          "One inch wide grey reflector on sleeves, knees and both sides of chest",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "indian-oil-uniform",
+        "images": [
+          "/images/products/indian-oil-uniform-1.webp",
+          "/images/products/indian-oil-uniform-2.webp",
+          "/images/products/indian-oil-uniform-3.webp"
+        ]
+      },
+      {
+        "name": "Coverall dress for workers",
+        "price": 549,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ],
+          [
+            "Type",
+            "Premium"
+          ],
+          [
+            "Sleeves",
+            "Full Sleeve"
+          ]
+        ],
+        "features": [
+          "Two-way front zipper with storm flap",
+          "Storm flap with button closure",
+          "No. Of pockets : 6",
+          "Comfort flexible waistband",
+          "Two inch green and grey reflector on sleeves, knees and both sides of chest",
+          "Multiple utility pockets",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Pen pocket on left sleeve",
+          "Adjustable sleeve cuff with Button closure"
+        ],
+        "slug": "coverall-dress-for-workers",
+        "images": [
+          "/images/products/coverall-dress-for-workers-1.webp",
+          "/images/products/coverall-dress-for-workers-2.webp",
+          "/images/products/coverall-dress-for-workers-3.webp"
+        ]
+      },
+      {
+        "name": "Boiler Suits Manufacturer",
+        "price": 680,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ],
+          [
+            "Usage/Application",
+            "Construction"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ]
+        ],
+        "features": [
+          "Two-way front zipper with storm flap",
+          "Storm flap with button closure",
+          "No. of pockets : 6",
+          "Comfort flexible waistband",
+          "Two inch wide green and grey reflector on sleeves, knees and both sides of chest",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "Two secure back pockets with flaps and velcro closure",
+          "Two large lower-front pockets",
+          "Two secure side pockets with flaps and velcro closure",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "boiler-suits-manufacturer",
+        "images": [
+          "/images/products/boiler-suits-manufacturer-1.webp",
+          "/images/products/boiler-suits-manufacturer-2.webp",
+          "/images/products/boiler-suits-manufacturer-3.webp"
+        ]
+      },
+      {
+        "name": "Blended Polyester Cotton Deluxe Coverall Dangri with Grey Reflective Tape",
+        "price": 390,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Material",
+            "Blended Polyester Cotton"
+          ],
+          [
+            "Pattern",
+            "Plain"
+          ],
+          [
+            "Protection Area",
+            "Full body"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Usage/Application",
+            "Oil and gas industry"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Zip Type",
+            "Two way zipper"
+          ],
+          [
+            "Full Sleeves",
+            "Yes"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ],
+          [
+            "Type",
+            "Deluxe"
+          ]
+        ],
+        "features": [
+          "Two-way front zipper with storm flap",
+          "Storm flap with velcro closure",
+          "No. of pockets : 6",
+          "Comfort flexible waistband",
+          "One inch grey reflector on sleeves, knees and both sides of chest",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Multiple utility pockets",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "blended-polyester-cotton-deluxe-coverall-dangri-with-grey-reflective-tape",
+        "images": [
+          "/images/products/blended-polyester-cotton-deluxe-coverall-dangri-with-grey-reflective-tape-1.webp",
+          "/images/products/blended-polyester-cotton-deluxe-coverall-dangri-with-grey-reflective-tape-2.webp",
+          "/images/products/blended-polyester-cotton-deluxe-coverall-dangri-with-grey-reflective-tape-3.webp"
+        ]
+      },
+      {
+        "name": "Coverall for Oil and Gas industry",
+        "price": 260,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Fabric",
+            "Polyester"
+          ],
+          [
+            "Color",
+            "Navy Blue, Orange, Khaki"
+          ],
+          [
+            "Usage/Application",
+            "Industrial"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Polyester",
+          "Two-way front zipper",
+          "5",
+          "M, L, XL, XXL & XXXL",
+          "One secure chest pocket",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue & others on order",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "coverall-for-oil-and-gas-industry",
+        "images": [
+          "/images/products/coverall-for-oil-and-gas-industry-1.webp",
+          "/images/products/coverall-for-oil-and-gas-industry-2.webp",
+          "/images/products/coverall-for-oil-and-gas-industry-3.webp",
+          "/images/products/coverall-for-oil-and-gas-industry-4.webp"
+        ]
+      },
+      {
+        "name": "Cotton Dangri Suit for men",
+        "price": 485,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Usage/Application",
+            "Industry"
+          ],
+          [
+            "Style",
+            "Workwear"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Color",
+            "Orange, Navy Blue, Khaki, Brown and others on order"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "cotton-dangri-suit-for-men",
+        "images": [
+          "/images/products/cotton-dangri-suit-for-men-1.webp",
+          "/images/products/cotton-dangri-suit-for-men-2.webp",
+          "/images/products/cotton-dangri-suit-for-men-3.webp",
+          "/images/products/cotton-dangri-suit-for-men-4.webp"
+        ]
+      },
+      {
+        "name": "Industrial Coverall for Men",
+        "price": 485,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Sleeves Type",
+            "Full Sleeves"
+          ],
+          [
+            "Pattern",
+            "Reflective"
+          ],
+          [
+            "Usage/Application",
+            "Refinery"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "industrial-coverall-for-men",
+        "images": [
+          "/images/products/industrial-coverall-for-men-1.webp",
+          "/images/products/industrial-coverall-for-men-2.webp",
+          "/images/products/industrial-coverall-for-men-3.webp",
+          "/images/products/industrial-coverall-for-men-4.webp"
+        ]
+      },
+      {
+        "name": "Orange Coverall suit cleaning",
+        "price": 485,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Usage/Application",
+            "Industrial"
+          ],
+          [
+            "Material",
+            "100% Cotton feel drill weave fabric"
+          ],
+          [
+            "Color",
+            "All colors available"
+          ],
+          [
+            "Pattern",
+            "Plain"
+          ],
+          [
+            "Protection Area",
+            "Full body"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "orange-coverall-suit-cleaning",
+        "images": [
+          "/images/products/orange-coverall-suit-cleaning-1.webp",
+          "/images/products/orange-coverall-suit-cleaning-2.webp",
+          "/images/products/orange-coverall-suit-cleaning-3.webp",
+          "/images/products/orange-coverall-suit-cleaning-4.webp"
+        ]
+      },
+      {
+        "name": "Pant Shirt Boiler Suit Manufacturer",
+        "price": 650,
+        "unit": "Piece",
+        "moq": "10 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Coveralls"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Usage/Application",
+            "Safety"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Brand",
+            "Safe Guard Workwear SG"
+          ]
+        ],
+        "features": [
+          "Blended Cotton Buttons on Shirt",
+          "One-way front zipper with flap on pant",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pocket with flap and velcro closure",
+          "One secure back pocket",
+          "Two large pant slide pockets",
+          "Navy Blue & others on order",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "2\" Fluorescent reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve",
+          "Comfort pants with double hook closure and elastic band"
+        ],
+        "slug": "pant-shirt-boiler-suit-manufacturer",
+        "images": [
+          "/images/products/pant-shirt-boiler-suit-manufacturer-1.webp",
+          "/images/products/pant-shirt-boiler-suit-manufacturer-2.webp",
+          "/images/products/pant-shirt-boiler-suit-manufacturer-3.webp",
+          "/images/products/pant-shirt-boiler-suit-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "HPCL HINDUSTAN PETROLEUM BOILER SUIT MANUFACTURER",
+        "price": 649,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Coveralls"
+          ],
+          [
+            "Usage/Application",
+            "Workwear"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Brand",
+            "Safe Guard Workwear SG"
+          ],
+          [
+            "Color",
+            "Orange"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "hpcl-hindustan-petroleum-boiler-suit-manufacturer",
+        "images": [
+          "/images/products/hpcl-hindustan-petroleum-boiler-suit-manufacturer-1.webp",
+          "/images/products/hpcl-hindustan-petroleum-boiler-suit-manufacturer-2.webp",
+          "/images/products/hpcl-hindustan-petroleum-boiler-suit-manufacturer-3.webp",
+          "/images/products/hpcl-hindustan-petroleum-boiler-suit-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "HPCL BPCL IOCL COVERALL DANGRI SUIT MANUFACTURER",
+        "price": 485,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ],
+          [
+            "Usage/Application",
+            "Workwear"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Brand",
+            "Safe Guard Workwear SG"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "hpcl-bpcl-iocl-coverall-dangri-suit-manufacturer",
+        "images": [
+          "/images/products/hpcl-bpcl-iocl-coverall-dangri-suit-manufacturer-1.webp",
+          "/images/products/hpcl-bpcl-iocl-coverall-dangri-suit-manufacturer-2.webp",
+          "/images/products/hpcl-bpcl-iocl-coverall-dangri-suit-manufacturer-3.webp",
+          "/images/products/hpcl-bpcl-iocl-coverall-dangri-suit-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "Two Piece Coverall Boiler Suit",
+        "price": 699,
+        "unit": "Piece",
+        "moq": "50 Piece",
+        "specs": [
+          [
+            "Usage/Application",
+            "Workwear"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Aluminised",
+            "No"
+          ],
+          [
+            "Size",
+            "Free Size"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Brand",
+            "Safeguard Workwear SG"
+          ],
+          [
+            "Neck Shape",
+            "Collar"
+          ],
+          [
+            "Sleeves",
+            "With Cuff"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ],
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ]
+        ],
+        "features": [
+          "Blended cotton",
+          "Shirt with zipper enclosed via buttoned flap... Could be customised",
+          "No. of pockets- 5",
+          "M, L, XL, XXL & XXXL",
+          "Two pocket on shirt",
+          "One secure back pocket",
+          "Two large slide pant pockets",
+          "Royal Blue, Sky Blue, Navy Blue & others on order",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "50 mm retro-reflective tape on sleeves, knees and double tape on chest",
+          "Pen Pocket on left sleeve",
+          "Comfort pants with double hook closure and elastic on back"
+        ],
+        "slug": "two-piece-coverall-boiler-suit",
+        "images": [
+          "/images/products/two-piece-coverall-boiler-suit-1.webp",
+          "/images/products/two-piece-coverall-boiler-suit-2.webp",
+          "/images/products/two-piece-coverall-boiler-suit-3.webp",
+          "/images/products/two-piece-coverall-boiler-suit-4.webp"
+        ]
+      },
+      {
+        "name": "Yellow IOCL Indian Oil Housekeeping Pant Shirt Boiler Suit Manufacturer",
+        "price": 850,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Coveralls"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Size",
+            "Free Size"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Brand",
+            "SAFEGUARD WORKWEAR SG"
+          ],
+          [
+            "Neck Shape",
+            "COLLAR"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Cloth Drill Cotton",
+          "Closure Button Closure",
+          "No. Of pockets 6",
+          "Size M, L, XL, XXL & XXXL",
+          "Chest Pocket Two secure chest pocket with flap and velcro closure",
+          "Back Pocket One secure back pocket",
+          "Pant Pockets Two large pant pockets",
+          "Colours Yellow & others on order",
+          "Cuff Adjustable sleeve cuff with Button closure",
+          "Pockets Multiple utility pockets",
+          "Reflector 50 MM Retro-Reflective tape on shoulders",
+          "Pen Pocket Pen Pocket on left sleeve"
+        ],
+        "slug": "yellow-iocl-indian-oil-housekeeping-pant-shirt-boiler-suit-manufacturer",
+        "images": [
+          "/images/products/yellow-iocl-indian-oil-housekeeping-pant-shirt-boiler-suit-manufacturer-1.webp",
+          "/images/products/yellow-iocl-indian-oil-housekeeping-pant-shirt-boiler-suit-manufacturer-2.webp",
+          "/images/products/yellow-iocl-indian-oil-housekeeping-pant-shirt-boiler-suit-manufacturer-3.webp",
+          "/images/products/yellow-iocl-indian-oil-housekeeping-pant-shirt-boiler-suit-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "Multicolor Boiler Suits Pant Shirt Manufacturer",
+        "price": 900,
+        "unit": "Piece",
+        "moq": "10 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Pants & Trousers"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Size",
+            "Free Size"
+          ],
+          [
+            "Brand",
+            "SAFEGUARD WORKWEAR SG"
+          ],
+          [
+            "Neck Shape",
+            "COLLAR"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Drill Cotton",
+          "One-way front zipper with storm flap on shirt & One-way front zipper with flap on pant",
+          "Storm Flap with button closure",
+          "No. Of pockets- 6",
+          "S, M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flap and velcro closure",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Navy Blue & others on order",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "25/50 MM Retro-reflective tape on sleeves, knees and chest",
+          "Pen Pocket on left sleeve",
+          "Comfort pants with double hook closure",
+          "Boiler Suit for Men Boiler Suit Orange ONGC Uniform",
+          "Boiler Suit for Marine Industrial Boiler Suit IOCL Uniform",
+          "Boiler Suit for Welding Coverall Boiler Suit 2 piece coverall",
+          "Boiler Suit with Reflective Tape Boiler Suit Men's NDRF Uniform",
+          "Coverall for oil and gas industry Coverall suit"
+        ],
+        "slug": "multicolor-boiler-suits-pant-shirt-manufacturer",
+        "images": [
+          "/images/products/multicolor-boiler-suits-pant-shirt-manufacturer-1.webp",
+          "/images/products/multicolor-boiler-suits-pant-shirt-manufacturer-2.webp",
+          "/images/products/multicolor-boiler-suits-pant-shirt-manufacturer-3.webp",
+          "/images/products/multicolor-boiler-suits-pant-shirt-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "Two Piece Boiler Suit Manufacturer",
+        "price": 850,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Coveralls"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Size",
+            "Free Size"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Brand",
+            "SAFEGUARD WORKWEAR SG"
+          ],
+          [
+            "Neck Shape",
+            "COLLAR"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Blended Cotton",
+          "One-way front zipper with storm flap on shirt & One-way front zipper with flap on pant",
+          "Storm Flap with button closure",
+          "6",
+          "M, L, XL, XXL & XXXL",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Navy Blue & others on order",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "50 MM Fluorescent Reflective tape on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve",
+          "Comfort pants with double hook closure and elastic at back"
+        ],
+        "slug": "two-piece-boiler-suit-manufacturer",
+        "images": [
+          "/images/products/two-piece-boiler-suit-manufacturer-1.webp",
+          "/images/products/two-piece-boiler-suit-manufacturer-2.webp",
+          "/images/products/two-piece-boiler-suit-manufacturer-3.webp",
+          "/images/products/two-piece-boiler-suit-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "Mens Industrial Worker Uniform",
+        "price": 699,
+        "unit": "Set",
+        "moq": "1 Set",
+        "specs": [
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ]
+        ],
+        "features": [
+          "Blended Cotton",
+          "One-way front zipper with storm flap on shirt & One-way front zipper with flap on pant",
+          "Storm Flap with button closure",
+          "6",
+          "M, L, XL, XXL & XXXL",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Navy Blue & others on order",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "2\" Fluorescent and silver reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve",
+          "Comfort pants with double hook closure and elastic on back"
+        ],
+        "slug": "mens-industrial-worker-uniform",
+        "images": [
+          "/images/products/mens-industrial-worker-uniform-1.webp",
+          "/images/products/mens-industrial-worker-uniform-2.webp",
+          "/images/products/mens-industrial-worker-uniform-3.webp",
+          "/images/products/mens-industrial-worker-uniform-4.webp"
+        ]
+      },
+      {
+        "name": "Worker Uniform Pant And Shirt Manufacturer",
+        "price": 850,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Size",
+            "Large"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Pant-Shirt",
+          "Drill/Twill Cotton",
+          "One-way front zipper with storm flap on shirt & One-way front zipper with flap on pant",
+          "Storm Flap with button closure",
+          "8",
+          "M, L, XL, XXL & XXXL",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket, Two hand pockets on Jacket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Navy Blue & others on order",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "50 MM Fluorescent Reflective Tape on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "worker-uniform-pant-and-shirt-manufacturer",
+        "images": [
+          "/images/products/worker-uniform-pant-and-shirt-manufacturer-1.webp",
+          "/images/products/worker-uniform-pant-and-shirt-manufacturer-2.webp",
+          "/images/products/worker-uniform-pant-and-shirt-manufacturer-3.webp",
+          "/images/products/worker-uniform-pant-and-shirt-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "Safai Mitra Suraksha Challenge Uniform",
+        "price": 749,
+        "unit": "Piece",
+        "moq": "20 Piece",
+        "specs": [
+          [
+            "Fabric",
+            "Cotton"
+          ]
+        ],
+        "features": [
+          "Drill Cotton/Polycotton/Polyester",
+          "Flap with button closure",
+          "No. Of pockets - 4",
+          "M, L, XL, XXL & XXXL",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Royal Blue, Navy Blue & Orange",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "25 MM Retro reflective tape on chest, back and knees",
+          "Comfort pants with double hook closure"
+        ],
+        "slug": "safai-mitra-suraksha-challenge-uniform",
+        "images": [
+          "/images/products/safai-mitra-suraksha-challenge-uniform-1.webp",
+          "/images/products/safai-mitra-suraksha-challenge-uniform-2.webp",
+          "/images/products/safai-mitra-suraksha-challenge-uniform-3.webp",
+          "/images/products/safai-mitra-suraksha-challenge-uniform-4.webp"
+        ]
+      },
+      {
+        "name": "Two Piece Boiler Suit",
+        "price": 850,
+        "unit": "Piece",
+        "moq": "10 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Suit Type",
+            "Two Piece"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Gsm",
+            "200 gsm"
+          ],
+          [
+            "Color",
+            "Royal Blue"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Closure Type",
+            "Buttons"
+          ],
+          [
+            "Reflective Tape",
+            "With Reflective"
+          ]
+        ],
+        "features": [
+          "Drill Cotton",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Royal Blue, Navy Blue, Orange & others on order",
+          "Multiple utility pockets",
+          "50 MM Fluorescent-reflective tape on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "two-piece-boiler-suit",
+        "images": [
+          "/images/products/two-piece-boiler-suit-1.webp",
+          "/images/products/two-piece-boiler-suit-2.webp",
+          "/images/products/two-piece-boiler-suit-3.webp",
+          "/images/products/two-piece-boiler-suit-4.webp"
+        ]
+      },
+      {
+        "name": "Industrial Uniforms Manufacturer",
+        "price": 950,
+        "unit": "Piece",
+        "moq": null,
+        "specs": [
+          [
+            "Uniform Set Type",
+            "Shirt And Trouser"
+          ],
+          [
+            "Fabric Blend",
+            "Polyester"
+          ],
+          [
+            "Usage Industry",
+            "Construction, Industrial"
+          ],
+          [
+            "Customization",
+            "With Logo Print"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Color Family",
+            "Orange, Grey, Yellow, Green, Red, Khaki, White, Blue"
+          ],
+          [
+            "Size Range",
+            "XL, 3XL, XXL, M, L"
+          ]
+        ],
+        "features": [
+          "One-way front zipper with storm flap on shirt & One-way front zipper with flap on pant",
+          "Storm flap with button closure",
+          "No. of pockets : 6",
+          "Size : M, L, XL, XXL & XXXL",
+          "Comfort pants with double hook closure",
+          "Two inch fluorescent and silver reflector on sleeves, knees and both sides of chest",
+          "Multiple utility pockets",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Adjustable sleeve cuff with Button closure",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "industrial-uniforms-manufacturer",
+        "images": [
+          "/images/products/industrial-uniforms-manufacturer-1.webp",
+          "/images/products/industrial-uniforms-manufacturer-2.webp",
+          "/images/products/industrial-uniforms-manufacturer-3.webp",
+          "/images/products/industrial-uniforms-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "240 GSM Pure Cotton Boiler Suit",
+        "price": 580,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Suit Type",
+            "Coverall"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Size",
+            "Free Size"
+          ],
+          [
+            "Gsm",
+            "240 gsm"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Closure Type",
+            "Zipper"
+          ],
+          [
+            "Reflective Tape",
+            "With Reflective"
+          ],
+          [
+            "Warranty",
+            "No Warranty"
+          ]
+        ],
+        "features": [
+          "Pure Cotton 240 GSM",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Multiple utility pockets",
+          "25 mm retro reflective tape on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "240-gsm-pure-cotton-boiler-suit",
+        "images": [
+          "/images/products/240-gsm-pure-cotton-boiler-suit-1.webp",
+          "/images/products/240-gsm-pure-cotton-boiler-suit-2.webp",
+          "/images/products/240-gsm-pure-cotton-boiler-suit-3.webp",
+          "/images/products/240-gsm-pure-cotton-boiler-suit-4.webp"
+        ]
+      },
+      {
+        "name": "Polycotton Two Piece Boiler Suit",
+        "price": 550,
+        "unit": "Piece",
+        "moq": "20 Piece",
+        "specs": [
+          [
+            "Material",
+            "Polycotton"
+          ],
+          [
+            "Suit Type",
+            "Two Piece"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Gsm",
+            "220 gsm"
+          ],
+          [
+            "Color",
+            "Orange"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Closure Type",
+            "Buttons"
+          ],
+          [
+            "Reflective Tape",
+            "With Reflective"
+          ],
+          [
+            "Pocket Type",
+            "Multiple Pocket"
+          ]
+        ],
+        "features": [
+          "Blended Polyester Cotton (65:35)",
+          "Flap with button closure",
+          "4 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "One secure chest pocket",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Multiple utility pockets",
+          "50retro reflective tape on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "polycotton-two-piece-boiler-suit",
+        "images": [
+          "/images/products/polycotton-two-piece-boiler-suit-1.webp",
+          "/images/products/polycotton-two-piece-boiler-suit-2.webp",
+          "/images/products/polycotton-two-piece-boiler-suit-3.webp",
+          "/images/products/polycotton-two-piece-boiler-suit-4.webp"
+        ]
+      },
+      {
+        "name": "Grey Boiler Suit",
+        "price": 480,
+        "unit": "Piece",
+        "moq": "30 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Suit Type",
+            "Coverall"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Size",
+            "Free Size"
+          ],
+          [
+            "Gsm",
+            "200 gsm"
+          ],
+          [
+            "Color",
+            "Grey"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Closure Type",
+            "Zipper"
+          ],
+          [
+            "Reflective Tape",
+            "With Reflective"
+          ],
+          [
+            "Warranty",
+            "6 Months"
+          ]
+        ],
+        "features": [
+          "Drill Cotton",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Multiple utility pockets",
+          "25 mm retro reflective tape on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "grey-boiler-suit",
+        "images": [
+          "/images/products/grey-boiler-suit-1.webp",
+          "/images/products/grey-boiler-suit-2.webp",
+          "/images/products/grey-boiler-suit-3.webp",
+          "/images/products/grey-boiler-suit-4.webp"
+        ]
+      },
+      {
+        "name": "Cotton Cargo Pant Shirt",
+        "price": 850,
+        "unit": "Piece",
+        "moq": "20 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Fit",
+            "Relaxed Fit"
+          ],
+          [
+            "Application",
+            "Oil And Gas, Automotive, Painting, Construction, Electrical Work, Welding, General Workwear"
+          ],
+          [
+            "Fabric",
+            "Twill Cotton"
+          ],
+          [
+            "Waist Size",
+            "40, 32, 36, 38, 44, 34, 28, 30, 42"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Colour",
+            "Navy Blue"
+          ],
+          [
+            "Usage",
+            "Workwear"
+          ],
+          [
+            "Pattern",
+            "Reflective"
+          ],
+          [
+            "Pocket Type",
+            "Cargo Pockets"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Length",
+            "Full Length"
+          ],
+          [
+            "GSM",
+            "220 GSM"
+          ],
+          [
+            "Closure Type",
+            "Button and Zip"
+          ],
+          [
+            "Feature",
+            "Reflective Tape, High Visibility, Shrink Resistant, Breathable"
+          ],
+          [
+            "Fabric Weight",
+            "Heavy Weight"
+          ],
+          [
+            "Wash Care",
+            "Machine Wash"
+          ]
+        ],
+        "features": [
+          "Drill Cotton",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Multiple utility pockets",
+          "50 mm retr reflective tape on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "cotton-cargo-pant-shirt",
+        "images": [
+          "/images/products/cotton-cargo-pant-shirt-1.webp",
+          "/images/products/cotton-cargo-pant-shirt-2.webp",
+          "/images/products/cotton-cargo-pant-shirt-3.webp",
+          "/images/products/cotton-cargo-pant-shirt-4.webp"
+        ]
+      },
+      {
+        "name": "Grey Polycotton Worker Uniform with Retro-Reflective Tape and Cargo Pants",
+        "price": 750,
+        "unit": "Piece",
+        "moq": "20 Piece",
+        "specs": [
+          [
+            "Uniform Type",
+            "Shirt and Pant"
+          ],
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Safety Feature",
+            "Reflective Tape"
+          ],
+          [
+            "Usage Industry",
+            "Maintenance, Construction, Manufacturing, Warehouse, Oil Gas, Automobile, Power Plant, Chemical Plant, Engineering, Steel Plant"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Color",
+            "Grey"
+          ],
+          [
+            "GSM",
+            "200 GSM"
+          ],
+          [
+            "Wash Care",
+            "Machine Wash"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "One-way front zipper with storm flap on shirt & One-way front zipper with flap on pant",
+          "Storm flap with button closure",
+          "No. of pockets : 6",
+          "Size : M, L, XL, XXL & XXXL",
+          "Comfort pants with double hook closure",
+          "Two inch fluorescent and silver reflector on sleeves, knees and both sides of chest",
+          "Multiple utility pockets",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Adjustable sleeve cuff with Button closure",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "grey-polycotton-worker-uniform-with-retro-reflective-tape-and-cargo-pants",
+        "images": [
+          "/images/products/grey-polycotton-worker-uniform-with-retro-reflective-tape-and-cargo-pants-1.webp",
+          "/images/products/grey-polycotton-worker-uniform-with-retro-reflective-tape-and-cargo-pants-2.webp",
+          "/images/products/grey-polycotton-worker-uniform-with-retro-reflective-tape-and-cargo-pants-3.webp",
+          "/images/products/grey-polycotton-worker-uniform-with-retro-reflective-tape-and-cargo-pants-4.webp"
+        ]
+      },
+      {
+        "name": "Orange Polyester Boiler Suit with Retro Reflective Tape",
+        "price": 260,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Suit Type",
+            "Coverall"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Gsm",
+            "220 gsm"
+          ],
+          [
+            "Color",
+            "Orange"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Closure Type",
+            "Zipper With Velcro"
+          ],
+          [
+            "Reflective Tape",
+            "With Reflective"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ]
+        ],
+        "features": [
+          "Cloth Polyester Fabric",
+          "Zipper Two-way front zipper with storm flap",
+          "No. Of pockets 4 Pockets",
+          "Size M, L, XL, XXL & XXXL",
+          "Chest Pocket One secure chest pocket",
+          "Back Pocket One secure back pocket",
+          "Pant Pockets Two large lower-front pockets",
+          "Colours Navy Blue, Orange & others on order",
+          "Cuff Adjustable sleeve cuff with Velcro closure",
+          "Pockets Multiple utility pockets",
+          "Reflector 25 MM retro reflective tape on sleeves, knees and both sides of chest",
+          "Pen Pocket Pen Pocket on left sleeve",
+          "Waistband Comfort flexible waistband"
+        ],
+        "slug": "orange-polyester-boiler-suit-with-retro-reflective-tape",
+        "images": [
+          "/images/products/orange-polyester-boiler-suit-with-retro-reflective-tape-1.webp",
+          "/images/products/orange-polyester-boiler-suit-with-retro-reflective-tape-2.webp",
+          "/images/products/orange-polyester-boiler-suit-with-retro-reflective-tape-3.webp",
+          "/images/products/orange-polyester-boiler-suit-with-retro-reflective-tape-4.webp"
+        ]
+      },
+      {
+        "name": "Orange Cotton Two Piece Boiler Suit with Fluorescent Reflective Tape",
+        "price": 900,
+        "unit": "Piece",
+        "moq": "10 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Suit Type",
+            "Two Piece"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Gsm",
+            "220 gsm"
+          ],
+          [
+            "Color",
+            "Orange"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Closure Type",
+            "Zipper With Velcro"
+          ],
+          [
+            "Reflective Tape",
+            "With Reflective"
+          ],
+          [
+            "Pocket Type",
+            "Multiple Pocket"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "One-way front zipper with storm flap on shirt & One-way front zipper with flap on pant",
+          "Storm flap with button closure",
+          "No. of pockets : 6",
+          "Size : M, L, XL, XXL & XXXL",
+          "Comfort pants with double hook closure",
+          "Two inch fluorescent and silver reflector on sleeves, knees and both sides of chest",
+          "Multiple utility pockets",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Adjustable sleeve cuff with Button closure",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "orange-cotton-two-piece-boiler-suit-with-fluorescent-reflective-tape",
+        "images": [
+          "/images/products/orange-cotton-two-piece-boiler-suit-with-fluorescent-reflective-tape-1.webp",
+          "/images/products/orange-cotton-two-piece-boiler-suit-with-fluorescent-reflective-tape-2.webp",
+          "/images/products/orange-cotton-two-piece-boiler-suit-with-fluorescent-reflective-tape-3.webp",
+          "/images/products/orange-cotton-two-piece-boiler-suit-with-fluorescent-reflective-tape-4.webp"
+        ]
+      },
+      {
+        "name": "Navy Blue Cotton Boiler Suit with Cargo Pockets and Retro Reflective Tape",
+        "price": 550,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Material",
+            "Twill Cotton"
+          ],
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ],
+          [
+            "Suit Type",
+            "Coverall"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Gsm",
+            "220 gsm"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Closure Type",
+            "Zipper With Velcro"
+          ],
+          [
+            "Reflective Tape",
+            "With Reflective"
+          ],
+          [
+            "Pocket Type",
+            "Multiple Pocket"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Cloth 100% Cotton feel drill weave fabric (80:20) 210 GSM",
+          "Zipper Two-way front zipper with storm flap",
+          "Flap Storm Flap with velcro/button closure",
+          "No. Of pockets 6 Pockets",
+          "Size M, L, XL, XXL & XXXL",
+          "Chest Pocket Two secure chest pockets with flaps and velcro closure",
+          "Back Pocket One secure back pocket",
+          "Pant Pockets Two large lower-front pockets",
+          "Colours Navy Blue, Orange & others on order",
+          "Cuff Adjustable sleeve cuff with Velcro closure",
+          "Pockets Multiple utility pockets",
+          "Reflector 25 MM retro reflective tape on sleeves, knees and both sides of chest",
+          "Pen Pocket Pen Pocket on left sleeve",
+          "Waistband Comfort flexible waistband"
+        ],
+        "slug": "navy-blue-cotton-boiler-suit-with-cargo-pockets-and-retro-reflective-tape",
+        "images": [
+          "/images/products/navy-blue-cotton-boiler-suit-with-cargo-pockets-and-retro-reflective-tape-1.webp",
+          "/images/products/navy-blue-cotton-boiler-suit-with-cargo-pockets-and-retro-reflective-tape-2.webp",
+          "/images/products/navy-blue-cotton-boiler-suit-with-cargo-pockets-and-retro-reflective-tape-3.webp",
+          "/images/products/navy-blue-cotton-boiler-suit-with-cargo-pockets-and-retro-reflective-tape-4.webp"
+        ]
+      },
+      {
+        "name": "Two Piece Boiler Suit",
+        "price": 725,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Coveralls"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Usage/Application",
+            "Workwear"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safe Guard Workwear SG"
+          ]
+        ],
+        "features": [
+          "Blended cotton",
+          "One-way front zipper with storm flap on shirt & One-way front zipper with flap on pant",
+          "Storm Flap with button closure",
+          "No. of pockets- 8",
+          "M, L, XL, XXL & XXXL",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket, two slide pockets on shirt",
+          "One secure back pocket",
+          "Two large slide pant pockets",
+          "Navy Blue & others on order",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "2\" Fluorescent & Grey reflector on sleeves, knees and shoulders",
+          "Pen Pocket on left sleeve",
+          "Comfort pants with double hook closure and elastic on back"
+        ],
+        "slug": "two-piece-boiler-suit-2",
+        "images": [
+          "/images/products/two-piece-boiler-suit-2-1.webp",
+          "/images/products/two-piece-boiler-suit-2-2.webp",
+          "/images/products/two-piece-boiler-suit-2-3.webp",
+          "/images/products/two-piece-boiler-suit-2-4.webp"
+        ]
+      },
+      {
+        "name": "IOCL BOILER SUIT MANUFACTURER",
+        "price": 680,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Usage/Application",
+            "Construction"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ],
+          [
+            "Color",
+            "Navy Blue, Orange, Khaki or any cutom color on order"
+          ],
+          [
+            "Material",
+            "Blended Cotton"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ],
+          [
+            "Type",
+            "Officers"
+          ]
+        ],
+        "features": [
+          "Two-way front zipper with storm flap",
+          "Storm flap with button closure",
+          "No. of pockets : 9",
+          "Comfort flexible waistband",
+          "Two inch green and grey reflector on sleeves, knees and both sides of chest",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "Two secure back pockets with flaps and velcro closure",
+          "Two large lower-front pockets",
+          "Two secure side pockets with flaps and velcro closure",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "iocl-boiler-suit-manufacturer",
+        "images": [
+          "/images/products/iocl-boiler-suit-manufacturer-1.webp",
+          "/images/products/iocl-boiler-suit-manufacturer-2.webp",
+          "/images/products/iocl-boiler-suit-manufacturer-3.webp",
+          "/images/products/iocl-boiler-suit-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "Safaimitra Uniform",
+        "price": 699,
+        "unit": "Piece",
+        "moq": "20 Piece",
+        "specs": [
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Size",
+            "Medium"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Drill Cotton/Polycotton/Polyester",
+          "Flap with button closure",
+          "No. Of pockets - 4",
+          "M, L, XL, XXL & XXXL",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Royal Blue, Navy Blue & Orange",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "25 MM Retro reflective tape on chest, back and knees",
+          "Comfort pants with double hook closure"
+        ],
+        "slug": "safaimitra-uniform",
+        "images": [
+          "/images/products/safaimitra-uniform-1.webp",
+          "/images/products/safaimitra-uniform-2.webp",
+          "/images/products/safaimitra-uniform-3.webp",
+          "/images/products/safaimitra-uniform-4.webp"
+        ]
+      },
+      {
+        "name": "Vedanta Uniforms",
+        "price": 950,
+        "unit": "Piece",
+        "moq": "30 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Uniform Set"
+          ],
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Pattern",
+            "Reflective"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Color",
+            "Green, Blue, Red, Grey, Black, White, Navy Blue, Yellow"
+          ],
+          [
+            "Customization",
+            "Logo Embroidery"
+          ]
+        ],
+        "features": [
+          "Drill Cotton Shirt",
+          "Jeans fabric Pant",
+          "Flap with Buttom closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "Two secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange, Yellow, Red & others on order",
+          "Multiple utility pockets",
+          "50 MM Retro reflective tape on sleeves and chest",
+          "Pen Pocket on left sleeve",
+          "Vedanta Plant Uniform"
+        ],
+        "slug": "vedanta-uniforms",
+        "images": [
+          "/images/products/vedanta-uniforms-1.webp",
+          "/images/products/vedanta-uniforms-2.webp",
+          "/images/products/vedanta-uniforms-3.webp",
+          "/images/products/vedanta-uniforms-4.webp"
+        ]
+      },
+      {
+        "name": "Navy Boiler suit for Marine",
+        "price": 390,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Fabric",
+            "Polyester"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Type",
+            "Polycotton"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Blended Polyester Cotton (60:40)",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro closure",
+          "No. of Pockets- 6",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange, Khaki, Red & others on order",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "navy-boiler-suit-for-marine",
+        "images": [
+          "/images/products/navy-boiler-suit-for-marine-1.webp",
+          "/images/products/navy-boiler-suit-for-marine-2.webp"
+        ]
+      },
+      {
+        "name": "Housekeeping Uniform",
+        "price": 1050,
+        "unit": "Piece",
+        "moq": null,
+        "specs": [
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [],
+        "slug": "housekeeping-uniform",
+        "images": [
+          "/images/products/housekeeping-uniform-1.webp",
+          "/images/products/housekeeping-uniform-2.webp",
+          "/images/products/housekeeping-uniform-3.webp",
+          "/images/products/housekeeping-uniform-4.webp"
+        ]
+      },
+      {
+        "name": "Winter Boiler Suit Jacket",
+        "price": 825,
+        "unit": "Piece",
+        "moq": "20 Piece",
+        "specs": [
+          [
+            "Fabric",
+            "Woolen"
+          ],
+          [
+            "Pattern",
+            "Plain"
+          ],
+          [
+            "Style",
+            "Puffer"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Sleeves Type",
+            "Full Sleeve"
+          ],
+          [
+            "Fit Type",
+            "Relaxed Fit"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Number Of Pockets",
+            "3"
+          ],
+          [
+            "Closure",
+            "Zip"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Fluorescent reflective tape on arms shoulders and across chest",
+          "3 Big Flap PocketsVelcro closure Cuffs",
+          "High quality zipper",
+          "Zip closure upto neck for protection against lower temperatures",
+          "Pant available on extra cost",
+          "Customisation at extra cost",
+          "Hoodie available at extra cost"
+        ],
+        "slug": "winter-boiler-suit-jacket",
+        "images": [
+          "/images/products/winter-boiler-suit-jacket-1.webp",
+          "/images/products/winter-boiler-suit-jacket-2.webp",
+          "/images/products/winter-boiler-suit-jacket-3.webp",
+          "/images/products/winter-boiler-suit-jacket-4.webp"
+        ]
+      },
+      {
+        "name": "Khaki Indian Oil Driver Pant Shirt Uniform Manufacturer",
+        "price": 850,
+        "unit": "Set",
+        "moq": "1 Set",
+        "specs": [
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Driver Type",
+            "Truck Driver Uniform"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Cloth Drill Cotton",
+          "Closure Button Closure",
+          "No. Of pockets 4",
+          "Size S, M, L, XL, XXL & XXXL",
+          "Chest Pocket One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "Back Pocket One secure back pocket",
+          "Pant Pockets Two large pant pockets",
+          "Colours Khaki & others on order",
+          "Cuff Adjustable sleeve cuff with Button closure",
+          "Pockets Multiple utility pockets",
+          "Reflector 50 MM Retro-Reflective Tape on sleeves, knees and both sides of chest",
+          "Waistband Comfort pants with double hook closure"
+        ],
+        "slug": "khaki-indian-oil-driver-pant-shirt-uniform-manufacturer",
+        "images": [
+          "/images/products/khaki-indian-oil-driver-pant-shirt-uniform-manufacturer-1.webp",
+          "/images/products/khaki-indian-oil-driver-pant-shirt-uniform-manufacturer-2.webp",
+          "/images/products/khaki-indian-oil-driver-pant-shirt-uniform-manufacturer-3.webp",
+          "/images/products/khaki-indian-oil-driver-pant-shirt-uniform-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "NHAI Uniform / Toll Collector / Toll Plaza Uniforms / Toll Staff",
+        "price": 695,
+        "unit": "Set",
+        "moq": "30 Set",
+        "specs": [
+          [
+            "Staff Category",
+            "NHAI Toll"
+          ],
+          [
+            "Uniform Type",
+            "Shirt and Pant"
+          ],
+          [
+            "Fabric",
+            "Poly Cotton"
+          ],
+          [
+            "Industry",
+            "Toll Staff"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Pattern",
+            "Plain"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Fit",
+            "Comfort Fit"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "With Logo",
+            "Embroidered Logo"
+          ]
+        ],
+        "features": [],
+        "slug": "nhai-uniform-toll-collector-toll-plaza-uniforms-toll-staff",
+        "images": [
+          "/images/products/nhai-uniform-toll-collector-toll-plaza-uniforms-toll-staff-1.webp",
+          "/images/products/nhai-uniform-toll-collector-toll-plaza-uniforms-toll-staff-2.webp",
+          "/images/products/nhai-uniform-toll-collector-toll-plaza-uniforms-toll-staff-3.webp",
+          "/images/products/nhai-uniform-toll-collector-toll-plaza-uniforms-toll-staff-4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "safety-dangri-suit",
+    "name": "Safety Dangri Suits",
+    "description": "One-piece dangri (dungaree) boiler suits with reflective tape in cotton and poly-cotton.",
+    "products": [
+      {
+        "name": "Boiler Suit Men's",
+        "price": 485,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Coveralls"
+          ],
+          [
+            "Usage/Application",
+            "Industrial"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "boiler-suit-men-s",
+        "images": [
+          "/images/products/boiler-suit-men-s-1.webp",
+          "/images/products/boiler-suit-men-s-2.webp",
+          "/images/products/boiler-suit-men-s-3.webp",
+          "/images/products/boiler-suit-men-s-4.webp"
+        ]
+      },
+      {
+        "name": "Coverall Boiler Suit",
+        "price": 390,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Usage/Application",
+            "Industrial"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ],
+          [
+            "I Deal In",
+            "New Only"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ],
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ]
+        ],
+        "features": [
+          "Blended Polyester Cotton (60:40)",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "coverall-boiler-suit",
+        "images": [
+          "/images/products/coverall-boiler-suit-1.webp",
+          "/images/products/coverall-boiler-suit-2.webp",
+          "/images/products/coverall-boiler-suit-3.webp",
+          "/images/products/coverall-boiler-suit-4.webp"
+        ]
+      },
+      {
+        "name": "Khaki Indian Oil Dangri Boiler Suit Uniform Manufacturer",
+        "price": 485,
+        "unit": "Piece",
+        "moq": null,
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ],
+          [
+            "Usage/Application",
+            "Industrial"
+          ],
+          [
+            "Color",
+            "Khaki"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Khaki, Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve",
+          "Comfort flexible waistband"
+        ],
+        "slug": "khaki-indian-oil-dangri-boiler-suit-uniform-manufacturer",
+        "images": [
+          "/images/products/khaki-indian-oil-dangri-boiler-suit-uniform-manufacturer-1.webp",
+          "/images/products/khaki-indian-oil-dangri-boiler-suit-uniform-manufacturer-2.webp",
+          "/images/products/khaki-indian-oil-dangri-boiler-suit-uniform-manufacturer-3.webp",
+          "/images/products/khaki-indian-oil-dangri-boiler-suit-uniform-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "Industrial Boiler Suit",
+        "price": 390,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Usage/Application",
+            "Office"
+          ],
+          [
+            "Type",
+            "Polycotton"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Blended Polyester Cotton (60:40)",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "industrial-boiler-suit",
+        "images": [
+          "/images/products/industrial-boiler-suit-1.webp",
+          "/images/products/industrial-boiler-suit-2.webp",
+          "/images/products/industrial-boiler-suit-3.webp",
+          "/images/products/industrial-boiler-suit-4.webp"
+        ]
+      },
+      {
+        "name": "White Boiler Suit",
+        "price": 495,
+        "unit": "Piece",
+        "moq": "50 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Size",
+            "Free Size"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "White, Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Silver reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve",
+          "Comfort flexible waistband"
+        ],
+        "slug": "white-boiler-suit",
+        "images": [
+          "/images/products/white-boiler-suit-1.webp",
+          "/images/products/white-boiler-suit-2.webp",
+          "/images/products/white-boiler-suit-3.webp",
+          "/images/products/white-boiler-suit-4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "safety-suit",
+    "name": "Safety Suits",
+    "description": "Two-piece and one-piece safety suits with reflective tape for welding and site work.",
+    "products": [
+      {
+        "name": "2 Piece Coverall Boiler Suit Pant Shirt Manufacturer",
+        "price": 949,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Usage/Application",
+            "Industrial"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Number Of Layers",
+            "single"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "One-way front zipper with storm flap on shirt & One-way front zipper with flap on pant",
+          "Storm flap with button closure",
+          "No. of pockets : 6",
+          "Size : M, L, XL, XXL & XXXL",
+          "Comfort pants with double hook closure",
+          "Two inch fluorescent and silver reflector on sleeves, knees and both sides of chest",
+          "Multiple utility pockets",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Adjustable sleeve cuff with Button closure",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "2-piece-coverall-boiler-suit-pant-shirt-manufacturer",
+        "images": [
+          "/images/products/2-piece-coverall-boiler-suit-pant-shirt-manufacturer-1.webp",
+          "/images/products/2-piece-coverall-boiler-suit-pant-shirt-manufacturer-2.webp",
+          "/images/products/2-piece-coverall-boiler-suit-pant-shirt-manufacturer-3.webp",
+          "/images/products/2-piece-coverall-boiler-suit-pant-shirt-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "Boiler Suit With Reflective Tape",
+        "price": 390,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Coveralls"
+          ],
+          [
+            "Usage/Application",
+            "Construction"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ],
+          [
+            "Type",
+            "Deluxe"
+          ],
+          [
+            "Size",
+            "M-3XL"
+          ]
+        ],
+        "features": [
+          "Two-way front zipper with storm flap",
+          "Storm flap with velcro closure",
+          "6 pockets",
+          "Comfort flexible waistband",
+          "1 inch grey reflector on sleeves, knees and both sides of chest",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Multiple utility pockets",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "boiler-suit-with-reflective-tape",
+        "images": [
+          "/images/products/boiler-suit-with-reflective-tape-1.webp",
+          "/images/products/boiler-suit-with-reflective-tape-2.webp",
+          "/images/products/boiler-suit-with-reflective-tape-3.webp",
+          "/images/products/boiler-suit-with-reflective-tape-4.webp"
+        ]
+      },
+      {
+        "name": "Boiler Suit with Reflective Tape for welding",
+        "price": 260,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ],
+          [
+            "Fabric",
+            "Polycotton"
+          ],
+          [
+            "Usage/Application",
+            "Construction"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Pattern",
+            "Plain"
+          ],
+          [
+            "Material",
+            "Blended Polyester Cotton"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Type",
+            "Basic Coverall"
+          ]
+        ],
+        "features": [
+          "Two-way front zipper",
+          "Colours: Navy Blue; others on order",
+          "5 pockets",
+          "Sizes : M, L, XL, XXL & XXXL",
+          "Comfort flexible waistband",
+          "One inch grey reflector on sleeves, knees and both sides of chest",
+          "Multiple utility pockets",
+          "One secure chest pocket",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "boiler-suit-with-reflective-tape-for-welding",
+        "images": [
+          "/images/products/boiler-suit-with-reflective-tape-for-welding-1.webp",
+          "/images/products/boiler-suit-with-reflective-tape-for-welding-2.webp",
+          "/images/products/boiler-suit-with-reflective-tape-for-welding-3.webp",
+          "/images/products/boiler-suit-with-reflective-tape-for-welding-4.webp"
+        ]
+      },
+      {
+        "name": "Safaimitra Suraksha Challenge Uniforms",
+        "price": 699,
+        "unit": "Piece",
+        "moq": "20 Piece",
+        "specs": [
+          [
+            "Uniform Type",
+            "Shirt and Pant"
+          ],
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Safety Feature",
+            "Reflective Tape"
+          ],
+          [
+            "GSM",
+            "220 GSM"
+          ],
+          [
+            "Usage Industry",
+            "Maintenance, Manufacturing, Oil Gas, Steel Plant, Warehouse, Power Plant, Engineering, Construction"
+          ],
+          [
+            "Sleeve Type",
+            "Roll Up Sleeve"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Closure Type",
+            "Button"
+          ],
+          [
+            "Wash Care",
+            "Machine Wash"
+          ]
+        ],
+        "features": [
+          "Drill Cotton/Polycotton/Polyester",
+          "Flap with button closure",
+          "No. Of pockets - 4",
+          "M, L, XL, XXL & XXXL",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Royal Blue, Navy Blue & Orange",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "25 MM Retro reflective tape on chest, back and knees",
+          "Comfort pants with double hook closure"
+        ],
+        "slug": "safaimitra-suraksha-challenge-uniforms",
+        "images": [
+          "/images/products/safaimitra-suraksha-challenge-uniforms-1.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "safety-uniform",
+    "name": "Safety Uniforms",
+    "description": "Corporate safety uniforms, utility shirt-trouser sets, fireman suits and jackets.",
+    "products": [
+      {
+        "name": "BPCL BHARAT PETROLEUM BOILER SUIT MANUFACTURER",
+        "price": 485,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ],
+          [
+            "Usage/Application",
+            "Safety"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Brand",
+            "Safe Guard Workwear SG"
+          ],
+          [
+            "Color",
+            "Blue"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "bpcl-bharat-petroleum-boiler-suit-manufacturer",
+        "images": [
+          "/images/products/bpcl-bharat-petroleum-boiler-suit-manufacturer-1.webp",
+          "/images/products/bpcl-bharat-petroleum-boiler-suit-manufacturer-2.webp",
+          "/images/products/bpcl-bharat-petroleum-boiler-suit-manufacturer-3.webp",
+          "/images/products/bpcl-bharat-petroleum-boiler-suit-manufacturer-4.webp"
+        ]
+      },
+      {
+        "name": "Utility Uniform (Shirt & Trouser)",
+        "price": 699,
+        "unit": "Set",
+        "moq": "1 Set",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Size",
+            "P"
+          ],
+          [
+            "Product Type",
+            "Industrial Uniform"
+          ],
+          [
+            "Color",
+            "Blue"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Blended cotton",
+          "Buttons on shirt... Could be customised",
+          "No. of pockets- 5",
+          "M, L, XL, XXL & XXXL",
+          "One pocket on shirt",
+          "One secure back pocket",
+          "Two large slide pant pockets",
+          "Sky Blue, Navy Blue & others on order",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "1\" Grey reflective tape on sleeves, knees and double tape on chest",
+          "Pen Pocket on left sleeve",
+          "Comfort pants with double hook closure and elastic on back"
+        ],
+        "slug": "utility-uniform-shirt-trouser",
+        "images": [
+          "/images/products/utility-uniform-shirt-trouser-1.webp",
+          "/images/products/utility-uniform-shirt-trouser-2.webp",
+          "/images/products/utility-uniform-shirt-trouser-3.webp",
+          "/images/products/utility-uniform-shirt-trouser-4.webp"
+        ]
+      },
+      {
+        "name": "Fireman Dangri Suit",
+        "price": 649,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safe Guard Workwear"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Red, Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "2\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "fireman-dangri-suit",
+        "images": [
+          "/images/products/fireman-dangri-suit-1.webp",
+          "/images/products/fireman-dangri-suit-2.webp",
+          "/images/products/fireman-dangri-suit-3.webp",
+          "/images/products/fireman-dangri-suit-4.webp"
+        ]
+      },
+      {
+        "name": "Dangri Top Coverall Jacket with reflective tape",
+        "price": 475,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Model Name/Number",
+            "SAFETY JACKET"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Usage/Application",
+            "Construction"
+          ],
+          [
+            "Size",
+            "M, L, XL, XXL, XXXL"
+          ],
+          [
+            "Sleeves Type",
+            "Full Sleeves"
+          ],
+          [
+            "Pattern",
+            "Plain"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "One-way front zipper with storm flap",
+          "Storm flap with velcro closure",
+          "No. of pockets : 3",
+          "Size : M, L, XL, XXL & XXXL",
+          "Two inch wide green and grey reflector on sleeves and both sides of chest",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "Two secure chest pockets with flaps and velcro closure",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "dangri-top-coverall-jacket-with-reflective-tape",
+        "images": [
+          "/images/products/dangri-top-coverall-jacket-with-reflective-tape-1.webp",
+          "/images/products/dangri-top-coverall-jacket-with-reflective-tape-2.webp",
+          "/images/products/dangri-top-coverall-jacket-with-reflective-tape-3.webp",
+          "/images/products/dangri-top-coverall-jacket-with-reflective-tape-4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "worker-uniform",
+    "name": "Worker Uniforms",
+    "description": "Durable coveralls and PPE suits for everyday industrial work.",
+    "products": [
+      {
+        "name": "Coverall dress PPE suit",
+        "price": 390,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Coveralls"
+          ],
+          [
+            "Material",
+            "Polyester Cotton"
+          ],
+          [
+            "Color",
+            "Navy Blue, Orange, Khaki, Grey, Brown and others on order"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Blended Polyester Cotton (60:40)",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "coverall-dress-ppe-suit",
+        "images": [
+          "/images/products/coverall-dress-ppe-suit-1.webp",
+          "/images/products/coverall-dress-ppe-suit-2.webp",
+          "/images/products/coverall-dress-ppe-suit-3.webp",
+          "/images/products/coverall-dress-ppe-suit-4.webp"
+        ]
+      },
+      {
+        "name": "Navy Blue Cotton Premium Dungaree Dangri Safety Boiler Suit with Fluorescent & Silver Reflector",
+        "price": 549,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Material",
+            "Blended Cotton"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ],
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ],
+          [
+            "Type",
+            "Premium"
+          ]
+        ],
+        "features": [
+          "Two-way front zipper with storm flap",
+          "Storm flap with button closure",
+          "No. of pockets : 6",
+          "Waistband: Comfort flexible waistband",
+          "Two inch fluorescent and silver reflector on sleeves, knees and both sides of chest",
+          "Adjustable sleeve cuff with Button closure",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Multiple utility pockets",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "navy-blue-cotton-premium-dungaree-dangri-safety-boiler-suit-with-fluorescent-silver-reflector",
+        "images": [
+          "/images/products/navy-blue-cotton-premium-dungaree-dangri-safety-boiler-suit-with-fluorescent-silver-reflector-1.webp",
+          "/images/products/navy-blue-cotton-premium-dungaree-dangri-safety-boiler-suit-with-fluorescent-silver-reflector-2.webp",
+          "/images/products/navy-blue-cotton-premium-dungaree-dangri-safety-boiler-suit-with-fluorescent-silver-reflector-3.webp"
+        ]
+      },
+      {
+        "name": "Safety Coverall",
+        "price": 485,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "safety-coverall",
+        "images": [
+          "/images/products/safety-coverall-1.webp",
+          "/images/products/safety-coverall-2.webp",
+          "/images/products/safety-coverall-3.webp",
+          "/images/products/safety-coverall-4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mechanic-uniform",
+    "name": "Mechanic Uniforms",
+    "description": "Workshop uniforms built for garages, service centres and maintenance crews.",
+    "products": [
+      {
+        "name": "Cotton Industrial Uniforms",
+        "price": 650,
+        "unit": "Piece",
+        "moq": "20 Piece",
+        "specs": [
+          [
+            "Uniform Set Type",
+            "Shirt And Pant"
+          ],
+          [
+            "Fabric Blend",
+            "Twill Cotton"
+          ],
+          [
+            "GSM",
+            "180–210 GSM"
+          ],
+          [
+            "Usage Industry",
+            "Warehouse, Industrial, Hotel, Security, Housekeeping, Construction, Automotive"
+          ],
+          [
+            "Customization",
+            "With Logo Embroidery"
+          ],
+          [
+            "Sleeve Type",
+            "Half Sleeve"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Color Family",
+            "Grey, Yellow, Green, Khaki, Orange, White, Red, Blue"
+          ],
+          [
+            "Size Range",
+            "L, XXL, M, XL, S, 3XL"
+          ]
+        ],
+        "features": [
+          "Cotton",
+          "Flap with Button closure",
+          "4 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "One secure chest pocket",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Royal Blue, Khaki, Orange & others on order",
+          "Multiple utility pockets"
+        ],
+        "slug": "cotton-industrial-uniforms",
+        "images": [
+          "/images/products/cotton-industrial-uniforms-1.webp",
+          "/images/products/cotton-industrial-uniforms-2.webp",
+          "/images/products/cotton-industrial-uniforms-3.webp",
+          "/images/products/cotton-industrial-uniforms-4.webp"
+        ]
+      },
+      {
+        "name": "Mechanic Workshop Uniform",
+        "price": 850,
+        "unit": "Set",
+        "moq": "10 Set",
+        "specs": [
+          [
+            "Color",
+            "Navy Blue"
+          ],
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Pattern",
+            "Plain"
+          ],
+          [
+            "Usage/Application",
+            "Workshop"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Cloth Drill Cotton",
+          "Zipper One-way front zipper with storm flap on shirt & One-way front zipper with flap on pant",
+          "Flap Storm Flap with button closure",
+          "No. Of pockets 8",
+          "Size S, M, L, XL, XXL & XXXL",
+          "Chest Pocket Two secure chest pockets, and two abdomen tool pockets with flap and button closure",
+          "Back Pocket One secure back pocket",
+          "Pant Pockets Two large pant pockets & Cargo Pockets",
+          "Colours Navy Blue & others on order",
+          "Cuff Adjustable sleeve cuff with Button closure",
+          "Pockets Multiple utility pockets",
+          "Waistband Comfort pants with double hook closure"
+        ],
+        "slug": "mechanic-workshop-uniform",
+        "images": [
+          "/images/products/mechanic-workshop-uniform-1.webp",
+          "/images/products/mechanic-workshop-uniform-2.webp",
+          "/images/products/mechanic-workshop-uniform-3.webp",
+          "/images/products/mechanic-workshop-uniform-4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "protective-coverall",
+    "name": "Protective Coveralls",
+    "description": "High-visibility protective coveralls for fuel stations and refineries.",
+    "products": [
+      {
+        "name": "Yellow Indian Oil Boiler Dangri Suit Manufacturer",
+        "price": 485,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Product Type",
+            "Dangari & Vests"
+          ],
+          [
+            "Usage/Application",
+            "Safety"
+          ],
+          [
+            "Color",
+            "Yellow"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safe Guard"
+          ]
+        ],
+        "features": [
+          "100% Cotton feel drill weave fabric",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro/button closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Yellow, Khaki, Navy Blue, Orange & others on order",
+          "Adjustable sleeve cuff with Velcro closure",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve",
+          "Comfort flexible waistband"
+        ],
+        "slug": "yellow-indian-oil-boiler-dangri-suit-manufacturer",
+        "images": [
+          "/images/products/yellow-indian-oil-boiler-dangri-suit-manufacturer-1.webp",
+          "/images/products/yellow-indian-oil-boiler-dangri-suit-manufacturer-2.webp",
+          "/images/products/yellow-indian-oil-boiler-dangri-suit-manufacturer-3.webp",
+          "/images/products/yellow-indian-oil-boiler-dangri-suit-manufacturer-4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "industrial-clothing",
+    "name": "Industrial Clothing",
+    "description": "Two-piece boiler suits and industrial clothing made to order.",
+    "products": [
+      {
+        "name": "Two Piece Boiler Suit Manufacturer",
+        "price": 480,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Product Type",
+            "Coveralls"
+          ],
+          [
+            "Material",
+            "Polyester"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Size",
+            "Free Size"
+          ],
+          [
+            "Brand",
+            "SAFEGUARD WORKWEAR SG"
+          ],
+          [
+            "Neck Shape",
+            "COLLAR"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Polyester",
+          "Button closure",
+          "No. of Pockets 5",
+          "S, M, L, XL, XXL & XXXL",
+          "One secure chest pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Navy Blue & others on order",
+          "Adjustable sleeve cuff with Button closure",
+          "Multiple utility pockets",
+          "50 MM Retro-Reflective Tape on sleeves and knees",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "two-piece-boiler-suit-manufacturer-2",
+        "images": [
+          "/images/products/two-piece-boiler-suit-manufacturer-2-1.webp",
+          "/images/products/two-piece-boiler-suit-manufacturer-2-2.webp",
+          "/images/products/two-piece-boiler-suit-manufacturer-2-3.webp",
+          "/images/products/two-piece-boiler-suit-manufacturer-2-4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "boiler-suit",
+    "name": "Boiler Suits",
+    "description": "Multicolour boiler suits and pant-shirt sets.",
+    "products": [
+      {
+        "name": "Multicolour Boiler Suits Pant Shirt Manufacturer",
+        "price": 950,
+        "unit": "Piece",
+        "moq": "10 Piece",
+        "specs": [
+          [
+            "Material",
+            "Cotton"
+          ],
+          [
+            "Suit Type",
+            "Two Piece"
+          ],
+          [
+            "Gender",
+            "Male"
+          ],
+          [
+            "Gsm",
+            "220 gsm"
+          ],
+          [
+            "Sleeve Type",
+            "Full Sleeve"
+          ],
+          [
+            "Closure Type",
+            "Buttons"
+          ],
+          [
+            "Reflective Tape",
+            "With Reflective"
+          ]
+        ],
+        "features": [
+          "Buttons on shirt & One-way front zipper with flap on pant",
+          "Storm flap with button closure",
+          "No. of pockets : 6",
+          "Size : M, L, XL, XXL & XXXL",
+          "Comfort pants with double hook closure",
+          "Two inch retro reflective tape on sleeves, knees and both sides of chest",
+          "Multiple utility pockets",
+          "One secure chest pocket with flap and velcro closure, and one radio wireless set pocket",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Adjustable sleeve cuff with Button closure",
+          "Pen pocket on left sleeve"
+        ],
+        "slug": "multicolour-boiler-suits-pant-shirt-manufacturer",
+        "images": [
+          "/images/products/multicolour-boiler-suits-pant-shirt-manufacturer-1.webp",
+          "/images/products/multicolour-boiler-suits-pant-shirt-manufacturer-2.webp",
+          "/images/products/multicolour-boiler-suits-pant-shirt-manufacturer-3.webp",
+          "/images/products/multicolour-boiler-suits-pant-shirt-manufacturer-4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "poly-cotton-boiler-suit",
+    "name": "Poly Cotton Boiler Suits",
+    "description": "Hard-wearing poly-cotton dangri suits.",
+    "products": [
+      {
+        "name": "Dangri dress for Men",
+        "price": 390,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Wear Type",
+            "Reflective"
+          ],
+          [
+            "Brand",
+            "Safeguard"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "Blended Polyester Cotton (60:40)",
+          "Two-way front zipper with storm flap",
+          "Storm Flap with velcro closure",
+          "6 Pockets",
+          "M, L, XL, XXL & XXXL",
+          "Two secure chest pockets with flaps and velcro closure",
+          "One secure back pocket",
+          "Two large lower-front pockets",
+          "Navy Blue, Orange & others on order",
+          "Multiple utility pockets",
+          "1\" Grey reflector on sleeves, knees and both sides of chest",
+          "Pen Pocket on left sleeve"
+        ],
+        "slug": "dangri-dress-for-men",
+        "images": [
+          "/images/products/dangri-dress-for-men-1.webp",
+          "/images/products/dangri-dress-for-men-2.webp",
+          "/images/products/dangri-dress-for-men-3.webp",
+          "/images/products/dangri-dress-for-men-4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "security-uniform",
+    "name": "Security Uniforms",
+    "description": "Uniforms for security guards and staff.",
+    "products": [
+      {
+        "name": "Security Guard Uniform",
+        "price": 549,
+        "unit": "Set",
+        "moq": "10 Set",
+        "specs": [
+          [
+            "Fabric",
+            "Poly Viscose"
+          ],
+          [
+            "Product Type",
+            "Security Guard Uniform"
+          ],
+          [
+            "Color",
+            "Mix"
+          ],
+          [
+            "Size",
+            "S-XXL"
+          ],
+          [
+            "Gender",
+            "Men"
+          ],
+          [
+            "Brand",
+            "Safe Guard Workwear SG"
+          ]
+        ],
+        "features": [],
+        "slug": "security-guard-uniform",
+        "images": [
+          "/images/products/security-guard-uniform-1.webp",
+          "/images/products/security-guard-uniform-2.webp",
+          "/images/products/security-guard-uniform-3.webp",
+          "/images/products/security-guard-uniform-4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "industrial-worker-uniform",
+    "name": "Construction Worker Uniforms",
+    "description": "Uniforms for construction and site workers.",
+    "products": [
+      {
+        "name": "Construction Workers Uniform",
+        "price": 549,
+        "unit": "Piece",
+        "moq": "1 Piece",
+        "specs": [
+          [
+            "Fabric",
+            "Cotton"
+          ],
+          [
+            "Gender",
+            "Unisex"
+          ],
+          [
+            "Country of Origin",
+            "Made in India"
+          ]
+        ],
+        "features": [
+          "80% Cotton 20% Polyester",
+          "Safety reflective jacket",
+          "No of pockets - 3",
+          "M, L, XL, XXL & XXXL",
+          "One secure back pocket",
+          "Two large pant pockets",
+          "Navy Blue & others on order",
+          "Multiple utility pockets",
+          "2\" Fluorescent and Silver reflector knees and both sides of chest",
+          "Comfort pants with double hook closure"
+        ],
+        "slug": "construction-workers-uniform",
+        "images": [
+          "/images/products/construction-workers-uniform-1.webp",
+          "/images/products/construction-workers-uniform-2.webp",
+          "/images/products/construction-workers-uniform-3.webp",
+          "/images/products/construction-workers-uniform-4.webp"
+        ]
+      }
+    ]
+  }
+]

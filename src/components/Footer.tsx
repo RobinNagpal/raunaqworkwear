@@ -1,0 +1,64 @@
+import Link from "next/link";
+import { categories } from "@/lib/catalog";
+import { addressLine, site, telHref } from "@/lib/site";
+
+export function Footer() {
+  return (
+    <footer className="mt-auto bg-navy-900 text-navy-100">
+      <div className="hazard h-2" aria-hidden />
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+        <div className="lg:col-span-1">
+          <p className="text-lg font-extrabold text-white">{site.legalName}</p>
+          <p className="mt-3 text-sm leading-6 text-navy-200">{site.tagline}.</p>
+          <p className="mt-4 text-xs text-navy-200">GST: {site.facts.gstNumber}</p>
+          <p className="text-xs text-navy-200">{site.facts.iso}</p>
+        </div>
+        <div>
+          <p className="text-sm font-bold uppercase tracking-wider text-white">Products</p>
+          <ul className="mt-4 space-y-2 text-sm">
+            {categories.slice(0, 7).map((c) => (
+              <li key={c.slug}>
+                <Link href={`/products/${c.slug}/`} className="hover:text-safety-500">
+                  {c.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <p className="text-sm font-bold uppercase tracking-wider text-white">Company</p>
+          <ul className="mt-4 space-y-2 text-sm">
+            <li><Link href="/about/" className="hover:text-safety-500">About Us</Link></li>
+            <li><Link href="/products/" className="hover:text-safety-500">All Products</Link></li>
+            <li><Link href="/contact/" className="hover:text-safety-500">Contact & Bulk Orders</Link></li>
+            <li>
+              <a href={site.indiamartUrl} className="hover:text-safety-500" target="_blank" rel="noopener noreferrer">
+                Reviews on IndiaMART
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p className="text-sm font-bold uppercase tracking-wider text-white">Reach Us</p>
+          <address className="mt-4 space-y-2 text-sm not-italic">
+            <p>{addressLine}, {site.address.country}</p>
+            <p>{site.owner} (Owner)</p>
+            <p>
+              <a href={telHref()} className="font-semibold text-white hover:text-safety-500">{site.phone}</a>
+            </p>
+            {site.email && (
+              <p>
+                <a href={`mailto:${site.email}`} className="hover:text-safety-500">{site.email}</a>
+              </p>
+            )}
+          </address>
+        </div>
+      </div>
+      <div className="border-t border-navy-800">
+        <p className="mx-auto max-w-7xl px-4 py-5 text-xs text-navy-200 sm:px-6 lg:px-8">
+          © {new Date().getFullYear()} {site.legalName}. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  );
+}
