@@ -1,0 +1,58 @@
+import type { Metadata } from "next";
+import { EnquiryButtons } from "@/components/EnquiryButtons";
+import { QuoteForm } from "@/components/QuoteForm";
+import { PageHeader } from "@/components/Section";
+import { addressLine, site, telHref } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Contact Us",
+  description: `Contact ${site.legalName} for boiler suits, coveralls and industrial uniforms. Call ${site.phone}.`,
+};
+
+export default function ContactPage() {
+  return (
+    <>
+      <PageHeader title="Contact & Bulk Orders" intro="Tell us what you need and we will send you our best price." />
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-3 lg:px-8">
+        <div className="space-y-6">
+          <div className="rounded-2xl bg-navy-900 p-6 text-white">
+            <h2 className="text-lg font-extrabold">{site.legalName}</h2>
+            <address className="mt-4 space-y-3 text-sm not-italic text-navy-100">
+              <p>{addressLine}, {site.address.country}</p>
+              <p>Contact person: {site.owner} (Owner)</p>
+              <p>
+                Phone:{" "}
+                <a href={telHref()} className="font-bold text-white hover:text-safety-500">{site.phone}</a>
+              </p>
+              {site.email && (
+                <p>
+                  Email: <a href={`mailto:${site.email}`} className="font-bold text-white hover:text-safety-500">{site.email}</a>
+                </p>
+              )}
+              <p>GST: {site.facts.gstNumber}</p>
+            </address>
+            <div className="mt-6">
+              <EnquiryButtons dark subject="Workwear enquiry" message={`Hello ${site.name}, I would like a quote for workwear.`} />
+            </div>
+          </div>
+          <div className="overflow-hidden rounded-2xl border border-slate-200">
+            <iframe
+              title="Map of Raman, Bathinda, Punjab"
+              src="https://www.google.com/maps?q=Raman,+Bathinda,+Punjab+151301&output=embed"
+              className="h-64 w-full"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+        </div>
+        <div className="rounded-2xl border border-slate-200 p-6 lg:col-span-2">
+          <h2 className="text-xl font-extrabold text-navy-900">Request a quote</h2>
+          <p className="mt-1 text-sm text-slate-600">Fill in the details and send them to us directly.</p>
+          <div className="mt-6">
+            <QuoteForm />
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}

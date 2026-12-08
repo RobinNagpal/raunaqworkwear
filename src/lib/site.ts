@@ -1,0 +1,75 @@
+// Business details shown across the site. Everything here comes from the company's
+// IndiaMART profile (https://www.indiamart.com/raunaq-traders-punjab/).
+//
+// TODO before launch: replace `phone` with the company's own number (the one below is
+// IndiaMART's call-forwarding number) and fill in `whatsapp` and `email`. Buttons for
+// an empty field are hidden automatically.
+export const site = {
+  name: "Raunaq Traders",
+  legalName: "M/S Raunaq Traders",
+  brand: "Raunaq Workwear",
+  url: "https://raunaqworkwear.com",
+  tagline: "Manufacturer of industrial uniforms, boiler suits & safety dangri suits",
+  description:
+    "Raunaq Traders is a workwear manufacturer in Raman, Bathinda (Punjab) making boiler suits, coveralls, safety dangri suits and industrial uniforms for oil & gas, construction, defence, marine and manufacturing.",
+  phone: "+91-8047546542",
+  whatsapp: "", // e.g. "919876543210" (country code + number, digits only)
+  email: "", // e.g. "sales@raunaqworkwear.com"
+  owner: "Snehlata Bansal",
+  ceo: "H Bansal",
+  address: {
+    locality: "Raman",
+    district: "Bathinda",
+    state: "Punjab",
+    postalCode: "151301",
+    country: "India",
+  },
+  facts: {
+    natureOfBusiness: "Manufacturer",
+    additionalBusiness: ["Works Contract", "Retail Business", "Wholesale Business", "Supplier of Services"],
+    legalStatus: "Proprietorship",
+    employees: "26 to 50 People",
+    gstNumber: "03ADQPB6566K1ZA",
+    gstRegistered: "2018",
+    iec: "ADQPB6566K",
+    banker: "HDFC Bank",
+    iso: "ISO 9001:2015 (Certificate No. 24MEQRB82)",
+    brand: "Safeguard",
+  },
+  rating: { value: 5.0, count: 38, userSatisfaction: 95, quality: 100, delivery: 95, response: 95 },
+  indiamartUrl: "https://www.indiamart.com/raunaq-traders-punjab/",
+} as const;
+
+export const addressLine = `${site.address.locality}, ${site.address.district}, ${site.address.state} ${site.address.postalCode}`;
+
+export function telHref(phone: string = site.phone) {
+  return `tel:${phone.replace(/[^\d+]/g, "")}`;
+}
+
+export function whatsappHref(message: string) {
+  return site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}` : "";
+}
+
+export function mailHref(subject: string, body = "") {
+  return site.email
+    ? `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+    : "";
+}
+
+export const industries = [
+  { name: "Oil & Gas", text: "Refinery and fuel-station uniforms for IOCL, BPCL and HPCL contractors." },
+  { name: "Construction", text: "Hard-wearing coveralls with reflective tape for site crews." },
+  { name: "Defence", text: "Durable work suits made to the specification you send." },
+  { name: "Marine", text: "Navy boiler suits for merchant navy and port work." },
+  { name: "Manufacturing", text: "Plant and factory uniforms in cotton and poly-cotton." },
+  { name: "Housekeeping & Municipal", text: "Housekeeping, Safai Mitra and toll-plaza uniforms." },
+];
+
+// Written reviews left by buyers on the company's IndiaMART page.
+export const reviews = [
+  { name: "Global Trade", place: "Ghaziabad, Uttar Pradesh", product: "Worker Uniform", text: "Great Product and even better service. Highly recommended." },
+  { name: "Dhanasekaran", place: "Bhilai, Chhattisgarh", product: "Boiler Suits", text: "Good quality boiler suits received an affordable price." },
+  { name: "PANAMA MARKETING", place: "Mangalore, Karnataka", product: "Boiler Suits", text: "Good fabric and Quality stiching." },
+  { name: "Aakash Sharma", place: "Panipat, Haryana", product: "Safety Dangri Suits", text: "Wonderful item in such good rate." },
+  { name: "Bharti Gaharana", place: "Agra, Uttar Pradesh", product: "Safety Dangri Suits", text: "Very good product to use" },
+];

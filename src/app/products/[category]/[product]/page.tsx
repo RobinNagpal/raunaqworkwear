@@ -1,0 +1,107 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { EnquiryButtons } from "@/components/EnquiryButtons";
+import { ImageGallery } from "@/components/ImageGallery";
+import { ProductGrid } from "@/components/ProductCard";
+import { categories, formatPrice, getCategory, getProduct } from "@/lib/catalog";
+import { site } from "@/lib/site";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return categories.flatMap((c) => c.products.map((p) => ({ category: c.slug, product: p.slug })));
+}
+
+export async function generateMetadata({ params }: PageProps<"/products/[category]/[product]">): Promise<Metadata> {
+  const { category, product } = await params;
+  const p = getProduct(category, product);
+  if (!p) return {};
+  return {
+    title: p.name,
+    description: `${p.name} — ${formatPrice(p)}. ${p.features.slice(0, 3).join(". ")}`,
+    openGraph: { images: p.images.slice(0, 1) },
+  };
+}
+
+export default async function ProductPage({ params }: PageProps<"/products/[category]/[product]">) {
+  const { category: categorySlug, product: productSlug } = await params;
+  const category = getCategory(categorySlug);
+  const product = getProduct(categorySlug, productSlug);
+  if (!category || !product) notFound();
+
+  const related = category.products.filter((p) => p.slug !== product.slug).slice(0, 4);
+  const message = `Hello ${site.name}, I would like a quote for "${product.name}". Quantity: , Sizes: `;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: product.name,
+    image: product.images.map((i) => `${site.url}${i}`),
+    brand: { "@type": "Brand", name: site.legalName },
+    ...(product.price != null && {
+      offers: { "@type": "Offer", priceCurrency: "INR", price: product.price, availability: "https://schema.org/InStock" },
+    }),
+  };
+
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <nav className="text-sm text-slate-500" aria-label="Breadcrumb">
+        <Link href="/" className="hover:text-safety-600">Home</Link> /{" "}
+        <Link href="/products/" className="hover:text-safety-600">Products</Link> /{" "}
+        <Link href={`/products/${category.slug}/`} className="hover:text-safety-600">{category.name}</Link>
+      </nav>
+
+      <div className="mt-6 grid gap-10 lg:grid-cols-2">
+        <ImageGallery images={product.images} alt={product.name} />
+
+        <div>
+          <p className="text-sm font-bold uppercase tracking-wider text-safety-600">{category.name}</p>
+          <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-navy-900">{product.name}</h1>
+          <p className="mt-4 text-3xl font-extrabold text-navy-800">{formatPrice(product)}</p>
+          {product.moq && <p className="mt-1 text-sm text-slate-500">Minimum order quantity: {product.moq}</p>}
+          <p className="mt-1 text-sm text-slate-500">Bulk and custom-branding prices on request.</p>
+
+          <div className="mt-6">
+            <EnquiryButtons subject={`Quote: ${product.name}`} message={message} />
+          </div>
+
+          {product.specs.length > 0 && (
+            <div className="mt-8">
+              <h2 className="text-lg font-bold text-navy-900">Specifications</h2>
+              <dl className="mt-3 divide-y divide-slate-100 overflow-hidden rounded-xl border border-slate-200">
+                {product.specs.map(([k, v]) => (
+                  <div key={k} className="grid grid-cols-2 gap-4 px-4 py-2.5 text-sm odd:bg-slate-50">
+                    <dt className="font-semibold text-slate-600">{k}</dt>
+                    <dd className="text-navy-900">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
+
+          {product.features.length > 0 && (
+            <div className="mt-8">
+              <h2 className="text-lg font-bold text-navy-900">Features</h2>
+              <ul className="mt-3 space-y-2">
+                {product.features.map((f) => (
+                  <li key={f} className="flex gap-3 text-sm text-slate-700">
+                    <span className="mt-1.5 h-2 w-2 shrink-0 rounded-sm bg-safety-500" aria-hidden />
+                    {f}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {related.length > 0 && (
+        <section className="mt-16">
+          <h2 className="mb-5 text-2xl font-extrabold text-navy-900">More {category.name}</h2>
+          <ProductGrid items={related.map((p) => ({ category, product: p }))} />
+        </section>
+      )}
+    </div>
+  );
+}
