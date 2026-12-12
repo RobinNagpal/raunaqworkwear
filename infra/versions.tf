@@ -1,5 +1,5 @@
 terraform {
-  required_version = ">= 1.6"
+  required_version = ">= 1.10"
   required_providers {
     aws = {
       source  = "hashicorp/aws"
@@ -7,12 +7,13 @@ terraform {
     }
   }
 
-  # State is kept locally by default. To share it, uncomment and point at a bucket:
-  # backend "s3" {
-  #   bucket = "raunaqworkwear-terraform-state"
-  #   key    = "site/terraform.tfstate"
-  #   region = "ap-south-1"
-  # }
+  # State lives in S3 (versioned, private) so any machine or CI can run Terraform.
+  backend "s3" {
+    bucket       = "raunaqworkwear-terraform-state"
+    key          = "site/terraform.tfstate"
+    region       = "ap-south-1"
+    use_lockfile = true
+  }
 }
 
 provider "aws" {

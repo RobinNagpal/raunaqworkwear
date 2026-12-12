@@ -48,7 +48,9 @@ This rewrites `src/data/catalog.json`. Photos are saved to `public/images/produc
 
 ### One-time setup
 
-Prerequisites: [Terraform](https://developer.hashicorp.com/terraform/install) ≥ 1.6 and AWS credentials for the account (`aws configure`, or `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` set in the environment).
+Prerequisites: [Terraform](https://developer.hashicorp.com/terraform/install) ≥ 1.10 and AWS credentials for the account (`aws configure`, or `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` set in the environment).
+
+Terraform state is stored in the versioned, private S3 bucket `raunaqworkwear-terraform-state` (ap-south-1), so every machine and CI run sees the same state. That bucket is created once by hand, outside Terraform.
 
 ```bash
 cd infra
