@@ -21,7 +21,8 @@ It's a [Next.js](https://nextjs.org) site exported as static files (`output: "ex
 In `src/lib/site.ts`:
 
 - **`phones`**: the company's phone numbers. The first one is the main number, shown in the header and on the main call button.
-- **`whatsapp`** and **`email`**: leave them empty to hide the WhatsApp and email buttons. Once filled in, they also become where the quote form on `/contact/` sends enquiries.
+- **`whatsapp`**: the WhatsApp number (digits only, with country code), currently the main phone number. It adds WhatsApp buttons next to the main number, and the quote form on `/contact/` sends enquiries there. Leave it empty to hide them.
+- **`email`**: leave it empty to hide the email buttons. Once filled in, the quote form uses it when there's no WhatsApp number.
 
 ## Local development
 

@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { categories } from "@/lib/catalog";
-import { addressLine, site, telHref } from "@/lib/site";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { addressLine, site, telHref, whatsappHref } from "@/lib/site";
 
 export function Footer() {
+  const wa = whatsappHref();
   return (
     <footer className="mt-auto bg-navy-900 text-navy-100">
       <div className="hazard h-2" aria-hidden />
@@ -43,9 +45,20 @@ export function Footer() {
           <address className="mt-4 space-y-2 text-sm not-italic">
             <p>{addressLine}, {site.address.country}</p>
             <p>{site.owner} (Owner)</p>
-            {site.phones.map((p) => (
-              <p key={p}>
+            {site.phones.map((p, i) => (
+              <p key={p} className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <a href={telHref(p)} className="font-semibold text-white hover:text-safety-500">{p}</a>
+                {i === 0 && wa && (
+                  <a
+                    href={wa}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`WhatsApp us on ${p}`}
+                    className="inline-flex items-center gap-1 font-semibold text-[#25D366] hover:underline"
+                  >
+                    <WhatsAppIcon size={16} /> WhatsApp
+                  </a>
+                )}
               </p>
             ))}
             {site.email && (

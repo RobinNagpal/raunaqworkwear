@@ -1,8 +1,8 @@
 // Business details shown across the site. Everything here comes from the company's
 // IndiaMART profile (https://www.indiamart.com/raunaq-traders-punjab/).
 //
-// TODO before launch: fill in `whatsapp` and `email`. Buttons for an empty field are
-// hidden automatically.
+// TODO before launch: fill in `email`. Buttons for an empty field are hidden
+// automatically.
 export const site = {
   name: "Raunaq Traders",
   legalName: "M/S Raunaq Traders",
@@ -13,7 +13,7 @@ export const site = {
     "Raunaq Traders is a workwear manufacturer in Raman, Bathinda (Punjab) making boiler suits, coveralls, safety dangri suits and industrial uniforms for oil & gas, construction, defence, marine and manufacturing.",
   // The first number is the main one, used where only one number fits (header, call buttons).
   phones: ["+91 70875 64617", "+91 98159 43349"],
-  whatsapp: "", // e.g. "919876543210" (country code + number, digits only)
+  whatsapp: "917087564617", // country code + number, digits only. Same as the main phone number.
   email: "", // e.g. "sales@raunaqworkwear.com"
   owner: "Snehlata Bansal",
   ceo: "H Bansal",
@@ -48,7 +48,7 @@ export function telHref(number: string = phone) {
   return `tel:${number.replace(/[^\d+]/g, "")}`;
 }
 
-export function whatsappHref(message: string) {
+export function whatsappHref(message = `Hello ${site.name}, I would like a quote for workwear.`) {
   return site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}` : "";
 }
 

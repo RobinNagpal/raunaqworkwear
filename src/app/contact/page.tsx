@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { QuoteForm } from "@/components/QuoteForm";
 import { PageHeader } from "@/components/Section";
-import { addressLine, site, telHref } from "@/lib/site";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { addressLine, site, telHref, whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -23,8 +24,21 @@ export default function ContactPage() {
               <div className="flex gap-1">
                 <span>Phone:</span>
                 <span className="flex flex-col">
-                  {site.phones.map((p) => (
-                    <a key={p} href={telHref(p)} className="font-bold text-white hover:text-safety-500">{p}</a>
+                  {site.phones.map((p, i) => (
+                    <span key={p} className="flex flex-wrap items-center gap-x-3">
+                      <a href={telHref(p)} className="font-bold text-white hover:text-safety-500">{p}</a>
+                      {i === 0 && site.whatsapp && (
+                        <a
+                          href={whatsappHref()}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`WhatsApp us on ${p}`}
+                          className="inline-flex items-center gap-1 font-semibold text-[#25D366] hover:underline"
+                        >
+                          <WhatsAppIcon size={15} /> WhatsApp
+                        </a>
+                      )}
+                    </span>
                   ))}
                 </span>
               </div>

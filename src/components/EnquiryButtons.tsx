@@ -1,3 +1,5 @@
+import { Fragment } from "react";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { mailHref, site, telHref, whatsappHref } from "@/lib/site";
 
 // Call / WhatsApp / email buttons. A button whose contact detail is not set in
@@ -12,26 +14,29 @@ export function EnquiryButtons({ subject, message, dark = false }: { subject: st
   return (
     <div className="flex flex-wrap gap-3">
       {site.phones.map((p, i) => (
-        <a
-          key={p}
-          href={telHref(p)}
-          className={`inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold transition ${
-            i === 0 ? "bg-safety-500 text-white shadow-sm hover:bg-safety-600" : `border ${secondary}`
-          }`}
-        >
-          <PhoneIcon /> Call {p}
-        </a>
+        <Fragment key={p}>
+          <a
+            href={telHref(p)}
+            className={`inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold transition ${
+              i === 0 ? "bg-safety-500 text-white shadow-sm hover:bg-safety-600" : `border ${secondary}`
+            }`}
+          >
+            <PhoneIcon /> Call {p}
+          </a>
+          {/* The WhatsApp button sits right after the main number, which is the WhatsApp number. */}
+          {i === 0 && wa && (
+            <a
+              href={wa}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`WhatsApp us on ${p}`}
+              className="inline-flex items-center gap-2 rounded-lg bg-[#25D366] px-5 py-3 font-bold text-white shadow-sm transition hover:brightness-95"
+            >
+              <WhatsAppIcon /> WhatsApp us
+            </a>
+          )}
+        </Fragment>
       ))}
-      {wa && (
-        <a
-          href={wa}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 rounded-lg bg-[#25D366] px-5 py-3 font-bold text-white shadow-sm transition hover:brightness-95"
-        >
-          WhatsApp us
-        </a>
-      )}
       {mail && (
         <a href={mail} className={`inline-flex items-center gap-2 rounded-lg border px-5 py-3 font-bold transition ${secondary}`}>
           Email enquiry
