@@ -15,6 +15,13 @@ export const site = {
   phones: ["+91 70875 64617", "+91 98159 43349"],
   whatsapp: "917087564617", // country code + number, digits only. Same as the main phone number.
   email: "", // e.g. "sales@raunaqworkwear.com"
+  // The quote form on /contact/ emails enquiries through Web3Forms (https://web3forms.com).
+  // The access key decides which inbox they go to; it is safe to publish. Leave it empty
+  // to turn emailing off: the form then offers only WhatsApp.
+  quoteForm: {
+    web3formsKey: "",
+    subject: "Independent",
+  },
   owner: "Snehlata Bansal",
   ceo: "H Bansal",
   address: {

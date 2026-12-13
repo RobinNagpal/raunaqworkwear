@@ -23,6 +23,7 @@ In `src/lib/site.ts`:
 - **`phones`**: the company's phone numbers. The first one is the main number, shown in the header and on the main call button.
 - **`whatsapp`**: the WhatsApp number (digits only, with country code), currently the main phone number. It adds WhatsApp buttons next to the main number, and the quote form on `/contact/` sends enquiries there. Leave it empty to hide them.
 - **`email`**: leave it empty to hide the email buttons. Once filled in, the quote form uses it when there's no WhatsApp number.
+- **`quoteForm`**: the quote form on `/contact/` emails each enquiry, with the subject `quoteForm.subject`, through [Web3Forms](https://web3forms.com). `web3formsKey` is the access key Web3Forms emails you when you create a form for the inbox that should receive enquiries; it's meant to be public. Leave it empty and the form offers only WhatsApp.
 
 ## Local development
 
