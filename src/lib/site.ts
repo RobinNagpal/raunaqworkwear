@@ -19,7 +19,7 @@ export const site = {
   // The access key decides which inbox they go to; it is safe to publish. Leave it empty
   // to turn emailing off: the form then offers only WhatsApp.
   quoteForm: {
-    web3formsKey: "",
+    web3formsKey: "13dfb266-4314-4875-99c3-49c95a20c7e5",
     subject: "Independent",
   },
   owner: "Snehlata Bansal",
