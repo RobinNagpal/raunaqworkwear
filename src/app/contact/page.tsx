@@ -6,7 +6,7 @@ import { addressLine, site, telHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: `Contact ${site.legalName} for boiler suits, coveralls and industrial uniforms. Call ${site.phone}.`,
+  description: `Contact ${site.legalName} for boiler suits, coveralls and industrial uniforms. Call ${site.phones.join(" or ")}.`,
 };
 
 export default function ContactPage() {
@@ -20,10 +20,14 @@ export default function ContactPage() {
             <address className="mt-4 space-y-3 text-sm not-italic text-navy-100">
               <p>{addressLine}, {site.address.country}</p>
               <p>Contact person: {site.owner} (Owner)</p>
-              <p>
-                Phone:{" "}
-                <a href={telHref()} className="font-bold text-white hover:text-safety-500">{site.phone}</a>
-              </p>
+              <div className="flex gap-1">
+                <span>Phone:</span>
+                <span className="flex flex-col">
+                  {site.phones.map((p) => (
+                    <a key={p} href={telHref(p)} className="font-bold text-white hover:text-safety-500">{p}</a>
+                  ))}
+                </span>
+              </div>
               {site.email && (
                 <p>
                   Email: <a href={`mailto:${site.email}`} className="font-bold text-white hover:text-safety-500">{site.email}</a>

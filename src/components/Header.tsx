@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { site, telHref } from "@/lib/site";
+import { phone, site, telHref } from "@/lib/site";
 
 const nav = [
   { href: "/", label: "Home" },
@@ -47,7 +47,7 @@ export function Header() {
             href={telHref()}
             className="ml-3 rounded-md bg-safety-500 px-4 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-safety-600"
           >
-            Call {site.phone}
+            Call {phone}
           </a>
         </nav>
 
@@ -76,9 +76,17 @@ export function Header() {
               {n.label}
             </Link>
           ))}
-          <a href={telHref()} className="mt-2 block rounded-md bg-safety-500 px-3 py-2 text-center font-bold text-white">
-            Call {site.phone}
-          </a>
+          {site.phones.map((p, i) => (
+            <a
+              key={p}
+              href={telHref(p)}
+              className={`mt-2 block rounded-md px-3 py-2 text-center font-bold ${
+                i === 0 ? "bg-safety-500 text-white" : "border border-navy-200 text-navy-800"
+              }`}
+            >
+              Call {p}
+            </a>
+          ))}
         </nav>
       )}
     </header>

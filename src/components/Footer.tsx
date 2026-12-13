@@ -43,9 +43,11 @@ export function Footer() {
           <address className="mt-4 space-y-2 text-sm not-italic">
             <p>{addressLine}, {site.address.country}</p>
             <p>{site.owner} (Owner)</p>
-            <p>
-              <a href={telHref()} className="font-semibold text-white hover:text-safety-500">{site.phone}</a>
-            </p>
+            {site.phones.map((p) => (
+              <p key={p}>
+                <a href={telHref(p)} className="font-semibold text-white hover:text-safety-500">{p}</a>
+              </p>
+            ))}
             {site.email && (
               <p>
                 <a href={`mailto:${site.email}`} className="hover:text-safety-500">{site.email}</a>

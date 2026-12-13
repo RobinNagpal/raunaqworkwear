@@ -20,7 +20,7 @@ It's a [Next.js](https://nextjs.org) site exported as static files (`output: "ex
 
 In `src/lib/site.ts`:
 
-- **`phone`**: right now this is the IndiaMART call-forwarding number (`+91-8047546542`). Replace it with the company's own number.
+- **`phones`**: the company's phone numbers. The first one is the main number, shown in the header and on the main call button.
 - **`whatsapp`** and **`email`**: leave them empty to hide the WhatsApp and email buttons. Once filled in, they also become where the quote form on `/contact/` sends enquiries.
 
 ## Local development

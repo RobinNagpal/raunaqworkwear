@@ -1,9 +1,8 @@
 // Business details shown across the site. Everything here comes from the company's
 // IndiaMART profile (https://www.indiamart.com/raunaq-traders-punjab/).
 //
-// TODO before launch: replace `phone` with the company's own number (the one below is
-// IndiaMART's call-forwarding number) and fill in `whatsapp` and `email`. Buttons for
-// an empty field are hidden automatically.
+// TODO before launch: fill in `whatsapp` and `email`. Buttons for an empty field are
+// hidden automatically.
 export const site = {
   name: "Raunaq Traders",
   legalName: "M/S Raunaq Traders",
@@ -12,7 +11,8 @@ export const site = {
   tagline: "Manufacturer of industrial uniforms, boiler suits & safety dangri suits",
   description:
     "Raunaq Traders is a workwear manufacturer in Raman, Bathinda (Punjab) making boiler suits, coveralls, safety dangri suits and industrial uniforms for oil & gas, construction, defence, marine and manufacturing.",
-  phone: "+91-8047546542",
+  // The first number is the main one, used where only one number fits (header, call buttons).
+  phones: ["+91 70875 64617", "+91 98159 43349"],
   whatsapp: "", // e.g. "919876543210" (country code + number, digits only)
   email: "", // e.g. "sales@raunaqworkwear.com"
   owner: "Snehlata Bansal",
@@ -42,8 +42,10 @@ export const site = {
 
 export const addressLine = `${site.address.locality}, ${site.address.district}, ${site.address.state} ${site.address.postalCode}`;
 
-export function telHref(phone: string = site.phone) {
-  return `tel:${phone.replace(/[^\d+]/g, "")}`;
+export const phone = site.phones[0];
+
+export function telHref(number: string = phone) {
+  return `tel:${number.replace(/[^\d+]/g, "")}`;
 }
 
 export function whatsappHref(message: string) {

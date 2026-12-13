@@ -25,7 +25,7 @@ const jsonLd = {
   name: site.legalName,
   url: site.url,
   image: `${site.url}/images/company/manufacturing-unit.webp`,
-  telephone: site.phone,
+  telephone: site.phones,
   description: site.description,
   address: {
     "@type": "PostalAddress",

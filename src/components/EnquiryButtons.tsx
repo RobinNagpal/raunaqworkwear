@@ -11,12 +11,17 @@ export function EnquiryButtons({ subject, message, dark = false }: { subject: st
 
   return (
     <div className="flex flex-wrap gap-3">
-      <a
-        href={telHref()}
-        className="inline-flex items-center gap-2 rounded-lg bg-safety-500 px-5 py-3 font-bold text-white shadow-sm transition hover:bg-safety-600"
-      >
-        <PhoneIcon /> Call {site.phone}
-      </a>
+      {site.phones.map((p, i) => (
+        <a
+          key={p}
+          href={telHref(p)}
+          className={`inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold transition ${
+            i === 0 ? "bg-safety-500 text-white shadow-sm hover:bg-safety-600" : `border ${secondary}`
+          }`}
+        >
+          <PhoneIcon /> Call {p}
+        </a>
+      ))}
       {wa && (
         <a
           href={wa}
