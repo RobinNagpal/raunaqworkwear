@@ -5,10 +5,11 @@ import { addressLine, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: `About ${site.legalName}, a workwear manufacturer in ${addressLine}.`,
+  description: `About ${site.legalName}, maker of ${site.brand} and a workwear manufacturer in ${addressLine}.`,
 };
 
 const factsheet: [string, string][] = [
+  ["Brand", site.brand],
   ["Nature of Business", site.facts.natureOfBusiness],
   ["Additional Business", site.facts.additionalBusiness.join(", ")],
   ["Company CEO", site.ceo],

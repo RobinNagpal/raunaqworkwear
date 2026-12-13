@@ -6,11 +6,12 @@
 export const site = {
   name: "Raunaq Traders",
   legalName: "M/S Raunaq Traders",
-  brand: "Raunaq Workwear",
+  // The company's product brand. Shown on every product and prominently on the home page.
+  brand: "Safeguard Workwear",
   url: "https://raunaqworkwear.com",
   tagline: "Manufacturer of industrial uniforms, boiler suits & safety dangri suits",
   description:
-    "Raunaq Traders is a workwear manufacturer in Raman, Bathinda (Punjab) making boiler suits, coveralls, safety dangri suits and industrial uniforms for oil & gas, construction, defence, marine and manufacturing.",
+    "Raunaq Traders is a workwear manufacturer in Raman, Bathinda (Punjab) making Safeguard Workwear boiler suits, coveralls, safety dangri suits and industrial uniforms for oil & gas, construction, defence, marine and manufacturing.",
   // The first number is the main one, used where only one number fits (header, call buttons).
   phones: ["+91 70875 64617", "+91 98159 43349"],
   whatsapp: "917087564617", // country code + number, digits only. Same as the main phone number.
@@ -41,7 +42,6 @@ export const site = {
     iec: "ADQPB6566K",
     banker: "HDFC Bank",
     iso: "ISO 9001:2015 (Certificate No. 24MEQRB82)",
-    brand: "Safeguard",
   },
   rating: { value: 5.0, count: 38, userSatisfaction: 95, quality: 100, delivery: 95, response: 95 },
   indiamartUrl: "https://www.indiamart.com/raunaq-traders-punjab/",

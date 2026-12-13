@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { BrandMark } from "@/components/Brand";
 import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { ProductGrid } from "@/components/ProductCard";
 import { Section } from "@/components/Section";
@@ -30,15 +31,13 @@ export default function Home() {
       <section className="relative overflow-hidden bg-navy-900 text-white">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-24">
           <div>
-            <p className="inline-block rounded-lg bg-safety-500/15 px-3 py-1 text-xs font-bold uppercase tracking-[0.2em] text-safety-500">
-              Manufacturer · Raman, Bathinda, Punjab
-            </p>
-            <h1 className="mt-5 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+            <BrandMark />
+            <h1 className="mt-8 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
               Boiler suits, coveralls &amp; <span className="text-safety-500">industrial uniforms</span> built for hard work
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-8 text-navy-100">
-              {site.legalName} makes well-sewn workwear for oil &amp; gas, construction, defence, marine and
-              manufacturing — from a single sample piece to bulk orders with your logo.
+              {site.brand} is made by {site.legalName}: well-sewn workwear for oil &amp; gas, construction,
+              defence, marine and manufacturing — from a single sample piece to bulk orders with your logo.
             </p>
             <div className="mt-8">
               <EnquiryButtons

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BrandBadge } from "@/components/Brand";
 import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { ImageGallery } from "@/components/ImageGallery";
 import { ProductGrid } from "@/components/ProductCard";
@@ -18,8 +19,8 @@ export async function generateMetadata({ params }: PageProps<"/products/[categor
   const p = getProduct(category, product);
   if (!p) return {};
   return {
-    title: p.name,
-    description: `${p.name} — ${formatPrice(p)}. ${p.features.slice(0, 3).join(". ")}`,
+    title: `${p.name} | ${site.brand}`,
+    description: `${site.brand} ${p.name} — ${formatPrice(p)}. ${p.features.slice(0, 3).join(". ")}`,
     openGraph: { images: p.images.slice(0, 1) },
   };
 }
@@ -37,7 +38,8 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
     "@type": "Product",
     name: product.name,
     image: product.images.map((i) => `${site.url}${i}`),
-    brand: { "@type": "Brand", name: site.legalName },
+    brand: { "@type": "Brand", name: site.brand },
+    manufacturer: { "@type": "Organization", name: site.legalName },
     ...(product.price != null && {
       offers: { "@type": "Offer", priceCurrency: "INR", price: product.price, availability: "https://schema.org/InStock" },
     }),
@@ -56,8 +58,11 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
         <ImageGallery images={product.images} alt={product.name} />
 
         <div>
-          <p className="text-sm font-bold uppercase tracking-wider text-safety-600">{category.name}</p>
-          <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-navy-900">{product.name}</h1>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+            <BrandBadge />
+            <p className="text-sm font-bold uppercase tracking-wider text-safety-600">{category.name}</p>
+          </div>
+          <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-navy-900">{product.name}</h1>
           <p className="mt-4 text-3xl font-extrabold text-navy-800">{formatPrice(product)}</p>
           {product.moq && <p className="mt-1 text-sm text-slate-500">Minimum order quantity: {product.moq}</p>}
           <p className="mt-1 text-sm text-slate-500">Bulk and custom-branding prices on request.</p>

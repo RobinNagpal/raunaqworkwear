@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { BrandBadge } from "@/components/Brand";
 import { type Category, type Product, formatPrice, productHref } from "@/lib/catalog";
 
 export function ProductCard({ category, product }: { category: Category; product: Product }) {
@@ -18,6 +19,8 @@ export function ProductCard({ category, product }: { category: Category; product
             className="object-contain p-3 transition group-hover:scale-[1.03]"
           />
         ) : null}
+        {/* Bottom corner: some product photos have size labels printed along the top. */}
+        <BrandBadge className="absolute bottom-2 left-2" />
       </div>
       <div className="flex flex-1 flex-col border-t border-slate-100 p-4">
         <p className="text-[11px] font-semibold uppercase tracking-wider text-safety-600">{category.name}</p>

@@ -28,7 +28,7 @@ export function Header() {
           <span className="whitespace-nowrap leading-tight">
             <span className="block text-lg font-extrabold tracking-tight text-navy-900">{site.name.toUpperCase()}</span>
             <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-safety-600">
-              Industrial Workwear
+              {site.brand}
             </span>
           </span>
         </Link>

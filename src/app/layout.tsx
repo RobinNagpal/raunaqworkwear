@@ -8,11 +8,11 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Boiler Suits, Coveralls & Dangri Suits Manufacturer in India`,
+    default: `${site.brand} by ${site.name} | Boiler Suits, Coveralls & Dangri Suits Manufacturer in India`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
-  keywords: allKeywords,
+  keywords: [site.brand, ...allKeywords],
   openGraph: {
     type: "website",
     siteName: site.brand,
@@ -29,6 +29,7 @@ const jsonLd = {
   image: `${site.url}/images/company/manufacturing-unit.webp`,
   telephone: site.phones,
   description: site.description,
+  brand: { "@type": "Brand", name: site.brand },
   address: {
     "@type": "PostalAddress",
     addressLocality: site.address.locality,
