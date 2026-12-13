@@ -1,0 +1,3 @@
+# CloudFront runs infra/rewrite.js byte for byte. Keep LF endings so a Windows checkout
+# does not change the code Terraform uploads.
+infra/rewrite.js text eol=lf
