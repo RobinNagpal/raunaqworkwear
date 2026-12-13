@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { allKeywords } from "@/lib/keywords";
 import { addressLine, site } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Boiler Suits, Coveralls & Industrial Uniforms Manufacturer`,
+    default: `${site.name} | Boiler Suits, Coveralls & Dangri Suits Manufacturer in India`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
+  keywords: allKeywords,
   openGraph: {
     type: "website",
     siteName: site.brand,

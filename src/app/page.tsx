@@ -4,6 +4,7 @@ import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { ProductGrid } from "@/components/ProductCard";
 import { Section } from "@/components/Section";
 import { categories, featured, productCount } from "@/lib/catalog";
+import { keywordGroups } from "@/lib/keywords";
 import { industries, reviews, site } from "@/lib/site";
 
 const stats = [
@@ -97,6 +98,26 @@ export default function Home() {
                 </p>
               </div>
             </Link>
+          ))}
+        </div>
+      </Section>
+
+      {/* What we make: copy written around the search keywords in src/lib/keywords.ts */}
+      <Section
+        eyebrow="What we make"
+        title="Boiler suits, coveralls and dangri suits"
+        intro="Workwear for men, made in our own factory in Punjab and supplied across India, from a single piece to wholesale orders."
+        className="border-t border-slate-200"
+      >
+        <div className="grid gap-6 md:grid-cols-3">
+          {keywordGroups.map((g) => (
+            <article key={g.id} className="flex flex-col rounded-xl border border-slate-200 bg-white p-6">
+              <h3 className="text-xl font-extrabold text-navy-900">{g.title}</h3>
+              <p className="mt-3 flex-1 leading-7 text-slate-600">{g.text}</p>
+              <Link href={g.href} className="mt-5 font-bold text-safety-600 hover:text-safety-700">
+                {g.linkText} →
+              </Link>
+            </article>
           ))}
         </div>
       </Section>
