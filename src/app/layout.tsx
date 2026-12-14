@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { MobileContactBar } from "@/components/MobileContactBar";
 import { allKeywords } from "@/lib/keywords";
 import { addressLine, site } from "@/lib/site";
 import "./globals.css";
@@ -44,11 +45,13 @@ const jsonLd = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full">
-      <body className="flex min-h-full flex-col">
+      {/* pb-16 on phones leaves room for the fixed MobileContactBar. */}
+      <body className="flex min-h-full flex-col pb-16 md:pb-0">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <MobileContactBar />
       </body>
     </html>
   );

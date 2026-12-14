@@ -1,18 +1,23 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BrandMark } from "@/components/Brand";
+import { BrandMark, ShieldIcon } from "@/components/Brand";
 import { EnquiryButtons } from "@/components/EnquiryButtons";
+import { IndustryTabs } from "@/components/IndustryTabs";
 import { ProductGrid } from "@/components/ProductCard";
+import { QuoteForm } from "@/components/QuoteForm";
 import { Section } from "@/components/Section";
 import { categories, featured, productCount } from "@/lib/catalog";
+import { industries } from "@/lib/industries";
 import { keywordGroups } from "@/lib/keywords";
-import { industries, reviews, site } from "@/lib/site";
+import { reviews, site } from "@/lib/site";
 
-const stats = [
-  { value: `${site.rating.value.toFixed(1)}★`, label: `Rating from ${site.rating.count} buyers` },
+// Trust strip under the hero. Every claim here comes from src/lib/site.ts.
+const trust = [
+  { value: "ISO 9001:2015", label: "Certified quality" },
+  { value: `${site.rating.value.toFixed(1)}★`, label: `Rated by ${site.rating.count} buyers` },
   { value: `${productCount}+`, label: "Workwear products" },
-  { value: "26–50", label: "People in our team" },
-  { value: "ISO", label: "9001:2015 certified" },
+  { value: "GST registered", label: `Since ${site.facts.gstRegistered}` },
+  { value: "Own factory", label: `${site.facts.employees.replace(" People", "")} staff in Punjab` },
 ];
 
 const features = [
@@ -29,8 +34,8 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-navy-900 text-white">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-24">
-          <div>
+        <div className="mx-auto grid max-w-7xl items-start gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1fr_minmax(0,34rem)] lg:px-8 lg:py-20">
+          <div className="lg:pt-6">
             <BrandMark />
             <h1 className="mt-8 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
               Boiler suits, coveralls &amp; <span className="text-safety-500">industrial uniforms</span> built for hard work
@@ -39,7 +44,8 @@ export default function Home() {
               {site.brand} is made by {site.legalName}: well-sewn workwear for oil &amp; gas, construction,
               defence, marine and manufacturing — from a single sample piece to bulk orders with your logo.
             </p>
-            <div className="mt-8">
+            <p className="mt-8 text-sm font-semibold uppercase tracking-wider text-navy-200">Prefer to talk?</p>
+            <div className="mt-3">
               <EnquiryButtons
                 dark
                 subject="Workwear enquiry"
@@ -50,34 +56,47 @@ export default function Home() {
               Browse all {productCount} products →
             </Link>
           </div>
-          <div className="relative">
-            <div className="grid grid-cols-2 gap-4">
-              <div className="relative aspect-[3/4] overflow-hidden rounded-2xl bg-white">
-                <Image src={featured[0]?.product.images[0] ?? ""} alt="Orange cotton boiler suit" fill priority sizes="(min-width:1024px) 25vw, 50vw" className="object-contain p-3" />
-              </div>
-              <div className="relative mt-10 aspect-[3/4] overflow-hidden rounded-2xl bg-white">
-                <Image src={featured[2]?.product.images[0] ?? ""} alt="Navy blue coverall" fill priority sizes="(min-width:1024px) 25vw, 50vw" className="object-contain p-3" />
-              </div>
+
+          {/* Quote form, so visitors can ask for a price without leaving the top of the page. */}
+          <div id="quote" className="scroll-mt-24 rounded-2xl bg-white p-6 text-navy-900 shadow-2xl sm:p-8">
+            <h2 className="text-2xl font-extrabold">Get a free quote</h2>
+            <p className="mt-1 text-sm text-slate-600">
+              Tell us the product, quantity and sizes. We&apos;ll send you our best price.
+            </p>
+            <div className="mt-6">
+              <QuoteForm />
             </div>
           </div>
         </div>
         <div className="hazard h-2" aria-hidden />
       </section>
 
-      {/* Stats */}
+      {/* Trust strip */}
       <section className="border-b border-slate-200 bg-white">
-        <dl className="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 py-10 sm:px-6 lg:grid-cols-4 lg:px-8">
-          {stats.map((s) => (
-            <div key={s.label} className="text-center">
-              <dt className="text-sm text-slate-500">{s.label}</dt>
-              <dd className="order-first text-3xl font-extrabold text-navy-900">{s.value}</dd>
+        <dl className="mx-auto grid max-w-7xl grid-cols-2 gap-x-4 gap-y-6 px-4 py-8 sm:grid-cols-3 sm:px-6 lg:grid-cols-5 lg:px-8">
+          {trust.map((t) => (
+            <div key={t.value} className="flex items-center gap-3">
+              <ShieldIcon size={28} className="shrink-0 text-safety-500" />
+              <div className="flex flex-col">
+                <dt className="text-xs text-slate-500">{t.label}</dt>
+                <dd className="order-first text-base font-extrabold text-navy-900">{t.value}</dd>
+              </div>
             </div>
           ))}
         </dl>
       </section>
 
+      {/* Shop by industry */}
+      <Section
+        eyebrow="Shop by industry"
+        title="Uniforms for your industry"
+        intro="Pick your industry to see the workwear we make for it. Every piece can carry your company logo."
+      >
+        <IndustryTabs industries={industries} />
+      </Section>
+
       {/* Categories */}
-      <Section eyebrow="Our range" title="Workwear for every industry" intro="Pick a category to see prices, specifications and photos.">
+      <Section eyebrow="Our range" title="Browse by product type" intro="Pick a category to see prices, specifications and photos." className="bg-slate-50">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {categories.slice(0, 8).map((c) => (
             <Link
@@ -157,22 +176,11 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* Industries */}
-      <Section eyebrow="Industries we serve" title="Trusted on refineries, sites and shop floors" className="bg-navy-50">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {industries.map((i) => (
-            <div key={i.name} className="rounded-xl border-l-4 border-safety-500 bg-white p-5 shadow-sm">
-              <h3 className="font-bold text-navy-900">{i.name}</h3>
-              <p className="mt-1 text-sm text-slate-600">{i.text}</p>
-            </div>
-          ))}
-        </div>
-      </Section>
-
       {/* Reviews */}
       <Section
         eyebrow="Buyer reviews"
         title={`Rated ${site.rating.value.toFixed(1)} out of 5 by ${site.rating.count} buyers`}
+        className="bg-navy-50"
         intro={`${site.rating.userSatisfaction}% user satisfaction · ${site.rating.quality}% quality · ${site.rating.delivery}% delivery · ${site.rating.response}% response (reviews on IndiaMART).`}
       >
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -197,9 +205,9 @@ export default function Home() {
             <h2 className="text-2xl font-extrabold text-white sm:text-3xl">Need uniforms for your team?</h2>
             <p className="mt-2 text-safety-50">Tell us the product, quantity and sizes — we&apos;ll send you the best quote.</p>
           </div>
-          <Link href="/contact/" className="rounded-lg bg-navy-900 px-6 py-3 font-bold text-white hover:bg-navy-800">
+          <a href="#quote" className="rounded-lg bg-navy-900 px-6 py-3 font-bold text-white hover:bg-navy-800">
             Request a bulk quote
-          </Link>
+          </a>
         </div>
       </section>
     </>

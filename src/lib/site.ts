@@ -65,15 +65,6 @@ export function mailHref(subject: string, body = "") {
     : "";
 }
 
-export const industries = [
-  { name: "Oil & Gas", text: "Refinery and fuel-station uniforms for IOCL, BPCL and HPCL contractors." },
-  { name: "Construction", text: "Hard-wearing coveralls with reflective tape for site crews." },
-  { name: "Defence", text: "Durable work suits made to the specification you send." },
-  { name: "Marine", text: "Navy boiler suits for merchant navy and port work." },
-  { name: "Manufacturing", text: "Plant and factory uniforms in cotton and poly-cotton." },
-  { name: "Housekeeping & Municipal", text: "Housekeeping, Safai Mitra and toll-plaza uniforms." },
-];
-
 // Written reviews left by buyers on the company's IndiaMART page.
 export const reviews = [
   { name: "Global Trade", place: "Ghaziabad, Uttar Pradesh", product: "Worker Uniform", text: "Great Product and even better service. Highly recommended." },
