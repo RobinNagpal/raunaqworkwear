@@ -1,10 +1,21 @@
 import type { Metadata } from "next";
+import { Barlow_Semi_Condensed } from "next/font/google";
+import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { MobileContactBar } from "@/components/MobileContactBar";
 import { allKeywords } from "@/lib/keywords";
 import { mapsHref, site } from "@/lib/site";
 import "./globals.css";
+
+// Display font for headings (h1–h3); body text keeps the system font. Downloaded at
+// build time and served from our own domain, so visitors make no request to Google.
+const display = Barlow_Semi_Condensed({
+  subsets: ["latin"],
+  weight: ["600", "700", "800"],
+  display: "swap",
+  variable: "--font-display",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -19,7 +30,7 @@ export const metadata: Metadata = {
     siteName: site.brand,
     images: ["/images/company/manufacturing-unit.webp"],
   },
-  icons: { icon: "/images/company/logo.webp" },
+  icons: { icon: { url: "/images/company/sg-logo.svg", type: "image/svg+xml" } },
 };
 
 const jsonLd = {
@@ -48,7 +59,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className="h-full">
+    <html lang="en" className={`h-full ${display.variable}`}>
       {/* pb-16 on phones leaves room for the fixed MobileContactBar. */}
       <body className="flex min-h-full flex-col pb-16 md:pb-0">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -56,6 +67,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="flex-1">{children}</main>
         <Footer />
         <MobileContactBar />
+        <FloatingWhatsApp />
       </body>
     </html>
   );

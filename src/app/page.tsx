@@ -3,6 +3,7 @@ import Link from "next/link";
 import { BrandMark, ShieldIcon } from "@/components/Brand";
 import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { FactoryTour } from "@/components/FactoryTour";
+import { HeroVideo } from "@/components/HeroVideo";
 import { IndustryTabs } from "@/components/IndustryTabs";
 import { ProductGrid } from "@/components/ProductCard";
 import { QuoteForm } from "@/components/QuoteForm";
@@ -37,12 +38,38 @@ const features = [
   "Your company logo and colours on bulk orders",
 ];
 
+// "How ordering works" steps. No delivery times are promised here: they depend on the
+// order, and the owner has not given standard timelines.
+const orderSteps = [
+  {
+    title: "Enquiry",
+    text: "Tell us the product, quantity, sizes and colours by phone, WhatsApp or the quote form. We reply with our best price.",
+    icon: "M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM8 9h8M8 13h5",
+  },
+  {
+    title: "Sample",
+    text: "Most products can be ordered as a single piece, so you can check the fabric, stitching and fit before a bulk order.",
+    icon: "M16 3l5 3-2 4-2-1v12H7V9L5 10 3 6l5-3a4 4 0 0 0 8 0z",
+  },
+  {
+    title: "Bulk production",
+    text: "We cut and stitch in our own two production units, add your logo and reflective tape, and check every piece.",
+    icon: "M3 21V10l6 4V10l6 4V4h6v17zM7 18h2M12 18h2M17 18h1",
+  },
+  {
+    title: "Dispatch",
+    text: "Your finished order is packed and dispatched to you, anywhere in India.",
+    icon: "M1 4h14v12H1zM15 9h4l4 4v3h-8zM5.5 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18.5 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",
+  },
+];
+
 export default function Home() {
   return (
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-navy-900 text-white">
-        <div className="mx-auto grid max-w-7xl items-start gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1fr_minmax(0,34rem)] lg:px-8 lg:py-20">
+        <HeroVideo />
+        <div className="relative mx-auto grid max-w-7xl items-start gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1fr_minmax(0,34rem)] lg:px-8 lg:py-20">
           <div className="lg:pt-6">
             <BrandMark />
             <h1 className="mt-8 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
@@ -76,7 +103,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="hazard h-2" aria-hidden />
+        <div className="hazard relative h-2" aria-hidden />
       </section>
 
       {/* Trust strip */}
@@ -105,26 +132,71 @@ export default function Home() {
 
       {/* Categories */}
       <Section eyebrow="Our range" title="Browse by product type" intro="Pick a category to see prices, specifications and photos." className="bg-slate-50">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           {categories.slice(0, 8).map((c) => (
             <Link
               key={c.slug}
               href={`/products/${c.slug}/`}
-              className="group flex items-center gap-4 rounded-xl border border-slate-200 bg-white p-4 transition hover:border-safety-500 hover:shadow-md"
+              className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-safety-500 hover:shadow-lg"
             >
-              <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-lg bg-slate-50">
+              <div className="relative aspect-[4/3] overflow-hidden bg-white">
                 {c.products[0]?.images[0] && (
-                  <Image src={c.products[0].images[0]} alt="" fill sizes="80px" className="object-contain p-1" />
+                  <Image
+                    src={c.products[0].images[0]}
+                    alt=""
+                    fill
+                    sizes="(min-width: 1024px) 25vw, 50vw"
+                    className="object-contain p-3 transition duration-500 ease-out group-hover:scale-110"
+                  />
                 )}
               </div>
-              <div>
-                <h3 className="font-bold text-navy-900 group-hover:text-safety-600">{c.name}</h3>
-                <p className="text-sm text-slate-500">
-                  {c.products.length} product{c.products.length > 1 ? "s" : ""}
-                </p>
+              <div className="flex flex-1 items-end justify-between gap-3 border-t-4 border-navy-900 bg-navy-900 px-4 py-3 transition group-hover:border-safety-500">
+                <div>
+                  <h3 className="text-lg font-bold leading-tight text-white">{c.name}</h3>
+                  <p className="text-xs text-navy-200">
+                    {c.products.length} product{c.products.length > 1 ? "s" : ""}
+                  </p>
+                </div>
+                <span aria-hidden className="text-xl text-safety-500 transition group-hover:translate-x-1">→</span>
               </div>
             </Link>
           ))}
+        </div>
+      </Section>
+
+      {/* How ordering works */}
+      <Section
+        eyebrow="How ordering works"
+        title="From enquiry to delivery in four steps"
+        intro="Order one piece to check the quality, or thousands for your whole workforce. The process is the same."
+        className="border-t border-slate-200"
+      >
+        <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {orderSteps.map((s, i) => (
+            <li key={s.title} className="relative flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div className="flex items-center justify-between">
+                <span className="flex h-12 w-12 items-center justify-center rounded-lg bg-safety-50 text-safety-600">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                    <path d={s.icon} />
+                  </svg>
+                </span>
+                <span className="font-display text-4xl font-extrabold text-slate-200" aria-hidden>
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+              </div>
+              <h3 className="mt-5 text-xl font-bold text-navy-900">
+                <span className="sr-only">Step {i + 1}: </span>
+                {s.title}
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-slate-600">{s.text}</p>
+            </li>
+          ))}
+        </ol>
+        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <a href="#quote" className="rounded-lg bg-safety-500 px-6 py-3 font-bold text-white transition hover:bg-safety-600">
+            Start with a free quote
+          </a>
+          <p className="text-sm text-slate-500">Or call or WhatsApp us on {site.phones[0]}.</p>
         </div>
       </Section>
 
@@ -137,7 +209,7 @@ export default function Home() {
       >
         <div className="grid gap-6 md:grid-cols-3">
           {keywordGroups.map((g) => (
-            <article key={g.id} className="flex flex-col rounded-xl border border-slate-200 bg-white p-6">
+            <article key={g.id} className="flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
               <h3 className="text-xl font-extrabold text-navy-900">{g.title}</h3>
               <p className="mt-3 flex-1 leading-7 text-slate-600">{g.text}</p>
               <Link href={g.href} className="mt-5 font-bold text-safety-600 hover:text-safety-700">

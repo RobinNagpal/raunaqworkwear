@@ -24,7 +24,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
-          <Image src="/images/company/logo.webp" alt="" width={48} height={34} priority />
+          <Image src="/images/company/sg-logo.svg" alt="" width={40} height={40} priority unoptimized />
           <span className="whitespace-nowrap leading-tight">
             <span className="block text-lg font-extrabold tracking-tight text-navy-900">{site.name.toUpperCase()}</span>
             <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-safety-600">

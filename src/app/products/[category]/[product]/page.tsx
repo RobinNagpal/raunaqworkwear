@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BrandBadge } from "@/components/Brand";
+import { ColourSwatches } from "@/components/ColourSwatches";
 import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { ImageGallery } from "@/components/ImageGallery";
 import { ProductGrid } from "@/components/ProductCard";
@@ -66,6 +67,8 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
           <p className="mt-4 text-3xl font-extrabold text-navy-800">{formatPrice(product)}</p>
           {product.moq && <p className="mt-1 text-sm text-slate-500">Minimum order quantity: {product.moq}</p>}
           <p className="mt-1 text-sm text-slate-500">Bulk and custom-branding prices on request.</p>
+
+          <ColourSwatches product={product} />
 
           <div className="mt-6">
             <EnquiryButtons subject={`Quote: ${product.name}`} message={message} />

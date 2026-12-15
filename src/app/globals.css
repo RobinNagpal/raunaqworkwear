@@ -24,6 +24,17 @@ body {
   @apply bg-white text-slate-800 antialiased;
 }
 
+/* Headings use the display font loaded in layout.tsx (Barlow Semi Condensed). It is already
+   narrow, so headings drop the tight tracking. Unlayered on purpose: it wins over the
+   tracking-tight utility on the headings. */
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display), var(--font-sans);
+  letter-spacing: 0.005em;
+}
+
 /* A thin hazard stripe used as a section divider. */
 .hazard {
   background-image: repeating-linear-gradient(-45deg, var(--color-safety-500) 0 14px, var(--color-navy-900) 14px 28px);
