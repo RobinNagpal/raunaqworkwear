@@ -42,6 +42,6 @@ export const faqs: { q: string; a: string }[] = [
   },
   {
     q: "Do you deliver across India?",
-    a: `Yes. ${site.name} has supplied buyers in states including Uttar Pradesh, Haryana, Karnataka and Chhattisgarh, and is rated ${site.rating.value.toFixed(1)}/5 from ${site.rating.count} buyer ratings on IndiaMART.`,
+    a: `Yes. ${site.name} supplies buyers across India and is rated ${site.rating.value.toFixed(1)}/5 from ${site.rating.count} buyer ratings on IndiaMART.`,
   },
 ];
