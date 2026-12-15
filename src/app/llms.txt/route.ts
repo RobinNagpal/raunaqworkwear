@@ -3,6 +3,7 @@
 import { categories, formatPrice, productCount, productHref } from "@/lib/catalog";
 import { faqs } from "@/lib/faq";
 import { keywordGroups } from "@/lib/keywords";
+import { regionCount, suppliedCount } from "@/lib/regions";
 import { addressLine, site } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -50,6 +51,7 @@ export function GET() {
     `- [About ${site.name}](${site.url}/about/)`,
     `- [Contact and quote form](${site.url}/contact/)`,
     `- [Size guide: coverall and pant-shirt size charts in inches](${site.url}/size-guide/)`,
+    `- [Locations we serve: supplied to ${suppliedCount} of India's ${regionCount} states and union territories](${site.url}/locations/)`,
     "",
   ];
   // S3 serves .txt without a charset, so spell the rupee sign as INR to keep the file ASCII-safe.
