@@ -49,6 +49,15 @@ const psuShort: Record<string, string> = {
 
 // "How ordering works" steps. No delivery times are promised here: they depend on the
 // order, and the owner has not given standard timelines.
+// Photos from the owner, December 2026 (public/images/dispatch/).
+const dispatchPhotos = [
+  { src: "/images/dispatch/packed-bale-1.webp", width: 676, alt: "A bulk order packed in a white woven sack, strapped for transport", caption: "A bulk order, packed and strapped" },
+  { src: "/images/dispatch/packed-bale-2.webp", width: 676, alt: "Packed bale of uniforms on the factory floor, ready for dispatch", caption: "Ready for dispatch" },
+  { src: "/images/dispatch/packed-bale-3.webp", width: 676, alt: "Strapped bale of workwear next to more packed orders", caption: "Strapped tight for the journey" },
+  { src: "/images/dispatch/woven-label.webp", width: 900, alt: "Red Safeguard Workwear woven label showing size XL, stitched inside a garment", caption: "Our woven Safeguard Workwear label" },
+  { src: "/images/dispatch/label-rolls.webp", width: 674, alt: "Rolls of red Safeguard Workwear woven size labels in sizes L and M", caption: "Woven size labels, ready to stitch" },
+];
+
 const orderSteps = [
   {
     title: "Enquiry",
@@ -349,6 +358,30 @@ export default function Home() {
         className="bg-slate-50"
       >
         <FactoryTour withJsonLd />
+      </Section>
+
+      {/* Packing and dispatch. Buyers' names and addresses were erased from the bale photos
+          (the owner asked for buyer details to be hidden), so none of these name a customer. */}
+      <Section
+        eyebrow="Packed for dispatch"
+        title="Packed, labelled and ready to ship"
+        intro="Bulk orders leave our unit in strapped woven sacks, each one marked for its buyer. Buyer details are hidden in these photos."
+      >
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+          {dispatchPhotos.map((p) => (
+            <figure key={p.src} className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+              <Image
+                src={p.src}
+                alt={p.alt}
+                width={p.width}
+                height={1200}
+                sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 50vw"
+                className="aspect-[3/4] w-full object-cover transition duration-500 hover:scale-105"
+              />
+              <figcaption className="border-t border-slate-100 p-3 text-sm text-slate-600">{p.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
       </Section>
 
       {/* Reviews */}
