@@ -39,3 +39,28 @@ h3,
 .hazard {
   background-image: repeating-linear-gradient(-45deg, var(--color-safety-500) 0 14px, var(--color-navy-900) 14px 28px);
 }
+
+/* Gentle fade-and-rise as a block scrolls into view. Pure CSS (scroll-driven animations): no
+   script, and content is never hidden from search engines. Browsers without support, and
+   visitors who ask for reduced motion, just see the page as it is. The animation finishes
+   once the block is a third of the way into the screen. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

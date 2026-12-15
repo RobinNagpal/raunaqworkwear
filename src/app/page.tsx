@@ -9,6 +9,7 @@ import { ProductGrid } from "@/components/ProductCard";
 import { QuoteForm } from "@/components/QuoteForm";
 import { Section } from "@/components/Section";
 import { categories, featured, productCount } from "@/lib/catalog";
+import { comparison } from "@/lib/comparison";
 import { industries } from "@/lib/industries";
 import { keywordGroups } from "@/lib/keywords";
 import { faqs } from "@/lib/faq";
@@ -283,6 +284,61 @@ export default function Home() {
             </div>
           </div>
         </div>
+      </Section>
+
+      {/* Why Safeguard: our suits next to common shortcuts in low-cost suits (src/lib/comparison.ts). */}
+      <Section
+        eyebrow="Why Safeguard"
+        title="Not all Boiler Suits are made the same"
+        intro="A cheap suit can cost more in the end, if it tears, fades or stops being visible at night. Here is what to check before you buy."
+        className="bg-navy-50"
+      >
+        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+          <table className="w-full text-left text-sm">
+            <thead>
+              <tr>
+                <th scope="col" className="hidden bg-slate-50 px-5 py-4 text-xs font-bold uppercase tracking-wider text-slate-500 md:table-cell md:w-1/5">
+                  What to check
+                </th>
+                <th scope="col" className="bg-navy-900 px-5 py-4 text-white">
+                  <span className="flex items-center gap-2 font-display text-lg font-bold">
+                    <ShieldIcon size={20} className="text-safety-500" /> {site.brand}
+                  </span>
+                </th>
+                <th scope="col" className="bg-slate-100 px-5 py-4 font-display text-lg font-bold text-slate-500">
+                  Many low-cost suits
+                </th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              {comparison.map((row) => (
+                <tr key={row.check} className="align-top">
+                  <th scope="row" className="hidden px-5 py-4 font-bold text-navy-900 md:table-cell">{row.check}</th>
+                  <td className="bg-safety-50/40 px-5 py-4 text-navy-900">
+                    <span className="mb-1 block text-xs font-bold uppercase tracking-wider text-slate-500 md:hidden">{row.check}</span>
+                    <span className="flex gap-2">
+                      <span aria-hidden className="mt-0.5 font-bold text-green-600">✓</span>
+                      {row.safeguard}
+                    </span>
+                  </td>
+                  <td className="px-5 py-4 text-slate-500">
+                    <span className="mb-1 block text-xs font-bold uppercase tracking-wider text-transparent md:hidden" aria-hidden>
+                      {row.check}
+                    </span>
+                    <span className="flex gap-2">
+                      <span aria-hidden className="mt-0.5 font-bold text-red-500">✕</span>
+                      {row.cheap}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-4 text-sm text-slate-500">
+          Ask for a single piece first and check it yourself: feel the fabric, look at the stitching and test the tape with
+          a torch.
+        </p>
       </Section>
 
       {/* Factory tour videos */}
