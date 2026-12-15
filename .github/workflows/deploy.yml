@@ -1,26 +1,37 @@
 name: Deploy
 
-# Builds the static site and uploads it to S3, then clears the CloudFront cache.
-# Needs three repository variables (Settings → Secrets and variables → Actions →
-# Variables), all printed by `terraform output` in infra/:
-#   AWS_ROLE_ARN, S3_BUCKET, CLOUDFRONT_DISTRIBUTION_ID
+# Builds the static site, uploads it to S3 and, once a CloudFront distribution
+# exists, clears its cache.
+#
+# Repository secrets (Settings → Secrets and variables → Actions → Secrets):
+#   AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY  - an IAM user that can write the bucket
+# Optional repository variables (… → Variables):
+#   S3_BUCKET                   - defaults to raunaqworkwear-com-site
+#   AWS_REGION                  - defaults to ap-south-1
+#   CLOUDFRONT_DISTRIBUTION_ID  - the invalidation step is skipped until this is set
 on:
   push:
-    branches: [main]
+    branches:
+      - main
+      # TEMPORARY: lets the upload be tested from the PR before it is merged.
+      # Remove this line after merging.
+      - claude/sweet-wozniak-r6uf9w
   workflow_dispatch:
 
 permissions:
-  id-token: write
   contents: read
 
 concurrency:
   group: deploy
   cancel-in-progress: false
 
+env:
+  S3_BUCKET: ${{ vars.S3_BUCKET || 'raunaqworkwear-com-site' }}
+  AWS_REGION: ${{ vars.AWS_REGION || 'ap-south-1' }}
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    if: vars.S3_BUCKET != ''
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -32,21 +43,26 @@ jobs:
 
       - uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
-          aws-region: ap-south-1
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Show which AWS identity is deploying
+        run: aws sts get-caller-identity --query Arn --output text
 
       - name: Upload hashed assets (cached for a year)
         run: |
-          aws s3 sync out/_next/static "s3://${{ vars.S3_BUCKET }}/_next/static" \
+          aws s3 sync out/_next/static "s3://$S3_BUCKET/_next/static" \
             --cache-control "public, max-age=31536000, immutable"
 
       - name: Upload pages and images (browsers revalidate, edge caches)
         run: |
-          aws s3 sync out "s3://${{ vars.S3_BUCKET }}" --delete \
+          aws s3 sync out "s3://$S3_BUCKET" --delete \
             --exclude "_next/static/*" \
             --cache-control "public, max-age=0, s-maxage=86400, must-revalidate"
 
       - name: Invalidate CloudFront
+        if: vars.CLOUDFRONT_DISTRIBUTION_ID != ''
         run: |
           aws cloudfront create-invalidation \
             --distribution-id "${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}" --paths "/*"

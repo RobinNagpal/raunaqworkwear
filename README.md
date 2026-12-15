@@ -72,15 +72,17 @@ terraform init
 
    This step waits until ACM can validate the certificate over DNS, so it only finishes once step 1 has taken effect.
 
-3. **Connect GitHub:** in this repo, go to *Settings → Secrets and variables → Actions → Variables* and add:
+3. **Connect GitHub:** the deploy workflow logs in with an IAM user's access key. In this repo, go to *Settings → Secrets and variables → Actions* and add:
 
-   | Variable | Value |
-   | --- | --- |
-   | `AWS_ROLE_ARN` | `terraform output -raw deploy_role_arn` |
-   | `S3_BUCKET` | `terraform output -raw bucket` |
-   | `CLOUDFRONT_DISTRIBUTION_ID` | `terraform output -raw cloudfront_distribution_id` |
+   | Kind | Name | Value |
+   | --- | --- | --- |
+   | Secret | `AWS_ACCESS_KEY_ID` | access key of an IAM user that can write the bucket |
+   | Secret | `AWS_SECRET_ACCESS_KEY` | its secret key |
+   | Variable (optional) | `S3_BUCKET` | defaults to `raunaqworkwear-com-site` |
+   | Variable (optional) | `AWS_REGION` | defaults to `ap-south-1` |
+   | Variable | `CLOUDFRONT_DISTRIBUTION_ID` | `terraform output -raw cloudfront_distribution_id`. Until it is set, deploys only upload to S3. |
 
-   GitHub authenticates to AWS through OIDC, so no AWS keys are stored in GitHub. The role it uses can only write to this bucket and invalidate this distribution.
+   That user needs `s3:ListBucket`, `s3:PutObject` and `s3:DeleteObject` on the bucket, and `cloudfront:CreateInvalidation` on the distribution. Terraform also creates an OIDC role (`deploy_role_arn` output) if you'd rather not store keys in GitHub.
 
 To try it without a domain, run `terraform apply -var manage_dns=false`. The site is then served only at the `cloudfront_domain` output.
 
@@ -88,7 +90,7 @@ If the AWS account already has a GitHub OIDC provider, add `-var create_github_o
 
 ### Deploying
 
-Every push to `main` builds the site, syncs `out/` to S3 and invalidates the CloudFront cache. You can also start a deploy by hand from the *Actions* tab (**Deploy → Run workflow**). To deploy manually instead:
+Every push to `main` builds the site, syncs `out/` to S3 and invalidates the CloudFront cache. The workflow prints the AWS identity it is using, which helps when an upload is denied. You can also start a deploy by hand from the *Actions* tab (**Deploy → Run workflow**). To deploy manually instead:
 
 ```bash
 npm run build
