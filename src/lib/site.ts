@@ -24,7 +24,16 @@ export const site = {
     subject: "Independent",
   },
   owner: "Snehlata Bansal",
-  ceo: "H Bansal",
+  ceo: "Harbans Lal Bansal",
+  // Confirmed by the owner, December 2026.
+  ceoBio: "a gold medallist with a master's degree in Chemistry from Guru Nanak Dev University, Amritsar",
+  // Public-sector buyers the company has supplied as a vendor. Confirmed by the owner, December 2026.
+  psuClients: [
+    "Indian Oil Corporation Limited",
+    "Hindustan Petroleum Corporation Limited",
+    "Damodar Valley Corporation",
+    "National Highways Authority of India",
+  ],
   // Keep this identical to the Google Business Profile: search engines match the two.
   address: {
     street: "Shop No. 80, Grain Market, Opposite Shiv Photostat",

@@ -42,34 +42,41 @@ export default function AboutPage() {
       <Section title="Who we are">
         <div className="grid gap-10 lg:grid-cols-5">
           <div className="space-y-5 text-lg leading-8 text-slate-600 lg:col-span-3">
+            {/* Written in the company's own voice. Every fact here comes from src/lib/site.ts
+                or the catalogue; add the founding story here once the owner shares it. */}
             <p>
-              Welcome to Raunaq Traders, where we strive to provide you with top-quality products and exceptional
-              customer service. We have established ourselves as a reputable workwear manufacturer in the clothing
-              industry.
+              We&apos;re {site.name}, a workwear maker in {site.address.locality}, a small town in{" "}
+              {site.address.district} district, Punjab. You&apos;ll find our shop at the Grain Market, and the
+              clothes we make go out under our own brand, {site.brand}.
             </p>
             <p>
-              Our company consists of a team of dedicated professionals who are passionate about what they do. Our
-              manufacturing facility is equipped with state-of-the-art technology and equipment that enable us to
-              produce quality products efficiently.
+              The business is owned by {site.owner} and led by {site.ceo}, {site.ceoBio}.{" "}
+              {site.facts.employees.replace(" People", " people")} work with us across our two production units,
+              cutting, stitching, finishing and checking every garment before it leaves.
             </p>
             <p>
-              We specialize in producing a range of products that cater to different industries, including
-              construction, defence, oil and gas, and many more. Our product portfolio includes well-sewn workwear
-              for your needs. We are committed to providing our clients with products that meet their specifications
-              and exceed their expectations.
+              We are proud to be a vendor to public-sector undertakings, including{" "}
+              {site.psuClients.slice(0, -1).join(", ")} and the {site.psuClients[site.psuClients.length - 1]}.
             </p>
             <p>
-              We work closely with our clients to understand their specific needs and requirements, and our
-              experienced team uses their expertise to tailor solutions to those needs.
+              We make one kind of clothing, and we make it for people who work hard in it: Boiler Suits, Coveralls,
+              Dangri Suits and Industrial Uniforms for refinery crews, construction sites, workshops, ships and
+              factories. A suit that tears on the second day, or a reflective strip that peels off in the wash, lets
+              down the person wearing it. That is what we work to avoid.
             </p>
             <p>
-              Quality is a top priority for our team, and we ensure that each piece we produce undergoes rigorous
-              testing and quality-control checks before it is shipped. Our dedication to quality has earned us a
-              reputation as a reliable manufacturer.
+              Most of our products can be ordered as a single piece, and we think that&apos;s the right way to begin. Feel the
+              fabric, look at the stitching, try the fit, then order for your whole team. Every bulk order can carry
+              your company&apos;s logo and colours.
             </p>
             <p>
-              We value our clients and believe in building long-term relationships with them. Thank you for choosing
-              Raunaq Traders — we look forward to working with you.
+              We are ISO 9001:2015 certified, and {site.rating.count} buyers have rated us{" "}
+              {site.rating.value.toFixed(1)} out of 5 on IndiaMART. Their reviews mention the things we care about
+              most: good fabric, neat stitching and a fair price.
+            </p>
+            <p>
+              If you need workwear, call or WhatsApp us on {site.phones[0]} and tell us what you need. We&apos;ll
+              send you our best price.
             </p>
           </div>
           <aside className="lg:col-span-2">

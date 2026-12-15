@@ -15,6 +15,8 @@ export function GET() {
     "",
     `- Manufacturer: ${site.legalName}, ${addressLine}, ${site.address.country}`,
     `- Brand: ${site.brand}`,
+    `- Owner: ${site.owner}. Led by ${site.ceo}, ${site.ceoBio}`,
+    `- Vendor to public-sector undertakings: ${site.psuClients.join(", ")}`,
     `- Phone and WhatsApp: ${site.phones.join(", ")} (WhatsApp on ${site.phones[0]})`,
     `- Quality: ${site.facts.iso}; GST ${site.facts.gstNumber}, registered ${site.facts.gstRegistered}; IEC ${site.facts.iec}; Udyam (MSME) ${site.facts.udyam}`,
     `- Buyer rating: ${site.rating.value.toFixed(1)}/5 from ${site.rating.count} ratings on IndiaMART (${site.indiamartUrl})`,
