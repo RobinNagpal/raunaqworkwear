@@ -10,6 +10,7 @@ import { phone, site, telHref, whatsappHref } from "@/lib/site";
 const nav = [
   { href: "/", label: "Home" },
   { href: "/products/", label: "Products" },
+  { href: "/locations/", label: "Locations" },
   { href: "/about/", label: "About Us" },
   { href: "/contact/", label: "Contact" },
 ];
