@@ -29,7 +29,12 @@ data "aws_iam_policy_document" "deploy_trust" {
     condition {
       test     = "StringLike"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:${var.github_repository}:ref:refs/heads/main"]
+      # The repository sends its immutable subject (owner@id/repo@id), so accept that as
+      # well as the plain owner/repo form.
+      values = compact([
+        "repo:${var.github_repository}:ref:refs/heads/main",
+        var.github_immutable_subject_prefix != "" ? "${var.github_immutable_subject_prefix}:ref:refs/heads/main" : "",
+      ])
     }
   }
 }

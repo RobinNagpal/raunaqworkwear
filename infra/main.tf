@@ -194,3 +194,14 @@ resource "aws_cloudfront_distribution" "site" {
     minimum_protocol_version       = var.manage_dns ? "TLSv1.2_2021" : null
   }
 }
+
+# Site verification TXT records (Google Search Console, and any later ones such as Bing),
+# all on the apex domain, which can hold only one TXT record set.
+resource "aws_route53_record" "verification" {
+  count   = var.manage_dns && length(var.site_verification_txt) > 0 ? 1 : 0
+  zone_id = aws_route53_zone.site[0].zone_id
+  name    = var.domain_name
+  type    = "TXT"
+  ttl     = 300
+  records = var.site_verification_txt
+}

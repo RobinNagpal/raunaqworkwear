@@ -33,8 +33,20 @@ variable "github_repository" {
   default     = "RobinNagpal/raunaqworkwear"
 }
 
+variable "github_immutable_subject_prefix" {
+  description = "The repository's immutable OIDC subject prefix (repo:owner@id/repo@id), from `gh api repos/OWNER/REPO/actions/oidc/customization/sub`. Empty to accept only the owner/repo form."
+  type        = string
+  default     = "repo:RobinNagpal@745748/raunaqworkwear@1488264224"
+}
+
 variable "create_github_oidc_provider" {
   description = "Set to false if the AWS account already has the token.actions.githubusercontent.com OIDC provider."
   type        = bool
   default     = true
+}
+
+variable "site_verification_txt" {
+  description = "TXT values on the apex domain that prove ownership to search engines, e.g. google-site-verification=..."
+  type        = list(string)
+  default     = ["google-site-verification=CNt0KVupTybeA474Du-IhTBmsui6IZeBRCH2b3L-v0I"]
 }
