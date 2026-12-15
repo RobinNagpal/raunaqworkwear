@@ -43,6 +43,11 @@ export function Footer() {
                 Our TradeIndia catalogue
               </a>
             </li>
+            <li>
+              <a href={site.justdialUrl} className="hover:text-safety-500" target="_blank" rel="noopener noreferrer">
+                Find us on JustDial
+              </a>
+            </li>
           </ul>
         </div>
         <div>

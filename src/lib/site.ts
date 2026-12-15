@@ -49,6 +49,7 @@ export const site = {
   indiamartUrl: "https://www.indiamart.com/raunaq-traders-punjab/",
   // The company's TradeIndia catalogue site, hosted by TradeIndia on the brand's own domain.
   tradeindiaUrl: "https://www.safeguardworkwear.com/",
+  justdialUrl: "https://www.justdial.com/Bhatinda/Raunaq-Traders-Opposite-Shiv-Photostat-Raman/9999PX164-X164-240413130410-M4U1_BZDET",
 } as const;
 
 // The town, for sentences ("a manufacturer in Raman, Bathinda, Punjab 151301").

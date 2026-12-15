@@ -56,6 +56,8 @@ export default function ContactPage() {
               <p>
                 Also on{" "}
                 <a href={site.indiamartUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-white hover:text-safety-500">IndiaMART</a>
+                {", "}
+                <a href={site.justdialUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-white hover:text-safety-500">JustDial</a>
                 {" "}and{" "}
                 <a href={site.tradeindiaUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-white hover:text-safety-500">TradeIndia</a>
               </p>
