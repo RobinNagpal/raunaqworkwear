@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { FactoryTour } from "@/components/FactoryTour";
+import { certificates } from "@/lib/certificates";
 import { PageHeader, Section } from "@/components/Section";
 import { addressLine, site, townLine } from "@/lib/site";
 
@@ -21,6 +22,7 @@ const factsheet: [string, string][] = [
   ["GST Number", site.facts.gstNumber],
   ["GST Registration", site.facts.gstRegistered],
   ["Import Export Code (IEC)", site.facts.iec],
+  ["Udyam (MSME) Registration", site.facts.udyam],
   ["Banker", site.facts.banker],
   ["Quality Standard", site.facts.iso],
 ];
@@ -88,6 +90,43 @@ export default function AboutPage() {
 
       <Section eyebrow="Factory tour" title="Inside our two production units">
         <FactoryTour />
+      </Section>
+
+      <Section
+        eyebrow="Registrations"
+        title="Government registrations and certificates"
+        intro="Every registration below can be checked on the government's own website. Click a certificate to open it full size."
+      >
+        <div className="grid gap-6 md:grid-cols-3">
+          {certificates.map((c) => (
+            <figure key={c.slug} className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <a href={c.image} target="_blank" rel="noopener noreferrer" className="block border-b border-slate-200 bg-slate-50 p-4">
+                <Image
+                  src={c.image}
+                  alt={`${site.name} ${c.title} certificate, ${c.number}`}
+                  width={c.width}
+                  height={c.height}
+                  sizes="(min-width:768px) 30vw, 90vw"
+                  className="mx-auto h-72 w-auto object-contain shadow"
+                />
+              </a>
+              <figcaption className="flex flex-1 flex-col p-5">
+                <h3 className="text-lg font-extrabold text-navy-900">{c.title}</h3>
+                <p className="mt-1 font-mono text-sm font-bold text-safety-600">{c.number}</p>
+                <p className="mt-2 text-sm text-slate-600">{c.issuer}</p>
+                <p className="text-sm text-slate-500">{c.detail}</p>
+                <a
+                  href={c.verifyHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-auto pt-4 text-sm font-bold text-navy-900 hover:text-safety-600"
+                >
+                  {c.verifyLabel} →
+                </a>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
       </Section>
 
       <Section eyebrow="Infrastructure" title="Our factory and certification" className="bg-slate-50">

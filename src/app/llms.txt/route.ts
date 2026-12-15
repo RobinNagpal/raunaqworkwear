@@ -16,7 +16,7 @@ export function GET() {
     `- Manufacturer: ${site.legalName}, ${addressLine}, ${site.address.country}`,
     `- Brand: ${site.brand}`,
     `- Phone and WhatsApp: ${site.phones.join(", ")} (WhatsApp on ${site.phones[0]})`,
-    `- Quality: ${site.facts.iso}; GST ${site.facts.gstNumber}, registered ${site.facts.gstRegistered}`,
+    `- Quality: ${site.facts.iso}; GST ${site.facts.gstNumber}, registered ${site.facts.gstRegistered}; IEC ${site.facts.iec}; Udyam (MSME) ${site.facts.udyam}`,
     `- Buyer rating: ${site.rating.value.toFixed(1)}/5 from ${site.rating.count} ratings on IndiaMART (${site.indiamartUrl})`,
     `- Also listed on: IndiaMART (${site.indiamartUrl}) TradeIndia (${site.tradeindiaUrl}) and JustDial (${site.justdialUrl})`,
     `- Products: ${productCount}, sold across India; bulk orders and custom colours on request`,

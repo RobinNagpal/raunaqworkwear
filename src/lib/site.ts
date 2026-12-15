@@ -38,10 +38,11 @@ export const site = {
     natureOfBusiness: "Manufacturer",
     additionalBusiness: ["Works Contract", "Retail Business", "Wholesale Business", "Supplier of Services"],
     legalStatus: "Proprietorship",
-    employees: "26 to 50 People",
+    employees: "Around 60 People", // confirmed by the owner, December 2026
     gstNumber: "03ADQPB6566K1ZA",
     gstRegistered: "2018",
     iec: "ADQPB6566K",
+    udyam: "UDYAM-PB-03-0010186",
     banker: "HDFC Bank",
     iso: "ISO 9001:2015 (Certificate No. 24MEQRB82)",
   },
