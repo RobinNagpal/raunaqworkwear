@@ -34,6 +34,24 @@ export const site = {
     "Damodar Valley Corporation",
     "National Highways Authority of India",
   ],
+  // Refinery and petrochemical plant locations the company serves. From the owner, December 2026.
+  refinerySites: [
+    "Raman Mandi (Bathinda)",
+    "Panipat",
+    "Pachpadra (Balotra)",
+    "Mathura",
+    "Barauni (Begusarai)",
+    "Paradip (Jagatsinghpur)",
+    "Numaligarh (Golaghat)",
+    "Dahej (Bharuch)",
+    "Bina (Sagar)",
+    "Koyali (Vadodara)",
+    "Manali (Chennai, CPCL)",
+  ],
+  // LPG brands whose bottling plants the company serves ("almost all" of them). From the owner, December 2026.
+  lpgBottlers: ["Indane (IOCL)", "HP Gas (HPCL)", "Bharatgas (BPCL)"],
+  // Shipyards the company serves. From the owner, December 2026.
+  shipyards: ["Karwar (Karnataka)", "Cochin (Kerala)", "Visakhapatnam (Andhra Pradesh)"],
   // Keep this identical to the Google Business Profile: search engines match the two.
   address: {
     street: "Shop No. 80, Grain Market, Opposite Shiv Photostat",

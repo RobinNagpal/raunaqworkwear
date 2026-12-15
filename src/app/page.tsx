@@ -167,6 +167,34 @@ export default function Home() {
             ))}
           </ul>
         </div>
+        <div className="mx-auto max-w-7xl border-t border-white/10 px-4 py-6 sm:px-6 lg:px-8">
+          <h3 className="text-sm font-bold text-white">
+            Serving major Indian refinery and petrochemical plant locations
+          </h3>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {site.refinerySites.map((place) => (
+              <li key={place} className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-navy-100">
+                {place}
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-5 text-sm font-bold text-white">Also serving almost all LPG bottling plants</h3>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {site.lpgBottlers.map((brand) => (
+              <li key={brand} className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-navy-100">
+                {brand}
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-5 text-sm font-bold text-white">Also serving major shipyards</h3>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {site.shipyards.map((place) => (
+              <li key={place} className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-navy-100">
+                {place}
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       {/* Shop by industry */}
