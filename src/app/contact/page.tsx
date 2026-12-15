@@ -3,7 +3,7 @@ import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { QuoteForm } from "@/components/QuoteForm";
 import { PageHeader } from "@/components/Section";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { addressLine, site, telHref, whatsappHref } from "@/lib/site";
+import { addressLine, mapsHref, site, telHref, whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -19,7 +19,12 @@ export default function ContactPage() {
           <div className="rounded-2xl bg-navy-900 p-6 text-white">
             <h2 className="text-lg font-extrabold">{site.legalName}</h2>
             <address className="mt-4 space-y-3 text-sm not-italic text-navy-100">
-              <p>{addressLine}, {site.address.country}</p>
+              <p>
+                {addressLine}, {site.address.country}
+                <a href={mapsHref} target="_blank" rel="noopener noreferrer" className="mt-1 block font-bold text-white hover:text-safety-500">
+                  Get directions on Google Maps →
+                </a>
+              </p>
               <p>Contact person: {site.owner} (Owner)</p>
               <div className="flex gap-1">
                 <span>Phone:</span>
@@ -56,7 +61,7 @@ export default function ContactPage() {
           <div className="overflow-hidden rounded-2xl border border-slate-200">
             <iframe
               title="Map of Raman, Bathinda, Punjab"
-              src="https://www.google.com/maps?q=Raman,+Bathinda,+Punjab+151301&output=embed"
+              src={`https://www.google.com/maps?q=${encodeURIComponent(`${addressLine}, ${site.address.country}`)}&output=embed`}
               className="h-64 w-full"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

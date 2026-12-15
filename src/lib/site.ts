@@ -25,7 +25,9 @@ export const site = {
   },
   owner: "Snehlata Bansal",
   ceo: "H Bansal",
+  // Keep this identical to the Google Business Profile: search engines match the two.
   address: {
+    street: "Shop No. 80, Grain Market, Opposite Shiv Photostat",
     locality: "Raman",
     district: "Bathinda",
     state: "Punjab",
@@ -47,7 +49,14 @@ export const site = {
   indiamartUrl: "https://www.indiamart.com/raunaq-traders-punjab/",
 } as const;
 
-export const addressLine = `${site.address.locality}, ${site.address.district}, ${site.address.state} ${site.address.postalCode}`;
+// The town, for sentences ("a manufacturer in Raman, Bathinda, Punjab 151301").
+export const townLine = `${site.address.locality}, ${site.address.district}, ${site.address.state} ${site.address.postalCode}`;
+// The full postal address, wherever the address is shown.
+export const addressLine = `${site.address.street}, ${townLine}`;
+
+export const mapsHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+  `${site.name}, ${addressLine}, ${site.address.country}`,
+)}`;
 
 export const phone = site.phones[0];
 

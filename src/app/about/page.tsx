@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { PageHeader, Section } from "@/components/Section";
-import { addressLine, site } from "@/lib/site";
+import { addressLine, site, townLine } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: `About ${site.legalName}, maker of ${site.brand} and a workwear manufacturer in ${addressLine}.`,
+  description: `About ${site.legalName}, maker of ${site.brand} and a workwear manufacturer in ${townLine}.`,
 };
 
 const factsheet: [string, string][] = [

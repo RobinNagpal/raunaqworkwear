@@ -3,7 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { MobileContactBar } from "@/components/MobileContactBar";
 import { allKeywords } from "@/lib/keywords";
-import { addressLine, site } from "@/lib/site";
+import { mapsHref, site } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -37,11 +37,12 @@ const jsonLd = {
     addressRegion: site.address.state,
     postalCode: site.address.postalCode,
     addressCountry: "IN",
-    streetAddress: addressLine,
+    streetAddress: site.address.street,
   },
   aggregateRating: { "@type": "AggregateRating", ratingValue: site.rating.value, reviewCount: site.rating.count },
   // Other profiles of the same business, so search engines and AI assistants link them.
   sameAs: [site.indiamartUrl],
+  hasMap: mapsHref,
   areaServed: { "@type": "Country", name: "India" },
 };
 

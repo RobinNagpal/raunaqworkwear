@@ -3,7 +3,7 @@
 // search engines and AI assistants find short, quotable answers. Keep every answer factual:
 // prices and counts are computed from the catalogue, never typed in.
 import { categories, productCount } from "@/lib/catalog";
-import { addressLine, site } from "@/lib/site";
+import { site, townLine } from "@/lib/site";
 
 const prices = categories.flatMap((c) => c.products.map((p) => p.price)).filter((p): p is number => p != null);
 const inr = (n: number) => `₹${n.toLocaleString("en-IN")}`;
@@ -14,7 +14,7 @@ const onePieceCount = categories.flatMap((c) => c.products).filter((p) => p.moq 
 export const faqs: { q: string; a: string }[] = [
   {
     q: "Who manufactures Safeguard Workwear?",
-    a: `${site.brand} is made by ${site.legalName}, a workwear manufacturer in ${addressLine}, India. The company is ISO 9001:2015 certified and GST registered since ${site.facts.gstRegistered}.`,
+    a: `${site.brand} is made by ${site.legalName}, a workwear manufacturer in ${townLine}, India. The company is ISO 9001:2015 certified and GST registered since ${site.facts.gstRegistered}.`,
   },
   {
     q: "Where can I buy boiler suits, coveralls and dangri suits in India?",
