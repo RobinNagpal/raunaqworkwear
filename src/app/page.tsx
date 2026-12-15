@@ -9,7 +9,14 @@ import { Section } from "@/components/Section";
 import { categories, featured, productCount } from "@/lib/catalog";
 import { industries } from "@/lib/industries";
 import { keywordGroups } from "@/lib/keywords";
+import { faqs } from "@/lib/faq";
 import { reviews, site } from "@/lib/site";
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
 
 // Trust strip under the hero. Every claim here comes from src/lib/site.ts.
 const trust = [
@@ -194,6 +201,22 @@ export default function Home() {
                 <span className="block text-xs text-slate-400">Bought: {r.product}</span>
               </figcaption>
             </figure>
+          ))}
+        </div>
+      </Section>
+
+      {/* FAQ: short factual answers for buyers, search engines and AI assistants. */}
+      <Section eyebrow="FAQ" title="Questions buyers ask">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+        <div className="divide-y divide-slate-200 overflow-hidden rounded-2xl border border-slate-200">
+          {faqs.map((f, i) => (
+            <details key={f.q} className="group bg-white open:bg-slate-50" open={i === 0}>
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 font-bold text-navy-900 hover:text-safety-600 [&::-webkit-details-marker]:hidden">
+                <h3>{f.q}</h3>
+                <span aria-hidden className="text-xl text-safety-500 transition group-open:rotate-45">+</span>
+              </summary>
+              <p className="px-5 pb-5 leading-7 text-slate-600">{f.a}</p>
+            </details>
           ))}
         </div>
       </Section>

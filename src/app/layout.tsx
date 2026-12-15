@@ -40,6 +40,9 @@ const jsonLd = {
     streetAddress: addressLine,
   },
   aggregateRating: { "@type": "AggregateRating", ratingValue: site.rating.value, reviewCount: site.rating.count },
+  // Other profiles of the same business, so search engines and AI assistants link them.
+  sameAs: [site.indiamartUrl],
+  areaServed: { "@type": "Country", name: "India" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
