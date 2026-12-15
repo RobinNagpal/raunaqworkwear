@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { BrandMark, ShieldIcon } from "@/components/Brand";
 import { EnquiryButtons } from "@/components/EnquiryButtons";
+import { FactoryTour } from "@/components/FactoryTour";
 import { IndustryTabs } from "@/components/IndustryTabs";
 import { ProductGrid } from "@/components/ProductCard";
 import { QuoteForm } from "@/components/QuoteForm";
@@ -181,6 +182,16 @@ export default function Home() {
             </div>
           </div>
         </div>
+      </Section>
+
+      {/* Factory tour videos */}
+      <Section
+        eyebrow="Factory tour"
+        title="See our two production units"
+        intro="Walk through our stitching floors, where every Safeguard Workwear boiler suit and uniform is cut, sewn and finished."
+        className="bg-slate-50"
+      >
+        <FactoryTour withJsonLd />
       </Section>
 
       {/* Reviews */}
