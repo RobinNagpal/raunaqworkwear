@@ -8,6 +8,7 @@ export type SizeTable = {
   title: string;
   measures: string[];
   rows: { size: string; values: number[] }[];
+  note?: string;
 };
 
 export type SizeChart = { id: "coverall" | "pant-shirt"; title: string; appliesTo: string; tables: SizeTable[] };
@@ -21,12 +22,16 @@ export const coverallChart: SizeChart = {
       id: "coverall",
       title: "One-piece suit",
       measures: ["Chest", "Waist", "Body length"],
+      note: "Body length is measured from the neck to the ankle.",
       rows: [
         { size: "M", values: [40, 38, 60] },
         { size: "L", values: [44, 40, 60] },
         { size: "XL", values: [46, 42, 62] },
         { size: "XXL", values: [48, 44, 62] },
         { size: "XXXL", values: [52, 48, 62] },
+        // Not on the original chart: the owner asked for 4XL as XXXL + 2" chest and waist
+        // (December 2026), and body length + 2".
+        { size: "4XL", values: [54, 50, 64] },
       ],
     },
   ],
