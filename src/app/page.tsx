@@ -39,12 +39,14 @@ const features = [
   "Your company logo and colours on bulk orders",
 ];
 
-// Short names for the public-sector clients in site.psuClients.
-const psuShort: Record<string, string> = {
-  "Indian Oil Corporation Limited": "IOCL",
-  "Hindustan Petroleum Corporation Limited": "HPCL",
-  "Damodar Valley Corporation": "DVC",
-  "National Highways Authority of India": "NHAI",
+// Short names and logos for the public-sector clients in site.psuClients. The owner
+// confirmed in December 2026 that the company has permission to show these logos.
+// Logo files are from Wikipedia (public/images/psu/).
+const psu: Record<string, { short: string; logo: string }> = {
+  "Indian Oil Corporation Limited": { short: "IOCL", logo: "/images/psu/iocl.svg" },
+  "Hindustan Petroleum Corporation Limited": { short: "HPCL", logo: "/images/psu/hpcl.svg" },
+  "Damodar Valley Corporation": { short: "DVC", logo: "/images/psu/dvc.svg" },
+  "National Highways Authority of India": { short: "NHAI", logo: "/images/psu/nhai.svg" },
 };
 
 // "How ordering works" steps. No delivery times are promised here: they depend on the
@@ -139,7 +141,7 @@ export default function Home() {
         </dl>
       </section>
 
-      {/* Public-sector clients. Names as text only: using their logos needs their permission. */}
+      {/* Public-sector clients, with their logos (permission confirmed by the owner). */}
       <section className="bg-navy-900 text-white" aria-labelledby="psu-heading">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 py-8 sm:px-6 lg:flex-row lg:items-center lg:gap-10 lg:px-8">
           <div className="shrink-0 lg:max-w-[14rem]">
@@ -151,9 +153,16 @@ export default function Home() {
           </div>
           <ul className="grid flex-1 grid-cols-2 gap-3 lg:grid-cols-4">
             {site.psuClients.map((name) => (
-              <li key={name} className="rounded-lg border border-white/10 bg-white/5 px-4 py-3">
-                <span className="block font-display text-2xl font-extrabold tracking-wide text-white">{psuShort[name] ?? name}</span>
-                <span className="block text-xs leading-5 text-navy-200">{name}</span>
+              <li key={name} className="flex flex-col items-start gap-2 rounded-lg bg-white px-3 py-3 text-navy-900 sm:flex-row sm:items-center sm:gap-3">
+                {psu[name] && (
+                  // Plain <img>: SVG logos need no resizing.
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={psu[name].logo} alt={`${name} logo`} width={56} height={56} className="h-12 w-12 shrink-0 object-contain sm:h-14 sm:w-14" />
+                )}
+                <span className="min-w-0">
+                  <span className="block font-display text-xl font-extrabold tracking-wide">{psu[name]?.short ?? name}</span>
+                  <span className="block text-xs leading-4 text-slate-600">{name}</span>
+                </span>
               </li>
             ))}
           </ul>
