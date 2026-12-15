@@ -50,3 +50,9 @@ jobs:
         run: |
           aws cloudfront create-invalidation \
             --distribution-id "${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}" --paths "/*"
+
+      # Ask Bing and the other IndexNow search engines to recrawl. A failure here does not
+      # fail the deploy: the site is already live.
+      - name: Notify search engines (IndexNow)
+        continue-on-error: true
+        run: node scripts/indexnow.mjs
