@@ -17,12 +17,12 @@ export const faqs: { q: string; a: string }[] = [
     a: `${site.brand} is made by ${site.legalName}, a workwear manufacturer in ${townLine}, India. The company is ISO 9001:2015 certified and GST registered since ${site.facts.gstRegistered}.`,
   },
   {
-    q: "Where can I buy boiler suits, coveralls and dangri suits in India?",
-    a: `${site.legalName} manufactures and sells ${productCount}+ boiler suits, coveralls, safety dangri suits and industrial uniforms under the ${site.brand} brand, directly from its factory in ${site.address.district}, ${site.address.state}. Order by phone or WhatsApp on ${site.phones[0]}, or through ${site.url}.`,
+    q: "Where can I buy Boiler Suits, Coveralls and Dangri Suits in India?",
+    a: `${site.legalName} manufactures and sells ${productCount}+ Boiler Suits, Coveralls, Safety Dangri Suits and Industrial Uniforms under the ${site.brand} brand, directly from its factory in ${site.address.district}, ${site.address.state}. Order by phone or WhatsApp on ${site.phones[0]}, or through ${site.url}.`,
   },
   {
-    q: "What is the price of a boiler suit?",
-    a: `${site.brand} boiler suits, coveralls and uniforms are listed from ${priceRange.min} to ${priceRange.max} per piece or set, depending on fabric, GSM and design. Bulk and custom-branding prices are given on request.`,
+    q: "What is the price of a Boiler Suit?",
+    a: `${site.brand} Boiler Suits, Coveralls and uniforms are listed from ${priceRange.min} to ${priceRange.max} per piece or set, depending on fabric, GSM and design. Bulk and custom-branding prices are given on request.`,
   },
   {
     q: "What is the minimum order quantity?",
@@ -30,15 +30,15 @@ export const faqs: { q: string; a: string }[] = [
   },
   {
     q: "Which fabrics are available?",
-    a: "Cotton drill, twill cotton, polycotton (60:40 and 65:35), polyester and blended cotton, in GSM from about 180 to 240, with reflective tape options from 1 inch to 50 mm.",
+    a: "Cotton drill, twill cotton, poly-cotton (60:40 and 65:35), polyester and blended cotton, in GSM from about 180 to 240, with reflective tape options from 1 inch to 50 mm.",
   },
   {
-    q: "Can you make boiler suits in our colours with our company logo?",
+    q: "Can you make Boiler Suits in our colours with our company logo?",
     a: "Yes. Most products can be made in other colours on order, and several uniforms are offered with logo embroidery or printing. Share your colour, quantity and sizes for a quote.",
   },
   {
     q: "Which industries do you supply?",
-    a: "Oil and gas (boiler suits made for IOCL, HPCL and BPCL work), construction, marine, municipal sanitation (Safai Mitra), factories, mechanic workshops and security.",
+    a: "Oil and gas (Boiler Suits made for IOCL, HPCL and BPCL work), construction, marine, municipal sanitation (Safai Mitra), factories, mechanic workshops and security.",
   },
   {
     q: "Do you deliver across India?",

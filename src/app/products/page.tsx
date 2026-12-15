@@ -6,7 +6,7 @@ import { categories, productCount } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "All Products",
-  description: "Boiler suits, coveralls, safety dangri suits, mechanic, worker and security uniforms with prices.",
+  description: "Boiler Suits, Coveralls, Safety Dangri Suits, mechanic, worker and security uniforms with prices.",
 };
 
 export default function ProductsPage() {

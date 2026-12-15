@@ -7,7 +7,7 @@ import { addressLine, mapsHref, site, telHref, whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: `Contact ${site.legalName} for boiler suits, coveralls and industrial uniforms. Call ${site.phones.join(" or ")}.`,
+  description: `Contact ${site.legalName} for Boiler Suits, Coveralls and Industrial Uniforms. Call ${site.phones.join(" or ")}.`,
 };
 
 export default function ContactPage() {

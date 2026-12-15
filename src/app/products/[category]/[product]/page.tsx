@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/products/[categor
   if (!p) return {};
   return {
     title: `${p.name} | ${site.brand}`,
-    description: `${site.brand} ${p.name} — ${formatPrice(p)}. ${p.features.slice(0, 3).join(". ")}`,
+    description: `${site.brand} ${p.name} — ${formatPrice(p)}. ${p.features.slice(0, 3).map((f) => `${f}.`).join(" ")}`,
     openGraph: { images: p.images.slice(0, 1) },
   };
 }

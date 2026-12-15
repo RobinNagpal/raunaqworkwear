@@ -9,9 +9,9 @@ export const site = {
   // The company's product brand. Shown on every product and prominently on the home page.
   brand: "Safeguard Workwear",
   url: "https://raunaqworkwear.com",
-  tagline: "Manufacturer of industrial uniforms, boiler suits & safety dangri suits",
+  tagline: "Manufacturer of Industrial Uniforms, Boiler Suits & Safety Dangri Suits",
   description:
-    "Raunaq Traders is a workwear manufacturer in Raman, Bathinda (Punjab) making Safeguard Workwear boiler suits, coveralls, safety dangri suits and industrial uniforms for oil & gas, construction, defence, marine and manufacturing.",
+    "Raunaq Traders is a workwear manufacturer in Raman, Bathinda (Punjab) making Safeguard Workwear Boiler Suits, Coveralls, Safety Dangri Suits and Industrial Uniforms for oil & gas, construction, defence, marine and manufacturing.",
   // The first number is the main one, used where only one number fits (header, call buttons).
   phones: ["+91 70875 64617", "+91 98159 43349"],
   whatsapp: "917087564617", // country code + number, digits only. Same as the main phone number.

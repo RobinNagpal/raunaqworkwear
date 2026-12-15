@@ -17,7 +17,7 @@ const INDUSTRIES = [
   {
     id: "construction",
     name: "Construction",
-    text: "Hard-wearing coveralls and pant-shirt sets with reflective tape for site crews.",
+    text: "Hard-wearing Coveralls and pant-shirt sets with reflective tape for site crews.",
     products: [
       ["industrial-worker-uniform", "construction-workers-uniform"],
       ["industrial-uniform", "boiler-suits-manufacturer"],
@@ -28,7 +28,7 @@ const INDUSTRIES = [
   {
     id: "marine",
     name: "Marine",
-    text: "Navy boiler suits for merchant navy, ship and port work.",
+    text: "Navy Boiler Suits for merchant navy, ship and port work.",
     products: [
       ["industrial-uniform", "navy-boiler-suit-for-marine"],
       ["industrial-uniform", "240-gsm-pure-cotton-boiler-suit"],

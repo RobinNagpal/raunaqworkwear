@@ -20,14 +20,48 @@ export type Category = {
   products: Product[];
 };
 
+// Tidies the punctuation of text copied from IndiaMART, which is typed by hand and
+// inconsistent: "No. Of pockets : 6", "pockets- 5", "flap... Could be", "Two way zipper".
+// Applied here rather than in catalog.json, so a re-import keeps the fixes.
+export function tidy(text: string) {
+  return text
+    .replace(/\.{2,}\s*/g, ". ") // "flap... Could" -> "flap. Could"
+    .replace(/\s+:\s*/g, ": ") // "pockets : 6" -> "pockets: 6"
+    .replace(/\b(pockets?)\s*-\s*(\d)/gi, "$1: $2") // "pockets- 5" -> "pockets: 5"
+    .replace(/\bNo\.? of pockets:? (\d+)(?: pockets)?\b/gi, "No. of pockets: $1") // "No Of Pockets 4 Pockets" -> "No. of pockets: 4"
+    .replace(/\b(\d+) MM\b/g, "$1 mm")
+    .replace(/\b(two|one) (inch)\b/gi, "$1-$2")
+    .replace(/\b(two|2) (way)\b/gi, "$1-$2") // "Two way" -> "Two-way"
+    .replace(/\b(one|two|three|1|2|3) (piece)\b/gi, "$1-$2") // "2 piece" -> "2-piece"
+    .replace(/\b(retro) (reflective)\b/gi, "$1-$2")
+    .replace(/\b(high) (visibility)\b/gi, "$1-$2")
+    .replace(/\b(poly) (cotton)\b/gi, "$1-$2")
+    .replace(/\breflector knees\b/g, "reflector on knees")
+    // The main product lines are always written in capitals across the site.
+    .replace(/\b(safety )?dangri suit(s?)\b/gi, (_m, safety, s) => `${safety ? "Safety " : ""}Dangri Suit${s}`)
+    .replace(/\bboiler suit(s?)\b/gi, "Boiler Suit$1")
+    .replace(/\bindustrial uniform(s?)\b/gi, "Industrial Uniform$1")
+    .replace(/(?<![-/\w])coverall(s?)(?![-\w])/g, "Coverall$1")
+    .replace(/\s{2,}/g, " ")
+    .trim()
+    .replace(/^[a-z]/, (ch) => ch.toUpperCase());
+}
+
 // Every product is sold under the company's brand. The imported data spells it several
 // ways ("Safeguard", "Safe Guard Workwear SG", ...) or leaves it out, so replace whatever
 // it has with one "Brand" row at the top of the specifications.
 export const categories = (data as unknown as Category[]).map((c) => ({
   ...c,
+  name: tidy(c.name),
+  description: tidy(c.description),
   products: c.products.map((p) => ({
     ...p,
-    specs: [["Brand", site.brand], ...p.specs.filter(([k]) => k.toLowerCase() !== "brand")] as [string, string][],
+    name: tidy(p.name),
+    features: p.features.map(tidy),
+    specs: [
+      ["Brand", site.brand],
+      ...p.specs.filter(([k]) => k.toLowerCase() !== "brand").map(([k, v]) => [tidy(k), tidy(v)]),
+    ] as [string, string][],
   })),
 }));
 

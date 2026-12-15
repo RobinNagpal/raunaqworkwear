@@ -41,7 +41,7 @@ export default async function CategoryPage({ params }: PageProps<"/products/[cat
         <div className="mt-14 rounded-2xl bg-navy-50 p-8">
           <h2 className="text-xl font-extrabold text-navy-900">Looking for something specific?</h2>
           <p className="mt-2 text-slate-600">
-            We make {category.name.toLowerCase()} in your colours, fabric and sizes, with your logo. Call us for a quote.
+            We make {category.name} in your colours, fabric and sizes, with your logo. Call us for a quote.
           </p>
           <div className="mt-5">
             <EnquiryButtons subject={`Enquiry: ${category.name}`} message={`Hello, I would like a quote for ${category.name}.`} />

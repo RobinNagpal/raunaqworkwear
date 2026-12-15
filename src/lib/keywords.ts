@@ -16,11 +16,11 @@ export type KeywordGroup = {
 export const keywordGroups: KeywordGroup[] = [
   {
     id: "boiler-suit",
-    title: "Boiler suits",
+    title: "Boiler Suits",
     href: "/products/industrial-uniform/",
-    linkText: "See boiler suits",
+    linkText: "See Boiler Suits",
     text:
-      "Industrial boiler suits for men in 100% cotton or poly-cotton, with reflective tape. Made in orange, navy, blue and khaki, as one-piece or two-piece boiler suits, for welding, marine and merchant navy work, and ONGC and IOCL uniforms. We are boiler suit manufacturers and sell wholesale.",
+      "Industrial Boiler Suits for men in 100% cotton or poly-cotton, with reflective tape. Made in orange, navy, blue and khaki, as one-piece or two-piece Boiler Suits, for welding, marine and merchant navy work, and ONGC and IOCL uniforms. We are Boiler Suit manufacturers and sell wholesale.",
     keywords: [
       "Boiler Suit for Men",
       "Boiler Suit Men's",
@@ -41,7 +41,7 @@ export const keywordGroups: KeywordGroup[] = [
       "Boiler Suit Wholesale",
       "Industrial Boiler Suit",
       "Coverall Boiler Suit",
-      "2 piece coverall",
+      "2 piece Coverall",
       "ONGC Uniform",
       "IOCL Uniform",
     ],
@@ -50,14 +50,14 @@ export const keywordGroups: KeywordGroup[] = [
     id: "coverall",
     title: "Coveralls",
     href: "/products/worker-uniform/",
-    linkText: "See coveralls",
+    linkText: "See Coveralls",
     text:
-      "Industrial and safety coveralls for men, for the oil and gas industry, factories and cleaning crews. Coverall suits and coverall uniforms with reflectors, in navy and orange, with your company logo on bulk orders. Coverall manufacturers in India, from single PPE coveralls to coverall dress for whole teams of workers.",
+      "Industrial and safety Coveralls for men, for the oil and gas industry, factories and cleaning crews. Coverall suits and Coverall uniforms with reflectors, in navy and orange, with your company logo on bulk orders. Coverall manufacturers in India, from single PPE Coveralls to Coverall dress for whole teams of workers.",
     keywords: [
       "Coverall for oil and gas industry",
       "Coverall for men",
       "Coverall with reflector",
-      "Coverall boiler suit",
+      "Coverall Boiler Suit",
       "Coverall dress",
       "Coverall dress for workers",
       "Coverall jacket",
@@ -69,17 +69,17 @@ export const keywordGroups: KeywordGroup[] = [
       "Coverall suit",
       "Coverall uniform",
       "Coverall cleaning",
-      "Industrial coverall",
-      "Safety coverall",
+      "Industrial Coverall",
+      "Safety Coverall",
     ],
   },
   {
     id: "dangri",
-    title: "Dangri suits",
+    title: "Dangri Suits",
     href: "/products/safety-dangri-suit/",
-    linkText: "See dangri suits",
+    linkText: "See Dangri Suits",
     text:
-      "Cotton dangri for men: one-piece dangri suits and dangri dress with reflective tape, and dangri tops with full sleeves. Hard-wearing dangri uniform and industrial dress for refinery, factory and site work, in cotton and poly-cotton.",
+      "Cotton dangri for men: one-piece Dangri Suits and dangri dress with reflective tape, and dangri tops with full sleeves. Hard-wearing dangri uniform and industrial dress for refinery, factory and site work, in cotton and poly-cotton.",
     keywords: [
       "Dangri for men",
       "Cotton Dangri for men",
@@ -88,7 +88,7 @@ export const keywordGroups: KeywordGroup[] = [
       "Dangri dress for men",
       "Dangri clothes",
       "Dangri one piece",
-      "Dangri suit",
+      "Dangri Suit",
       "Dangri pant",
       "Dangri top",
       "Dangri uniform",

@@ -22,7 +22,7 @@ export const factoryVideos: FactoryVideo[] = [
     slug: "factory-unit-1",
     title: "Factory tour: Unit 1",
     description:
-      "Tailors stitching orange boiler suits on the production floor, and fabric being cut for the next batch.",
+      "Tailors stitching orange Boiler Suits on the production floor, and fabric being cut for the next batch.",
     src: "/videos/factory-unit-1.mp4",
     poster: "/videos/factory-unit-1.webp",
     duration: "PT33S",

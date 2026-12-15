@@ -46,7 +46,7 @@ export default function Home() {
           <div className="lg:pt-6">
             <BrandMark />
             <h1 className="mt-8 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-              Boiler suits, coveralls &amp; <span className="text-safety-500">industrial uniforms</span> built for hard work
+              Boiler Suits, Coveralls &amp; <span className="text-safety-500">Industrial Uniforms</span> built for hard work
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-8 text-navy-100">
               {site.brand} is made by {site.legalName}: well-sewn workwear for oil &amp; gas, construction,
@@ -131,7 +131,7 @@ export default function Home() {
       {/* What we make: copy written around the search keywords in src/lib/keywords.ts */}
       <Section
         eyebrow="What we make"
-        title="Boiler suits, coveralls and dangri suits"
+        title="Boiler Suits, Coveralls and Dangri Suits"
         intro="Workwear for men, made in our own factory in Punjab and supplied across India, from a single piece to wholesale orders."
         className="border-t border-slate-200"
       >
@@ -178,7 +178,7 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-2 gap-4">
             <div className="relative col-span-2 aspect-[4/3] overflow-hidden rounded-2xl">
-              <Image src="/images/company/manufacturing-unit.webp" alt="Tailors stitching orange boiler suits in the Raunaq Traders manufacturing unit" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
+              <Image src="/images/company/manufacturing-unit.webp" alt="Tailors stitching orange Boiler Suits in the Raunaq Traders manufacturing unit" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
             </div>
           </div>
         </div>
@@ -188,7 +188,7 @@ export default function Home() {
       <Section
         eyebrow="Factory tour"
         title="See our two production units"
-        intro="Walk through our stitching floors, where every Safeguard Workwear boiler suit and uniform is cut, sewn and finished."
+        intro="Walk through our stitching floors, where every Safeguard Workwear Boiler Suit and uniform is cut, sewn and finished."
         className="bg-slate-50"
       >
         <FactoryTour withJsonLd />
