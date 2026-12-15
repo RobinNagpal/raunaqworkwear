@@ -24,7 +24,7 @@ export function ProductCard({ category, product }: { category: Category; product
               className="object-contain p-3 transition duration-500 ease-out group-hover:scale-110"
             />
           ) : null}
-          {/* Bottom corner: some product photos have size labels printed along the top. */}
+          {/* Bottom corner: the top of many photos is taken up by the model's head. */}
           <BrandBadge className="absolute bottom-2 left-2" />
         </div>
         <div className="flex flex-1 flex-col border-t border-slate-100 p-4 pb-3">
