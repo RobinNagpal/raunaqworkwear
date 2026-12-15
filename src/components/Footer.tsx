@@ -38,6 +38,11 @@ export function Footer() {
                 Reviews on IndiaMART
               </a>
             </li>
+            <li>
+              <a href={site.tradeindiaUrl} className="hover:text-safety-500" target="_blank" rel="noopener noreferrer">
+                Our TradeIndia catalogue
+              </a>
+            </li>
           </ul>
         </div>
         <div>

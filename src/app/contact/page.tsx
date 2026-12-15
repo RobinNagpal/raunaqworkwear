@@ -53,6 +53,12 @@ export default function ContactPage() {
                 </p>
               )}
               <p>GST: {site.facts.gstNumber}</p>
+              <p>
+                Also on{" "}
+                <a href={site.indiamartUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-white hover:text-safety-500">IndiaMART</a>
+                {" "}and{" "}
+                <a href={site.tradeindiaUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-white hover:text-safety-500">TradeIndia</a>
+              </p>
             </address>
             <div className="mt-6">
               <EnquiryButtons dark subject="Workwear enquiry" message={`Hello ${site.name}, I would like a quote for workwear.`} />

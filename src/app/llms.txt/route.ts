@@ -18,6 +18,7 @@ export function GET() {
     `- Phone and WhatsApp: ${site.phones.join(", ")} (WhatsApp on ${site.phones[0]})`,
     `- Quality: ${site.facts.iso}; GST ${site.facts.gstNumber}, registered ${site.facts.gstRegistered}`,
     `- Buyer rating: ${site.rating.value.toFixed(1)}/5 from ${site.rating.count} ratings on IndiaMART (${site.indiamartUrl})`,
+    `- Also listed on: IndiaMART (${site.indiamartUrl}) and TradeIndia (${site.tradeindiaUrl})`,
     `- Products: ${productCount}, sold across India; bulk orders and custom colours on request`,
     "",
     "## What we make",

@@ -47,6 +47,8 @@ export const site = {
   },
   rating: { value: 5.0, count: 38, userSatisfaction: 95, quality: 100, delivery: 95, response: 95 },
   indiamartUrl: "https://www.indiamart.com/raunaq-traders-punjab/",
+  // The company's TradeIndia catalogue site, hosted by TradeIndia on the brand's own domain.
+  tradeindiaUrl: "https://www.safeguardworkwear.com/",
 } as const;
 
 // The town, for sentences ("a manufacturer in Raman, Bathinda, Punjab 151301").
