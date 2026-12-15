@@ -46,6 +46,7 @@ export function GET() {
     "",
     `- [About ${site.name}](${site.url}/about/)`,
     `- [Contact and quote form](${site.url}/contact/)`,
+    `- [Size guide: coverall and pant-shirt size charts in inches](${site.url}/size-guide/)`,
     "",
   ];
   // S3 serves .txt without a charset, so spell the rupee sign as INR to keep the file ASCII-safe.

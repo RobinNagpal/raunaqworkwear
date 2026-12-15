@@ -33,6 +33,7 @@ export function Footer() {
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link href="/about/" className="hover:text-safety-500">About Us</Link></li>
             <li><Link href="/products/" className="hover:text-safety-500">All Products</Link></li>
+            <li><Link href="/size-guide/" className="hover:text-safety-500">Size Guide</Link></li>
             <li><Link href="/contact/" className="hover:text-safety-500">Contact & Bulk Orders</Link></li>
             <li>
               <a href={site.indiamartUrl} className="hover:text-safety-500" target="_blank" rel="noopener noreferrer">

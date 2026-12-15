@@ -6,8 +6,10 @@ import { ColourSwatches } from "@/components/ColourSwatches";
 import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { ImageGallery } from "@/components/ImageGallery";
 import { ProductGrid } from "@/components/ProductCard";
+import { SizeChart } from "@/components/SizeChart";
 import { categories, formatPrice, getCategory, getProduct } from "@/lib/catalog";
 import { site } from "@/lib/site";
+import { sizeChartsFor } from "@/lib/sizeCharts";
 
 export const dynamicParams = false;
 
@@ -103,6 +105,23 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
           )}
         </div>
       </div>
+
+      <section className="mt-16" aria-labelledby="size-chart">
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <h2 id="size-chart" className="text-2xl font-extrabold text-navy-900">Size chart</h2>
+          <Link href="/size-guide/" className="text-sm font-bold text-safety-600 hover:underline">
+            Full size guide →
+          </Link>
+        </div>
+        <p className="mt-1 text-sm text-slate-600">
+          Not sure of your size? Tell us your measurements when you order. Custom sizes can be made on order.
+        </p>
+        <div className="mt-5 space-y-10">
+          {sizeChartsFor(product).map((chart) => (
+            <SizeChart key={chart.id} chart={chart} />
+          ))}
+        </div>
+      </section>
 
       {related.length > 0 && (
         <section className="mt-16">

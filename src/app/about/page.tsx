@@ -79,7 +79,24 @@ export default function AboutPage() {
               send you our best price.
             </p>
           </div>
-          <aside className="lg:col-span-2">
+          <aside className="space-y-6 lg:col-span-2">
+            <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <Image
+                src="/images/company/harbans-lal-bansal.webp"
+                alt={`${site.ceo}, who leads ${site.name}`}
+                width={600}
+                height={724}
+                sizes="(min-width:1024px) 30vw, 100vw"
+                className="aspect-[4/3] w-full object-cover object-[50%_20%]"
+              />
+              <figcaption className="border-t-4 border-safety-500 p-5">
+                <p className="text-lg font-extrabold text-navy-900">{site.ceo}</p>
+                <p className="text-sm font-semibold text-safety-600">Leads {site.name}</p>
+                <p className="mt-2 text-sm leading-6 text-slate-600">
+                  {site.ceoBio.charAt(0).toUpperCase() + site.ceoBio.slice(1)}.
+                </p>
+              </figcaption>
+            </figure>
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
               <h2 className="text-lg font-extrabold text-navy-900">Factsheet</h2>
               <dl className="mt-4 space-y-3 text-sm">
