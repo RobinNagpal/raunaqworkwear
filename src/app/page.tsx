@@ -39,6 +39,12 @@ const features = [
   "Your company logo and colours on bulk orders",
 ];
 
+// Cover photo for a category card when its first product's photo would repeat another
+// card's (Industrial Uniforms and Safety Dangri Suits both start with the same orange suit).
+const categoryCover: Record<string, string> = {
+  "safety-dangri-suit": "/images/products/khaki-indian-oil-dangri-boiler-suit-uniform-manufacturer-1.webp",
+};
+
 // Short names and logos for the public-sector clients in site.psuClients. The owner
 // confirmed in December 2026 that the company has permission to show these logos.
 // Logo files are from Wikipedia (public/images/psu/).
@@ -54,7 +60,6 @@ const psu: Record<string, { short: string; logo: string }> = {
 // Photos from the owner, December 2026 (public/images/dispatch/).
 const dispatchPhotos = [
   { src: "/images/dispatch/packed-bale-1.webp", width: 676, alt: "A bulk order packed in a white woven sack, strapped for transport", caption: "A bulk order, packed and strapped" },
-  { src: "/images/dispatch/packed-bale-2.webp", width: 676, alt: "Packed bale of uniforms on the factory floor, ready for dispatch", caption: "Ready for dispatch" },
   { src: "/images/dispatch/packed-bale-3.webp", width: 676, alt: "Strapped bale of workwear next to more packed orders", caption: "Strapped tight for the journey" },
   { src: "/images/dispatch/woven-label.webp", width: 900, alt: "Red Safeguard Workwear woven label showing size XL, stitched inside a garment", caption: "Our woven Safeguard Workwear label" },
   { src: "/images/dispatch/label-rolls.webp", width: 674, alt: "Rolls of red Safeguard Workwear woven size labels in sizes L and M", caption: "Woven size labels, ready to stitch" },
@@ -216,9 +221,9 @@ export default function Home() {
               className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-safety-500 hover:shadow-lg"
             >
               <div className="relative aspect-[4/3] overflow-hidden bg-white">
-                {c.products[0]?.images[0] && (
+                {(categoryCover[c.slug] ?? c.products[0]?.images[0]) && (
                   <Image
-                    src={c.products[0].images[0]}
+                    src={categoryCover[c.slug] ?? c.products[0].images[0]}
                     alt=""
                     fill
                     sizes="(min-width: 1024px) 25vw, 50vw"
@@ -404,7 +409,7 @@ export default function Home() {
         title="Packed, labelled and ready to ship"
         intro="Bulk orders leave our unit in strapped woven sacks, each one marked for its buyer. Buyer details are hidden in these photos."
       >
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+        <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           {dispatchPhotos.map((p) => (
             <figure key={p.src} className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
               <Image
