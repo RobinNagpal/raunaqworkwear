@@ -38,6 +38,14 @@ const features = [
   "Your company logo and colours on bulk orders",
 ];
 
+// Short names for the public-sector clients in site.psuClients.
+const psuShort: Record<string, string> = {
+  "Indian Oil Corporation Limited": "IOCL",
+  "Hindustan Petroleum Corporation Limited": "HPCL",
+  "Damodar Valley Corporation": "DVC",
+  "National Highways Authority of India": "NHAI",
+};
+
 // "How ordering works" steps. No delivery times are promised here: they depend on the
 // order, and the owner has not given standard timelines.
 const orderSteps = [
@@ -119,6 +127,27 @@ export default function Home() {
             </div>
           ))}
         </dl>
+      </section>
+
+      {/* Public-sector clients. Names as text only: using their logos needs their permission. */}
+      <section className="bg-navy-900 text-white" aria-labelledby="psu-heading">
+        <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 py-8 sm:px-6 lg:flex-row lg:items-center lg:gap-10 lg:px-8">
+          <div className="shrink-0 lg:max-w-[14rem]">
+            <h2 id="psu-heading" className="text-lg font-bold leading-snug text-white">
+              <span className="block text-xs font-bold uppercase tracking-[0.2em] text-safety-500">Trusted vendor to</span>
+              Public-sector undertakings
+            </h2>
+            <p className="mt-1 text-xs leading-5 text-navy-200">Vendor registration details available on request.</p>
+          </div>
+          <ul className="grid flex-1 grid-cols-2 gap-3 lg:grid-cols-4">
+            {site.psuClients.map((name) => (
+              <li key={name} className="rounded-lg border border-white/10 bg-white/5 px-4 py-3">
+                <span className="block font-display text-2xl font-extrabold tracking-wide text-white">{psuShort[name] ?? name}</span>
+                <span className="block text-xs leading-5 text-navy-200">{name}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       {/* Shop by industry */}

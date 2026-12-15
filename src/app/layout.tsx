@@ -28,8 +28,18 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: site.brand,
-    images: ["/images/company/manufacturing-unit.webp"],
+    // Preview shown when a link is shared on WhatsApp, LinkedIn, Facebook and so on.
+    // Product pages use their own product photo instead.
+    images: [
+      {
+        url: "/images/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: `${site.brand} by ${site.legalName}: Boiler Suits, Coveralls and Industrial Uniforms`,
+      },
+    ],
   },
+  twitter: { card: "summary_large_image" },
   icons: { icon: { url: "/images/company/sg-logo.svg", type: "image/svg+xml" } },
 };
 

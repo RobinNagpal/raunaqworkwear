@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { categories } from "@/lib/catalog";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { WhatsAppQR } from "@/components/WhatsAppQR";
 import { addressLine, site, telHref, whatsappHref } from "@/lib/site";
 
 export function Footer() {
@@ -77,6 +78,9 @@ export function Footer() {
               </p>
             )}
           </address>
+          <div className="mt-5">
+            <WhatsAppQR dark />
+          </div>
         </div>
       </div>
       <div className="border-t border-navy-800">
