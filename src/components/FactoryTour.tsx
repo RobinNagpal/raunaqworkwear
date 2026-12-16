@@ -1,10 +1,10 @@
 import { factoryVideos, factoryVideosJsonLd } from "@/lib/videos";
 
-// The two factory tour videos side by side. preload="none" means nothing is downloaded
+// The factory tour videos in a grid. preload="none" means nothing is downloaded
 // until a visitor presses play, so the page stays fast on mobile data.
 export function FactoryTour({ withJsonLd = false }: { withJsonLd?: boolean }) {
   return (
-    <div className="grid gap-6 md:grid-cols-2">
+    <div className={factoryVideos.length > 1 ? "grid gap-6 md:grid-cols-2 lg:grid-cols-3" : "mx-auto max-w-3xl"}>
       {withJsonLd && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(factoryVideosJsonLd) }} />
       )}

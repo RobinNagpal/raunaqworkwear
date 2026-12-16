@@ -1,6 +1,6 @@
 // Silent factory footage behind the home page hero, darkened so the headline stays readable.
-// public/videos/hero-loop.mp4 is a 13-second montage cut from the two factory tour videos:
-// the stitching floors, the cutting table and stacks of finished uniforms.
+// public/videos/hero-loop.mp4 is a 13-second montage: 3 seconds from the Unit 1 tour, then the
+// coverall and two-piece uniform floors of Unit 2.
 //
 // The <video> is written as raw HTML on purpose: React does not put the `muted` attribute
 // into server-rendered markup, and browsers only autoplay video that is muted from the

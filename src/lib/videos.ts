@@ -30,15 +30,25 @@ export const factoryVideos: FactoryVideo[] = [
     published: "2026-12-15",
   },
   {
-    slug: "factory-unit-2",
-    title: "Factory tour: Unit 2",
+    slug: "unit-2-coveralls",
+    title: "Unit 2: coverall section",
     description:
-      "Cutting tables and rows of sewing machines making navy and green uniforms with reflective tape, through to stacks of finished uniforms.",
-    src: "/videos/factory-unit-2.mp4",
-    poster: "/videos/factory-unit-2.webp",
-    duration: "PT1M20S",
-    length: "1:20",
-    published: "2026-12-15",
+      "The cutting table and a long hall of sewing machines stitching coveralls with reflective tape.",
+    src: "/videos/unit-2-coveralls.mp4",
+    poster: "/videos/unit-2-coveralls.webp",
+    duration: "PT39S",
+    length: "0:39",
+    published: "2026-12-16",
+  },
+  {
+    slug: "unit-2-two-piece",
+    title: "Unit 2: two-piece uniform section",
+    description: "Tailors stitching shirts and trousers for two-piece work uniforms in Unit 2.",
+    src: "/videos/unit-2-two-piece.mp4",
+    poster: "/videos/unit-2-two-piece.webp",
+    duration: "PT34S",
+    length: "0:34",
+    published: "2026-12-16",
   },
 ];
 

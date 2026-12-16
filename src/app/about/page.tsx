@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { Unit2Gallery } from "@/components/Unit2Gallery";
 import { FactoryTour } from "@/components/FactoryTour";
 import { certificates } from "@/lib/certificates";
 import { PageHeader, Section } from "@/components/Section";
@@ -114,6 +115,14 @@ export default function AboutPage() {
 
       <Section eyebrow="Factory tour" title="Inside our two production units">
         <FactoryTour />
+      </Section>
+
+      <Section
+        eyebrow="Unit 2"
+        title="Inside Unit 2"
+        className="bg-slate-50"
+      >
+        <Unit2Gallery />
       </Section>
 
       <Section
