@@ -5,7 +5,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { MobileContactBar } from "@/components/MobileContactBar";
 import { allKeywords } from "@/lib/keywords";
-import { mapsHref, site } from "@/lib/site";
+import { geo, mapsHref, site } from "@/lib/site";
 import "./globals.css";
 
 // Display font for headings (h1–h3); body text keeps the system font. Downloaded at
@@ -64,6 +64,7 @@ const jsonLd = {
   aggregateRating: { "@type": "AggregateRating", ratingValue: site.rating.value, reviewCount: site.rating.count },
   // Other profiles of the same business, so search engines and AI assistants link them.
   sameAs: [site.indiamartUrl, site.tradeindiaUrl, site.justdialUrl],
+  geo: { "@type": "GeoCoordinates", ...geo },
   hasMap: mapsHref,
   areaServed: { "@type": "Country", name: "India" },
 };

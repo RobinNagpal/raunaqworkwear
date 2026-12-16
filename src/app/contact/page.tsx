@@ -4,7 +4,7 @@ import { QuoteForm } from "@/components/QuoteForm";
 import { PageHeader } from "@/components/Section";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { WhatsAppQR } from "@/components/WhatsAppQR";
-import { addressLine, mapsHref, site, telHref, whatsappHref } from "@/lib/site";
+import { addressLine, mapsEmbedSrc, mapsHref, site, telHref, whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -72,8 +72,8 @@ export default function ContactPage() {
           </div>
           <div className="overflow-hidden rounded-2xl border border-slate-200">
             <iframe
-              title="Map of Raman, Bathinda, Punjab"
-              src={`https://www.google.com/maps?q=${encodeURIComponent(`${addressLine}, ${site.address.country}`)}&output=embed`}
+              title={`Map showing ${site.legalName}, ${site.address.locality}, ${site.address.district}`}
+              src={mapsEmbedSrc}
               className="h-64 w-full"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

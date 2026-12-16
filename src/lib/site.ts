@@ -85,9 +85,11 @@ export const townLine = `${site.address.locality}, ${site.address.district}, ${s
 // The full postal address, wherever the address is shown.
 export const addressLine = `${site.address.street}, ${townLine}`;
 
-export const mapsHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-  `${site.name}, ${addressLine}, ${site.address.country}`,
-)}`;
+// The shop's exact position, from the owner's Google Maps pin (December 2026). Maps are
+// pinned to these coordinates because Google matches the address text to the wrong place.
+export const geo = { latitude: 29.960503, longitude: 74.96405 };
+export const mapsHref = `https://www.google.com/maps/search/?api=1&query=${geo.latitude},${geo.longitude}`;
+export const mapsEmbedSrc = `https://www.google.com/maps?q=${geo.latitude},${geo.longitude}&z=17&hl=en&output=embed`;
 
 export const phone = site.phones[0];
 

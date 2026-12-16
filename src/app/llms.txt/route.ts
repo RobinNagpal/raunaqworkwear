@@ -4,7 +4,7 @@ import { categories, formatPrice, productCount, productHref } from "@/lib/catalo
 import { faqs } from "@/lib/faq";
 import { keywordGroups } from "@/lib/keywords";
 import { regionCount, suppliedCount } from "@/lib/regions";
-import { addressLine, site } from "@/lib/site";
+import { addressLine, geo, mapsHref, site } from "@/lib/site";
 
 export const dynamic = "force-static";
 
@@ -15,6 +15,7 @@ export function GET() {
     `> ${site.description}`,
     "",
     `- Manufacturer: ${site.legalName}, ${addressLine}, ${site.address.country}`,
+    `- Location: ${geo.latitude}, ${geo.longitude} (${mapsHref})`,
     `- Brand: ${site.brand}`,
     `- Owner: ${site.owner}. Led by ${site.ceo}, ${site.ceoBio}`,
     `- Vendor to public-sector undertakings: ${site.psuClients.join(", ")}`,
