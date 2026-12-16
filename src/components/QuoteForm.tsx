@@ -10,7 +10,7 @@ type Status = "idle" | "sending" | "sent" | "error";
 // The site has no server. The form emails the enquiry through Web3Forms, or writes it
 // into a WhatsApp message that the visitor sends themselves.
 export function QuoteForm() {
-  const empty = { name: "", company: "", phone: "", product: categories[0]?.name ?? "", quantity: "", details: "" };
+  const empty = { name: "", company: "", phone: "", email: "", product: categories[0]?.name ?? "", quantity: "", details: "" };
   const [form, setForm] = useState(empty);
   const [status, setStatus] = useState<Status>("idle");
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
@@ -23,6 +23,7 @@ export function QuoteForm() {
     `Name: ${form.name}`,
     form.company && `Company: ${form.company}`,
     `Phone: ${form.phone}`,
+    form.email && `Email: ${form.email}`,
     `Product: ${form.product}`,
     `Quantity: ${form.quantity}`,
     form.details && `Details: ${form.details}`,
@@ -47,6 +48,9 @@ export function QuoteForm() {
           Name: form.name,
           Company: form.company,
           Phone: form.phone,
+          Email: form.email,
+          // Lets "Reply" in the sales inbox go straight to the buyer.
+          ...(form.email ? { replyto: form.email } : {}),
           Product: form.product,
           Quantity: form.quantity,
           Details: form.details,
@@ -89,10 +93,14 @@ export function QuoteForm() {
         <input required type="tel" value={form.phone} onChange={set("phone")} className={input} />
       </label>
       <label className="text-sm font-semibold text-navy-900">
+        Email <span className="font-normal text-slate-500">(optional)</span>
+        <input type="email" value={form.email} onChange={set("email")} className={input} />
+      </label>
+      <label className="text-sm font-semibold text-navy-900">
         Quantity
         <input required value={form.quantity} onChange={set("quantity")} placeholder="e.g. 200 pieces" className={input} />
       </label>
-      <label className="text-sm font-semibold text-navy-900 sm:col-span-2">
+      <label className="text-sm font-semibold text-navy-900">
         Product
         <select value={form.product} onChange={set("product")} className={input}>
           {categories.map((c) => (

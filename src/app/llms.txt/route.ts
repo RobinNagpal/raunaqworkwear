@@ -22,6 +22,7 @@ export function GET() {
     `- Also serving almost all LPG bottling plants of ${site.lpgBottlers.join(", ")}`,
     `- Also serving major shipyards: ${site.shipyards.join(", ")}`,
     `- Phone and WhatsApp: ${site.phones.join(", ")} (WhatsApp on ${site.phones[0]})`,
+    `- Email: ${site.email}`,
     `- Quality: ${site.facts.iso}; GST ${site.facts.gstNumber}, registered ${site.facts.gstRegistered}; IEC ${site.facts.iec}; Udyam (MSME) ${site.facts.udyam}`,
     `- Buyer rating: ${site.rating.value.toFixed(1)}/5 from ${site.rating.count} ratings on IndiaMART (${site.indiamartUrl})`,
     `- Also listed on: IndiaMART (${site.indiamartUrl}) TradeIndia (${site.tradeindiaUrl}) and JustDial (${site.justdialUrl})`,

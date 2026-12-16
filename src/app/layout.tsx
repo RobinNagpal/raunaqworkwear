@@ -50,6 +50,7 @@ const jsonLd = {
   url: site.url,
   image: `${site.url}/images/company/manufacturing-unit.webp`,
   telephone: site.phones,
+  email: site.email,
   description: site.description,
   brand: { "@type": "Brand", name: site.brand },
   address: {
