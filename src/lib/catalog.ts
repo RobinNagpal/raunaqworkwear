@@ -26,8 +26,16 @@ export type Category = {
 // Tidies the punctuation of text copied from IndiaMART, which is typed by hand and
 // inconsistent: "No. Of pockets : 6", "pockets- 5", "flap... Could be", "Two way zipper".
 // Applied here rather than in catalog.json, so a re-import keeps the fixes.
+// Abbreviations and sizes that stay in capitals; any other word written in capitals in the
+// IndiaMART data ("HINDUSTAN PETROLEUM ... MANUFACTURER") is changed to normal case.
+const KEEP_CAPS = new Set(["BPCL", "HPCL", "IOCL", "ONGC", "NDRF", "NHAI", "NTPC", "SAIL", "GAIL", "XXXL", "XXXXL"]);
+
 export function tidy(text: string) {
   return text
+    .replace(/\b[A-Z]{4,}\b/g, (w) => (KEEP_CAPS.has(w) ? w : w.charAt(0) + w.slice(1).toLowerCase()))
+    .replace(/\bMens\b/g, "Men's")
+    .replace(/\b([Mm])ulticolor\b/g, "$1ulticolour")
+    .replace(/\b([Pp])olycotton\b/g, "$1oly-cotton")
     .replace(/\.{2,}\s*/g, ". ") // "flap... Could" -> "flap. Could"
     .replace(/\s+:\s*/g, ": ") // "pockets : 6" -> "pockets: 6"
     .replace(/\b(pockets?)\s*-\s*(\d)/gi, "$1: $2") // "pockets- 5" -> "pockets: 5"
@@ -50,6 +58,16 @@ export function tidy(text: string) {
     .replace(/^[a-z]/, (ch) => ch.toUpperCase());
 }
 
+// Product and category names are written in Title Case: every word starts with a capital
+// except short joining words ("Coverall dress for workers" -> "Coverall Dress for Workers").
+const SMALL_WORDS = new Set(["a", "an", "and", "for", "in", "of", "on", "or", "the", "to", "with", "by"]);
+function titleCase(text: string) {
+  return tidy(text).replace(/(^|[\s(-])([A-Za-z][\w']*)/g, (m, pre: string, w: string, i: number) => {
+    if (i > 0 && SMALL_WORDS.has(w.toLowerCase())) return pre + w.toLowerCase();
+    return pre + w.charAt(0).toUpperCase() + w.slice(1);
+  });
+}
+
 // Corrections to spec values that are wrong in the IndiaMART listing, by product slug.
 const SPEC_FIXES: Record<string, Record<string, string>> = {
   // The listing says Orange; the HPCL suit in its photos is red.
@@ -61,11 +79,11 @@ const SPEC_FIXES: Record<string, Record<string, string>> = {
 // it has with one "Brand" row at the top of the specifications.
 export const categories = (data as unknown as Category[]).map((c) => ({
   ...c,
-  name: tidy(c.name),
+  name: titleCase(c.name),
   description: tidy(c.description),
   products: c.products.map((p) => ({
     ...p,
-    name: tidy(p.name),
+    name: titleCase(p.name),
     features: p.features.map(tidy),
     images: [...p.images, ...((extraPhotos as Record<string, string[]>)[`${c.slug}/${p.slug}`] ?? [])],
     specs: [

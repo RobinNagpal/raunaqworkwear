@@ -31,9 +31,9 @@ export const factoryVideos: FactoryVideo[] = [
   },
   {
     slug: "unit-2-coveralls",
-    title: "Unit 2: coverall section",
+    title: "Unit 2: Coverall section",
     description:
-      "The cutting table and a long hall of sewing machines stitching coveralls with reflective tape.",
+      "The cutting table and a long hall of sewing machines stitching Coveralls with reflective tape.",
     src: "/videos/unit-2-coveralls.mp4",
     poster: "/videos/unit-2-coveralls.webp",
     duration: "PT39S",

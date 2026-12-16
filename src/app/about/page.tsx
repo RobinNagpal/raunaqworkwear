@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Unit2Gallery } from "@/components/Unit2Gallery";
+import { UnitGallery, units } from "@/components/UnitGallery";
 import { FactoryTour } from "@/components/FactoryTour";
 import { certificates } from "@/lib/certificates";
 import { PageHeader, Section } from "@/components/Section";
@@ -29,10 +29,12 @@ const factsheet: [string, string][] = [
 ];
 
 const gallery = [
-  { src: "/images/company/manufacturing-unit.webp", alt: "Manufacturing unit", w: 1000, h: 750 },
-  { src: "/images/company/machinery.webp", alt: "Our machinery", w: 635, h: 1000 },
-  { src: "/images/company/signboard.webp", alt: "Raunaq Traders shop front and sign board", w: 622, h: 889 },
-  { src: "/images/company/iso-certificate.webp", alt: "ISO 9001:2015 certificate", w: 706, h: 1000 },
+  { src: "/images/company/manufacturing-unit.webp", alt: "Manufacturing unit: the Unit 1 stitching floor", fit: "object-cover" },
+  { src: "/images/unit-2/coverall-section-3.webp", alt: "Unit 2: the Coverall section", fit: "object-cover" },
+  { src: "/images/company/machinery.webp", alt: "Our machinery: straight-knife cutting machine", fit: "object-cover" },
+  { src: "/images/unit-2/two-piece-section-1.webp", alt: "Our machinery: industrial lockstitch sewing machines", fit: "object-cover" },
+  { src: "/images/company/signboard.webp", alt: "Raunaq Traders shop front and sign board", fit: "object-cover object-top" },
+  { src: "/images/company/iso-certificate.webp", alt: "ISO 9001:2015 certificate", fit: "object-contain p-3" },
 ];
 
 export default function AboutPage() {
@@ -52,7 +54,7 @@ export default function AboutPage() {
             </p>
             <p>
               The business is owned by {site.owner} and led by {site.ceo}, {site.ceoBio}.{" "}
-              {site.facts.employees.replace(" People", " people")} work with us across our two production units,
+              {site.facts.employees} work with us across our two production units,
               cutting, stitching, finishing and checking every garment before it leaves.
             </p>
             <p>
@@ -117,12 +119,12 @@ export default function AboutPage() {
         <FactoryTour />
       </Section>
 
-      <Section
-        eyebrow="Unit 2"
-        title="Inside Unit 2"
-        className="bg-slate-50"
-      >
-        <Unit2Gallery />
+      <Section eyebrow="Unit 1" title="Inside Unit 1" className="bg-slate-50">
+        <UnitGallery unit={units.unit1} />
+      </Section>
+
+      <Section eyebrow="Unit 2" title="Inside Unit 2">
+        <UnitGallery unit={units.unit2} />
       </Section>
 
       <Section
@@ -163,11 +165,11 @@ export default function AboutPage() {
       </Section>
 
       <Section eyebrow="Infrastructure" title="Our factory and certification" className="bg-slate-50">
-        <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-4 lg:grid-cols-3">
           {gallery.map((g) => (
             <figure key={g.src} className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-              <div className="relative aspect-[3/4]">
-                <Image src={g.src} alt={g.alt} fill sizes="(min-width:1024px) 25vw, 50vw" className="object-cover" />
+              <div className="relative aspect-[4/3]">
+                <Image src={g.src} alt={g.alt} fill sizes="(min-width:1024px) 33vw, 50vw" className={g.fit} />
               </div>
               <figcaption className="px-3 py-2 text-sm font-semibold text-navy-900">{g.alt}</figcaption>
             </figure>

@@ -26,7 +26,7 @@ export const faqs: { q: string; a: string }[] = [
   },
   {
     q: "What is the minimum order quantity?",
-    a: `${onePieceCount} of the ${productCount} products can be ordered from a single piece. Some products have a minimum of 10 to 50 pieces; each product page shows its minimum order quantity.`,
+    a: `Of our ${productCount} products, ${onePieceCount} can be ordered as a single piece. Some products have a minimum of 10 to 50 pieces; each product page shows its minimum order quantity.`,
   },
   {
     q: "Which fabrics are available?",

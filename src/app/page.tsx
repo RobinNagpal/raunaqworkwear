@@ -27,7 +27,7 @@ const trust = [
   { value: `${site.rating.value.toFixed(1)}★`, label: `Rated by ${site.rating.count} buyers` },
   { value: `${productCount}+`, label: "Workwear products" },
   { value: "GST registered", label: `Since ${site.facts.gstRegistered}` },
-  { value: "Own factory", label: `${site.facts.employees.replace(" People", "")} staff in Punjab` },
+  { value: "Own factory", label: `${site.facts.employees.replace(" people", "")} staff in Punjab` },
 ];
 
 const features = [
@@ -331,7 +331,13 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-2 gap-4">
             <div className="relative col-span-2 aspect-[4/3] overflow-hidden rounded-2xl">
-              <Image src="/images/company/manufacturing-unit.webp" alt="Tailors stitching orange Boiler Suits in the Raunaq Traders manufacturing unit" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
+              <Image src="/images/company/manufacturing-unit.webp" alt="Rows of sewing machines on the Raunaq Traders stitching floor" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
+            </div>
+            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+              <Image src="/images/company/machinery.webp" alt="Straight-knife cutting machine on our cutting table" fill sizes="(min-width:1024px) 25vw, 50vw" className="object-cover" />
+            </div>
+            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+              <Image src="/images/unit-2/coverall-section-2.webp" alt="Coveralls with reflective tape being stitched" fill sizes="(min-width:1024px) 25vw, 50vw" className="object-cover" />
             </div>
           </div>
         </div>

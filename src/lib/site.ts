@@ -65,7 +65,7 @@ export const site = {
     natureOfBusiness: "Manufacturer",
     additionalBusiness: ["Works Contract", "Retail Business", "Wholesale Business", "Supplier of Services"],
     legalStatus: "Proprietorship",
-    employees: "Around 60 People", // confirmed by the owner, December 2026
+    employees: "Around 60 people", // confirmed by the owner, December 2026
     gstNumber: "03ADQPB6566K1ZA",
     gstRegistered: "2018",
     iec: "ADQPB6566K",
