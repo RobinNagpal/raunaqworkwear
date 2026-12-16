@@ -35,6 +35,7 @@ export function Footer() {
             <li><Link href="/products/" className="hover:text-safety-500">All Products</Link></li>
             <li><Link href="/size-guide/" className="hover:text-safety-500">Size Guide</Link></li>
             <li><Link href="/locations/" className="hover:text-safety-500">Locations We Serve</Link></li>
+            <li><Link href="/guides/" className="hover:text-safety-500">Buying Guides</Link></li>
             <li><Link href="/contact/" className="hover:text-safety-500">Contact & Bulk Orders</Link></li>
             <li>
               <a href={site.indiamartUrl} className="hover:text-safety-500" target="_blank" rel="noopener noreferrer">

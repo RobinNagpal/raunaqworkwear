@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { categories } from "@/lib/catalog";
+import { track } from "@/lib/analytics";
 import { mailHref, site, telHref, whatsappHref } from "@/lib/site";
 
 type Status = "idle" | "sending" | "sent" | "error";
@@ -59,6 +60,7 @@ export function QuoteForm() {
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.success) throw new Error(data.message || `HTTP ${res.status}`);
       setStatus("sent");
+      track("generate_lead", { method: "email", product: form.product });
       setForm(empty);
     } catch {
       setStatus("error");
@@ -72,6 +74,7 @@ export function QuoteForm() {
       const botcheck = (e.currentTarget.elements.namedItem("botcheck") as HTMLInputElement | null)?.checked ?? false;
       void sendEmail(botcheck);
     } else {
+      track("generate_lead", { method: wa ? "whatsapp" : "other", product: form.product });
       window.location.href = wa || mailHref(`Quote request: ${form.product}`, message) || telHref();
     }
   }

@@ -2,6 +2,7 @@
 // (https://llmstxt.org). Built from the same data as the pages, so it stays in step.
 import { categories, formatPrice, productCount, productHref } from "@/lib/catalog";
 import { faqs } from "@/lib/faq";
+import { guides } from "@/lib/guides";
 import { keywordGroups } from "@/lib/keywords";
 import { regionCount, suppliedCount } from "@/lib/regions";
 import { addressLine, geo, mapsHref, site } from "@/lib/site";
@@ -54,6 +55,7 @@ export function GET() {
     `- [Contact and quote form](${site.url}/contact/)`,
     `- [Size guide: coverall and pant-shirt size charts in inches](${site.url}/size-guide/)`,
     `- [Locations we serve: supplied to ${suppliedCount} of India's ${regionCount} states and union territories](${site.url}/locations/)`,
+    ...guides.map((g) => `- [Buying guide: ${g.title}](${site.url}/guides/${g.slug}/): ${g.summary}`),
     "",
   ];
   // S3 serves .txt without a charset, so spell the rupee sign as INR to keep the file ASCII-safe.
