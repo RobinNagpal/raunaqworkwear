@@ -55,6 +55,7 @@ export function GET() {
     `- [Contact and quote form](${site.url}/contact/)`,
     `- [Size guide: coverall and pant-shirt size charts in inches](${site.url}/size-guide/)`,
     `- [Locations we serve: supplied to ${suppliedCount} of India's ${regionCount} states and union territories](${site.url}/locations/)`,
+    `- [Export enquiries: OEM and private-label workwear for buyers outside India](${site.url}/export/)`,
     ...guides.map((g) => `- [Buying guide: ${g.title}](${site.url}/guides/${g.slug}/): ${g.summary}`),
     "",
   ];

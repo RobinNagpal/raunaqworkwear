@@ -245,6 +245,125 @@ export const guides: Guide[] = [
       { href: "/guides/how-to-choose-a-boiler-suit/", label: "How to choose a Boiler Suit" },
     ],
   },
+  {
+    slug: "cotton-vs-poly-cotton-workwear",
+    title: "Cotton or poly-cotton workwear: which should you choose?",
+    description:
+      "Cotton, poly-cotton and polyester Boiler Suits and uniforms compared: comfort in heat, durability, colour, washing, price and safety near heat.",
+    summary: "Comfort, durability, washing and safety: how the common workwear fabrics compare.",
+    sections: [
+      {
+        heading: "The three common fabrics",
+        body: [
+          {
+            list: [
+              "100% cotton: made from natural fibre, usually in a drill or twill weave. It breathes, absorbs sweat and feels soft against the skin.",
+              "Poly-cotton: a blend of polyester and cotton, for example 65:35 or 60:40. It is stronger for its weight, wrinkles less and keeps its colour longer.",
+              "Polyester: fully synthetic. It is the cheapest and dries fastest, but it does not breathe and can melt when it touches sparks or hot surfaces.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How they compare",
+        body: [
+          {
+            list: [
+              "Comfort in heat: cotton is the coolest, poly-cotton is in between, and polyester is the hottest. For outdoor work in an Indian summer, cotton is usually the best choice.",
+              "Durability: poly-cotton resists tearing and abrasion well for its weight. Cotton lasts well too if you choose a heavier fabric (210–240 GSM).",
+              "Colour and shape: poly-cotton and polyester fade and shrink less than cotton. Cotton suits look best if washed in cool water and not left in strong sun to dry.",
+              "Washing: all three can be machine-washed. Poly-cotton dries faster and needs less ironing than cotton.",
+              "Price: polyester costs least, then poly-cotton, then cotton of the same weight.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Safety near heat and sparks",
+        body: [
+          "Polyester and high-polyester blends can melt and stick to the skin if they catch a spark or touch a hot pipe. For welding, grinding and hot work, choose 100% cotton.",
+          "Ordinary cotton is still not flame-resistant. If your site permit asks for flame-resistant (FR) or arc-rated clothing, you need a certified FR fabric with a test certificate, whatever the fibre.",
+        ],
+      },
+      {
+        heading: "Which to choose",
+        body: [
+          {
+            list: [
+              "Refinery, plant and outdoor field crews in hot weather: 100% cotton, 210–240 GSM.",
+              "Workshops, factories, warehouses and housekeeping teams: poly-cotton, for easy care and longer-lasting colour.",
+              "Short-term or low-budget needs away from heat: polyester can work, but expect a hotter suit.",
+            ],
+          },
+          "Not sure? Order a single piece of each fabric first, have a few workers wear them for a week, and then decide on the bulk order.",
+        ],
+      },
+    ],
+    related: [
+      { href: "/products/", label: "All products, with a fabric filter" },
+      { href: "/products/poly-cotton-boiler-suit/", label: "Poly-cotton Boiler Suits" },
+      { href: "/guides/how-to-choose-a-boiler-suit/", label: "How to choose a Boiler Suit" },
+    ],
+  },
+  {
+    slug: "uniforms-with-company-logo",
+    title: "How to order uniforms with your company logo",
+    description:
+      "Embroidery or printing, logo size and position, the logo file to send, contrast colours and samples: how to order Boiler Suits and uniforms with your logo.",
+    summary: "Embroidery or print, logo size and position, the file to send, and approving a sample.",
+    sections: [
+      {
+        heading: "Embroidery or printing?",
+        body: [
+          {
+            list: [
+              "Embroidery: the logo is stitched into the fabric. It looks professional, lasts as long as the garment and does not peel in the wash. It suits most work uniforms and Boiler Suits.",
+              "Printing: the logo is printed onto the fabric. It suits large designs, such as a company name across the back, and logos with fine detail or many colours.",
+              "Many companies use both: a small embroidered logo on the chest and a large printed name on the back.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Where to put the logo",
+        body: [
+          {
+            list: [
+              "Left chest: the most common place for the company logo, usually about 3 to 4 inches wide.",
+              "Back: the company or contractor name in large letters, so workers can be identified from a distance.",
+              "Sleeve: a second logo, a client's name or a flag.",
+            ],
+          },
+          "If your client or work order says where the logo and name must go, send us that page or a photo of an existing uniform and we will match it.",
+        ],
+      },
+      {
+        heading: "What to send us",
+        body: [
+          {
+            list: [
+              "The logo file: a clear, high-resolution image (PDF, AI, CDR, SVG or a large PNG). A photo of a visiting card is usually too small.",
+              "The logo colours, if they must match exactly.",
+              "The size and position of each logo or name.",
+              "The garment, fabric, colour, reflective tape and quantity per size, as in our bulk order checklist.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Approve a sample first",
+        body: [
+          "Before bulk production, approve a sample piece with your logo. Check the logo size, colours and position on the actual garment, not just on a screen. Keep the approved sample to compare against the bulk delivery.",
+          "Logos are available on bulk orders. Tell us your quantity and we will confirm the price with the logo.",
+        ],
+      },
+    ],
+    related: [
+      { href: "/guides/bulk-uniform-order-checklist/", label: "Bulk uniform order checklist" },
+      { href: "/contact/", label: "Request a quote with your logo" },
+      { href: "/products/", label: "All products" },
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {

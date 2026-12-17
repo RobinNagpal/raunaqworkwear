@@ -37,6 +37,7 @@ export function Footer() {
             <li><Link href="/locations/" className="hover:text-safety-500">Locations We Serve</Link></li>
             <li><Link href="/guides/" className="hover:text-safety-500">Buying Guides</Link></li>
             <li><Link href="/contact/" className="hover:text-safety-500">Contact & Bulk Orders</Link></li>
+            <li><Link href="/export/" className="hover:text-safety-500">Export Enquiries</Link></li>
             <li>
               <a href={site.amazonStoreUrl} className="font-semibold text-[#FF9900] hover:underline" target="_blank" rel="noopener noreferrer">
                 Shop on Amazon.in
