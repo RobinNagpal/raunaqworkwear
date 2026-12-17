@@ -81,6 +81,9 @@ export const site = {
   indiamartUrl: "https://www.indiamart.com/raunaq-traders-punjab/",
   // The company's TradeIndia catalogue site, hosted by TradeIndia on the brand's own domain.
   tradeindiaUrl: "https://www.safeguardworkwear.com/",
+  // The company's Amazon.in storefront (seller store page, with Amazon's referral tag).
+  amazonStoreUrl:
+    "https://www.amazon.in/l/27943762031?me=A1HIKGSG5J6V1P&tag=ShopReferral_9c235a29-a20f-4467-abc3-7970eb42e5c3&ref=ls_srb_sn",
   justdialUrl: "https://www.justdial.com/Bhatinda/Raunaq-Traders-Opposite-Shiv-Photostat-Raman/9999PX164-X164-240413130410-M4U1_BZDET",
 } as const;
 

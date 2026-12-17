@@ -26,6 +26,7 @@ export function Analytics() {
             ? "email"
             : null;
       if (method) track("contact_click", { method, page: location.pathname });
+      else if (href.includes("amazon.in/")) track("amazon_click", { page: location.pathname });
     }
     document.addEventListener("click", onClick);
     return () => document.removeEventListener("click", onClick);
