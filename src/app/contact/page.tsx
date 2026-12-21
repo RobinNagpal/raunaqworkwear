@@ -3,6 +3,7 @@ import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { QuoteForm } from "@/components/QuoteForm";
 import { PageHeader } from "@/components/Section";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { GoogleQR } from "@/components/GoogleQR";
 import { WhatsAppQR } from "@/components/WhatsAppQR";
 import { addressLine, mapsEmbedSrc, mapsHref, site, telHref, whatsappHref } from "@/lib/site";
 
@@ -70,8 +71,9 @@ export default function ContactPage() {
             <div className="mt-6">
               <EnquiryButtons dark subject="Workwear enquiry" message={`Hello ${site.name}, I would like a quote for workwear.`} />
             </div>
-            <div className="mt-6">
+            <div className="mt-6 space-y-3">
               <WhatsAppQR dark />
+              <GoogleQR dark />
             </div>
           </div>
           <div className="overflow-hidden rounded-2xl border border-slate-200">
