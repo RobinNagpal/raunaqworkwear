@@ -92,11 +92,18 @@ export const townLine = `${site.address.locality}, ${site.address.district}, ${s
 // The full postal address, wherever the address is shown.
 export const addressLine = `${site.address.street}, ${townLine}`;
 
-// The shop's exact position, from the owner's Google Maps pin (December 2026). Maps are
-// pinned to these coordinates because Google matches the address text to the wrong place.
-export const geo = { latitude: 29.960503, longitude: 74.96405 };
-export const mapsHref = `https://www.google.com/maps/search/?api=1&query=${geo.latitude},${geo.longitude}`;
-export const mapsEmbedSrc = `https://www.google.com/maps?q=${geo.latitude},${geo.longitude}&z=17&hl=en&output=embed`;
+// The verified Google Business Profile (December 2026), found by its customer ID (cid), and its
+// pin. Links and the contact-page map open the listing itself, with its reviews and photos,
+// rather than a search on the address text, which Google matches to the wrong place.
+export const googleBusinessCid = "10676156469064265134";
+export const geo = { latitude: 29.960643, longitude: 74.9639084 };
+export const mapsHref = `https://maps.google.com/?cid=${googleBusinessCid}`;
+// Google's "Share > Embed a map" format, pointing at the listing by its place ID.
+const googlePlaceId = "0x3916d5809fad3153:0x942953be71106dae";
+export const mapsEmbedSrc =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1500" +
+  `!2d${geo.longitude}!3d${geo.latitude}!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1` +
+  `!3m3!1m2!1s${encodeURIComponent(googlePlaceId)}!2s${encodeURIComponent(site.name)}!5e0!3m2!1sen!2sin!4v1766300000000!5m2!1sen!2sin`;
 
 export const phone = site.phones[0];
 
