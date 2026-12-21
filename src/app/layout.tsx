@@ -41,7 +41,15 @@ export const metadata: Metadata = {
     ],
   },
   twitter: { card: "summary_large_image" },
-  icons: { icon: { url: "/images/company/sg-logo.svg", type: "image/svg+xml" } },
+  // The SG logo on a white disc, so it shows on dark browser tabs too. favicon.ico (16, 32 and
+  // 48 px) is for Google Search and older browsers, which also request /favicon.ico directly.
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+    ],
+    apple: { url: "/apple-touch-icon.png", sizes: "180x180" },
+  },
 };
 
 const jsonLd = {
