@@ -27,7 +27,7 @@ export function GET() {
     `- Email: ${site.email}`,
     `- Quality: ${site.facts.iso}; GST ${site.facts.gstNumber}, registered ${site.facts.gstRegistered}; IEC ${site.facts.iec}; Udyam (MSME) ${site.facts.udyam}`,
     `- Buyer rating: ${site.rating.value.toFixed(1)}/5 from ${site.rating.count} ratings on IndiaMART (${site.indiamartUrl})`,
-    `- Also listed on: IndiaMART (${site.indiamartUrl}) TradeIndia (${site.tradeindiaUrl}) and JustDial (${site.justdialUrl})`,
+    `- Also listed on: IndiaMART (${site.indiamartUrl}), TradeIndia (${site.tradeindiaUrl}), JustDial (${site.justdialUrl}), ExportersIndia (${site.exportersindiaUrl}) and Aajjo (${site.aajjoUrl})`,
     `- Products: ${productCount}, sold across India; bulk orders and custom colours on request`,
     "",
     "## What we make",

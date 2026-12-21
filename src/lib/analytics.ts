@@ -1,4 +1,4 @@
-// Sends an event to Google Analytics, if it is switched on (site.googleAnalyticsId).
+// Sends an event to Google Analytics, if it is switched on (site.googleTagIds).
 // Safe to call anywhere in the browser: it does nothing when Analytics is not loaded.
 type Gtag = (command: "event", name: string, params?: Record<string, string | number>) => void;
 

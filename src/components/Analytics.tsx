@@ -11,10 +11,11 @@ import { site } from "@/lib/site";
 //   contact_click   a phone, WhatsApp or email link was clicked (method: phone | whatsapp | email)
 // Mark generate_lead and contact_click as "key events" in Analytics to count them as enquiries.
 export function Analytics() {
-  const id = site.googleAnalyticsId;
+  const ids = site.googleTagIds;
+  const on = ids.length > 0;
 
   useEffect(() => {
-    if (!id) return;
+    if (!on) return;
     function onClick(e: MouseEvent) {
       const a = (e.target as Element | null)?.closest?.("a");
       const href = a?.getAttribute("href") ?? "";
@@ -30,21 +31,26 @@ export function Analytics() {
     }
     document.addEventListener("click", onClick);
     return () => document.removeEventListener("click", onClick);
-  }, [id]);
+  }, [on]);
 
-  if (!id) return null;
+  if (!on) return null;
   // A "GTM-" Google tag carries its own Analytics settings (page views included), so it only
-  // needs loading. A plain "G-" ID is set up here with gtag('config').
-  const isContainer = id.startsWith("GTM-");
-  const src = isContainer
-    ? `https://www.googletagmanager.com/gtm.js?id=${id}`
-    : `https://www.googletagmanager.com/gtag/js?id=${id}`;
+  // needs loading. Plain "G-" IDs are set up here with gtag('config'), and share one gtag.js.
+  const containers = ids.filter((id) => id.startsWith("GTM-"));
+  const measurementIds = ids.filter((id) => !id.startsWith("GTM-"));
+  const configs = measurementIds.map((id) => `gtag('config','${id}');`).join("");
   return (
     <>
       <Script id="google-tag-init" strategy="afterInteractive">
-        {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());${isContainer ? "" : `gtag('config','${id}');`}`}
+        {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());${configs}`}
       </Script>
-      <Script src={src} strategy="afterInteractive" />
+      {/* gtag.js first: it must read the config commands before the GTM container loads. */}
+      {measurementIds.length > 0 && (
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${measurementIds[0]}`} strategy="afterInteractive" />
+      )}
+      {containers.map((id) => (
+        <Script key={id} src={`https://www.googletagmanager.com/gtm.js?id=${id}`} strategy="afterInteractive" />
+      ))}
     </>
   );
 }

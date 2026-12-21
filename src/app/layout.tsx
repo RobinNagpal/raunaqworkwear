@@ -64,7 +64,7 @@ const jsonLd = {
   },
   aggregateRating: { "@type": "AggregateRating", ratingValue: site.rating.value, reviewCount: site.rating.count },
   // Other profiles of the same business, so search engines and AI assistants link them.
-  sameAs: [site.indiamartUrl, site.tradeindiaUrl, site.justdialUrl, mapsHref],
+  sameAs: [site.indiamartUrl, site.tradeindiaUrl, site.justdialUrl, site.exportersindiaUrl, site.aajjoUrl, mapsHref],
   geo: { "@type": "GeoCoordinates", ...geo },
   hasMap: mapsHref,
   areaServed: { "@type": "Country", name: "India" },

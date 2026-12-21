@@ -58,6 +58,16 @@ export function Footer() {
                 Find us on JustDial
               </a>
             </li>
+            <li>
+              <a href={site.exportersindiaUrl} className="hover:text-safety-500" target="_blank" rel="noopener noreferrer">
+                Our ExportersIndia catalogue
+              </a>
+            </li>
+            <li>
+              <a href={site.aajjoUrl} className="hover:text-safety-500" target="_blank" rel="noopener noreferrer">
+                Our Aajjo store
+              </a>
+            </li>
           </ul>
         </div>
         <div>

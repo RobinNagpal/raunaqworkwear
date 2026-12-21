@@ -19,10 +19,11 @@ export const site = {
   // The quote form on /contact/ emails enquiries through Web3Forms (https://web3forms.com).
   // The access key decides which inbox they go to; it is safe to publish. Leave it empty
   // to turn emailing off: the form then offers only WhatsApp.
-  // Google tag for visitor tracking: either the "GTM-…" ID Google gives in its install snippet
-  // (it sends to Analytics property G-WNC0P8C708) or a plain "G-…" measurement ID.
-  // Empty turns visitor tracking off: no Google script is loaded.
-  googleAnalyticsId: "GTM-WMVF49LT",
+  // Google tags for visitor tracking. Each is either a "GTM-…" ID from Google's install snippet
+  // (GTM-WMVF49LT sends to Analytics property G-WNC0P8C708) or a plain "G-…" measurement ID
+  // (G-NCTEGHDMKE, added December 2026). Page views and events go to every tag listed.
+  // An empty list turns visitor tracking off: no Google script is loaded.
+  googleTagIds: ["GTM-WMVF49LT", "G-NCTEGHDMKE"] as string[],
   quoteForm: {
     web3formsKey: "13dfb266-4314-4875-99c3-49c95a20c7e5",
     subject: "Independent",
@@ -84,6 +85,10 @@ export const site = {
   // The company's Amazon.in storefront (seller store page, with Amazon's referral tag).
   amazonStoreUrl:
     "https://www.amazon.in/l/27943762031?me=A1HIKGSG5J6V1P&tag=ShopReferral_9c235a29-a20f-4467-abc3-7970eb42e5c3&ref=ls_srb_sn",
+  // The company's ExportersIndia catalogue.
+  exportersindiaUrl: "https://www.exportersindia.com/raunaqtraders/",
+  // The company's Aajjo store.
+  aajjoUrl: "https://www.aajjo.com/store/raunaq-traders",
   justdialUrl: "https://www.justdial.com/Bhatinda/Raunaq-Traders-Opposite-Shiv-Photostat-Raman/9999PX164-X164-240413130410-M4U1_BZDET",
 } as const;
 
