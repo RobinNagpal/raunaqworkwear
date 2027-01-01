@@ -23,6 +23,8 @@ jobs:
     if: vars.S3_BUCKET != ''
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # full history, so the sitemap can date each page by its last commit
       - uses: actions/setup-node@v7
         with:
           node-version: 24

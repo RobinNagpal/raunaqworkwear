@@ -131,3 +131,23 @@ export const featured = FEATURED.flatMap(([c, p]) => {
   const product = getProduct(c, p);
   return category && product ? [{ category, product }] : [];
 });
+
+// Up to four other products to link from a product page: the same category first, then the
+// rest of the catalogue. Each list starts just after the current product, so the links are
+// spread over every product instead of always pointing at the first few.
+const allProducts = categories.flatMap((category) => category.products.map((product) => ({ category, product })));
+
+export function relatedProducts(category: Category, product: Product, count = 4) {
+  const rotate = <T,>(list: T[], start: number) => [...list.slice(start), ...list.slice(0, start)];
+  const inCategory = category.products.findIndex((p) => p.slug === product.slug);
+  const picks = rotate(category.products, inCategory + 1)
+    .filter((p) => p.slug !== product.slug)
+    .slice(0, count)
+    .map((p) => ({ category, product: p }));
+  const overall = allProducts.findIndex((x) => x.category.slug === category.slug && x.product.slug === product.slug);
+  for (const x of rotate(allProducts, overall + 1)) {
+    if (picks.length >= count) break;
+    if (x.category.slug !== category.slug) picks.push(x);
+  }
+  return picks;
+}

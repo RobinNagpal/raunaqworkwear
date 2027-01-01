@@ -7,7 +7,7 @@ import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { ImageGallery } from "@/components/ImageGallery";
 import { ProductGrid } from "@/components/ProductCard";
 import { SizeChart } from "@/components/SizeChart";
-import { categories, formatPrice, getCategory, getProduct } from "@/lib/catalog";
+import { categories, formatPrice, getCategory, getProduct, relatedProducts } from "@/lib/catalog";
 import { site } from "@/lib/site";
 import { sizeChartsFor } from "@/lib/sizeCharts";
 
@@ -34,7 +34,8 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
   const product = getProduct(categorySlug, productSlug);
   if (!category || !product) notFound();
 
-  const related = category.products.filter((p) => p.slug !== product.slug).slice(0, 4);
+  const related = relatedProducts(category, product);
+  const sameCategory = related.every((r) => r.category.slug === category.slug);
   const message = `Hello ${site.name}, I would like a quote for "${product.name}". Quantity: , Sizes: `;
   const jsonLd = {
     "@context": "https://schema.org",
@@ -125,8 +126,8 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
 
       {related.length > 0 && (
         <section className="mt-16">
-          <h2 className="mb-5 text-2xl font-extrabold text-navy-900">More {category.name}</h2>
-          <ProductGrid items={related.map((p) => ({ category, product: p }))} />
+          <h2 className="mb-5 text-2xl font-extrabold text-navy-900">{sameCategory ? `More ${category.name}` : "Related products"}</h2>
+          <ProductGrid items={related} />
         </section>
       )}
     </div>
