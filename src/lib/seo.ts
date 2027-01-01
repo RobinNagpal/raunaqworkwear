@@ -31,7 +31,7 @@ export const categorySeo: Record<string, { title: string; h1?: string; intro?: s
     title: "Boiler Suit Price List: Cotton & Industrial Boiler Suits for Men",
     h1: "Boiler Suit Price List",
     intro:
-      "Boiler suit prices in India, per piece, for every boiler suit we make: cotton and polycotton, one piece and two piece, with reflective tape. Sizes M to 5XL. We are a boiler suit manufacturer and supplier, so bulk orders get factory rates.",
+      "Boiler suit prices in India, per piece plus 5% GST, for every boiler suit we make: cotton and polycotton, one piece and two piece, with reflective tape. Sizes M to 5XL. We are a boiler suit manufacturer and supplier, so bulk orders get factory rates.",
     showAllBoilerSuits: true,
   },
   "safety-dangri-suit": { title: "Dangri Suit & Dangri Dress for Men and Workers" },
@@ -125,3 +125,10 @@ export function keywordsForProduct(productSlug: string, productName: string) {
   const words = [name, ...byName, ...(byName.length ? [] : [...pantShirt, ...uniformMakerWords])];
   return [...new Set(words)];
 }
+
+/** A buying guide linked from a product page, by product slug. */
+export const productGuides: Record<string, { href: string; label: string }> = {
+  "housekeeping-uniform": { href: "/guides/housekeeping-uniforms-for-contractors/", label: "Housekeeping uniforms for haulage and housekeeping contractors" },
+  "yellow-iocl-indian-oil-housekeeping-pant-shirt-boiler-suit-manufacturer": { href: "/guides/housekeeping-uniforms-for-contractors/", label: "Housekeeping uniforms for haulage and housekeeping contractors" },
+  "security-guard-uniform": { href: "/guides/security-guard-uniform-list/", label: "Security guard uniform list: what a full set includes" },
+};

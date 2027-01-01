@@ -8,7 +8,7 @@ import { ImageGallery } from "@/components/ImageGallery";
 import { ProductGrid } from "@/components/ProductCard";
 import { SizeChart } from "@/components/SizeChart";
 import { categories, formatPrice, getCategory, getProduct, relatedProducts } from "@/lib/catalog";
-import { extendedSizesLine, keywordsForProduct, productTitles } from "@/lib/seo";
+import { extendedSizesLine, keywordsForProduct, productGuides, productTitles } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { sizeChartsFor } from "@/lib/sizeCharts";
 
@@ -72,7 +72,20 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
           <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-navy-900">{product.name}</h1>
           <p className="mt-4 text-3xl font-extrabold text-navy-800">{formatPrice(product)}</p>
           {product.moq && <p className="mt-1 text-sm text-slate-500">Minimum order quantity: {product.moq}</p>}
-          <p className="mt-1 text-sm text-slate-500">Bulk and custom-branding prices on request.</p>
+          <p className="mt-1 text-sm text-slate-500">
+            Plus 5% GST. Bulk and custom-branding prices on request.{" "}
+            <Link href="/guides/boiler-suit-hsn-code-and-gst-rate/" className="font-semibold text-navy-900 underline-offset-2 hover:underline">
+              HSN code and GST rate
+            </Link>
+          </p>
+          {productGuides[product.slug] && (
+            <p className="mt-3 text-sm">
+              <span className="font-semibold text-slate-600">Buying guide: </span>
+              <Link href={productGuides[product.slug].href} className="font-bold text-safety-600 hover:underline">
+                {productGuides[product.slug].label} →
+              </Link>
+            </p>
+          )}
 
           <ColourSwatches product={product} />
 

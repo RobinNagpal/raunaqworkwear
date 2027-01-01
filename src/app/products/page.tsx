@@ -15,7 +15,7 @@ export default function ProductsPage() {
     <>
       <PageHeader
         title="Our Products"
-        intro={`${productCount} workwear products across ${categories.length} categories. Prices are per piece unless stated; bulk rates on request.`}
+        intro={`${productCount} workwear products across ${categories.length} categories. Prices are per piece unless stated, plus 5% GST; bulk rates on request.`}
       />
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
         <ProductFinder categories={categories} />

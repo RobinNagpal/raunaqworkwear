@@ -1,3 +1,4 @@
+import { formatPrice, getProduct } from "@/lib/catalog";
 import { site } from "@/lib/site";
 
 // Buying guides at /guides/<slug>/. Product facts here (fabrics, 180–240 GSM, 1- to 2-inch
@@ -13,6 +14,14 @@ export type Guide = {
   summary: string;
   sections: { heading: string; body: Block[] }[];
   related: { href: string; label: string }[];
+  /** <meta name="keywords"> for the guide, from Keyword Planner (India). */
+  keywords?: string[];
+};
+
+// Live catalogue price for a product, so a guide never quotes an old price.
+const priceOf = (category: string, product: string) => {
+  const p = getProduct(category, product);
+  return p ? formatPrice(p) : "price on request";
 };
 
 export const guides: Guide[] = [
@@ -148,7 +157,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "workwear-for-oil-and-gas-contractors",
-    title: "Workwear for refinery, LPG plant and oil and gas contractors",
+    title: "Workwear for IOCL, BPCL and HPCL contractors: refineries, LPG plants and terminals",
     description:
       "What contractors at refineries, LPG bottling plants and oil and gas sites should check when buying Boiler Suits, Coveralls and uniforms for their crews.",
     summary: "What to check when your crew works at a refinery, LPG plant or fuel site.",
@@ -362,6 +371,175 @@ export const guides: Guide[] = [
       { href: "/guides/bulk-uniform-order-checklist/", label: "Bulk uniform order checklist" },
       { href: "/contact/", label: "Request a quote with your logo" },
       { href: "/products/", label: "All products" },
+    ],
+  },
+  {
+    slug: "boiler-suit-hsn-code-and-gst-rate",
+    title: "Boiler Suit HSN code and GST rate",
+    description:
+      "HSN codes and the GST rate for Boiler Suits, Coveralls, Dangri Suits and pant-shirt uniforms in India, for purchase teams, tenders and GeM bids.",
+    summary: "The HSN codes and GST rate to put on a quotation, purchase order or tender for workwear.",
+    keywords: ["boiler suit hsn code", "cotton boiler suit gst rate", "coverall hsn code and gst rate", "boiler suit gst rate", "uniform hsn code", "hsn code 62113200"],
+    sections: [
+      {
+        heading: "GST rate: 5% on workwear up to ₹2,500 a piece",
+        body: [
+          "From 22 September 2025, readymade garments sold at up to ₹2,500 a piece carry 5% GST. Garments sold above ₹2,500 a piece carry 18%. Before that date the limit was ₹1,000, with 12% above it.",
+          "The limit is checked for each piece, on its sale value before GST, not on the total of the invoice. Every product in our catalogue is priced well below ₹2,500 a piece, so our Boiler Suits, Coveralls, Dangri Suits and uniforms carry 5% GST. The prices on this website are plus 5% GST.",
+        ],
+      },
+      {
+        heading: "HSN codes for workwear",
+        body: [
+          "Woven workwear is in chapter 62 of the HSN. The code depends on the garment and on the fibre that makes up most of the fabric's weight.",
+          {
+            list: [
+              "One-piece Boiler Suits, Coveralls and Dangri Suits (men's), cotton: 6211 32 00.",
+              "One-piece Boiler Suits, Coveralls and Dangri Suits (men's), polyester or poly-cotton with more polyester than cotton: 6211 33 00.",
+              "Shirts of a pant-shirt uniform (men's): 6205 20 00 for cotton, 6205 30 00 for man-made fibres.",
+              "Trousers of a pant-shirt uniform (men's): 6203 42 for cotton, 6203 43 for synthetic fibres.",
+            ],
+          },
+          "A 65:35 poly-cotton fabric is mostly polyester, so it is billed as man-made fibre. A 100% cotton drill is billed as cotton.",
+        ],
+      },
+      {
+        heading: "On tenders, GeM bids and purchase orders",
+        body: [
+          {
+            list: [
+              "Write the HSN code and the GST rate next to each item.",
+              "Say clearly whether your price includes GST or is plus GST.",
+              "Keep the same HSN code on the quotation, the purchase order and the supplier's invoice, so the input tax credit matches.",
+              "If one order has garments of different fabrics, list them as separate lines with their own HSN codes.",
+            ],
+          },
+          "This page is a general guide, not tax advice. Rates and codes can change, so check the latest GST rate notification or ask your chartered accountant before you file.",
+          "Ask us for a quotation with the HSN code and GST for each item in your order.",
+        ],
+      },
+    ],
+    related: [
+      { href: "/guides/bulk-uniform-order-checklist/", label: "Bulk uniform order checklist" },
+      { href: "/products/boiler-suit/", label: "Boiler suit price list" },
+      { href: "/contact/", label: "Ask for a GST quotation" },
+    ],
+  },
+  {
+    slug: "security-guard-uniform-list",
+    title: "Security guard uniform list: what a full set includes",
+    description:
+      "The items in a security guard uniform set, the fabric and colours to choose, and how many sets each guard needs, for security agencies and facility managers.",
+    summary: "The items in a full security guard uniform set, and how to order them for your agency.",
+    keywords: ["security guard uniform list", "security guard uniform set", "security guard uniform", "security uniforms", "security guard dress", "private security guard uniform"],
+    sections: [
+      {
+        heading: "What a security guard uniform set includes",
+        body: [
+          {
+            list: [
+              "Shirt: full or half sleeves, with shoulder straps (epaulettes) for rank and agency badges, and one or two chest pockets.",
+              "Trousers: a darker colour than the shirt, with belt loops and deep pockets.",
+              "Cap or beret, with the agency badge.",
+              "Belt, usually with a metal buckle carrying the agency name.",
+              "Shoulder flash or sleeve badge with the agency name, and a name plate.",
+              "Lanyard and whistle.",
+              "Black shoes and dark socks.",
+              "For winter and night duty: a jumper or jacket. For monsoon: a raincoat.",
+            ],
+          },
+          "We make the shirt and trousers. Ask us about the other items when you send your enquiry.",
+        ],
+      },
+      {
+        heading: "Rules to keep in mind",
+        body: [
+          "Under the Private Security Agencies (Regulation) Act, 2005, a private security guard's uniform must not look like the uniform of the police or the armed forces. Choose colours and badges that are clearly your agency's own, and check your state's rules and your client's contract.",
+          "Many client sites also set the colour, the badge position and whether guards at gates and car parks need reflective tape.",
+        ],
+      },
+      {
+        heading: "Fabric and colours",
+        body: [
+          "Poly viscose is the usual fabric for guard uniforms. It stays smart through a long shift, does not crease easily and keeps its colour through frequent washing.",
+          "Common combinations are a light shirt with dark navy or black trousers, or a full navy, grey or khaki set. Whatever you choose, keep the same shade for every batch, so old and new uniforms match.",
+        ],
+      },
+      {
+        heading: "How many sets to order",
+        body: [
+          {
+            list: [
+              "Give each guard at least two sets, so one can be washed while the other is worn.",
+              "Keep a few spare sets in the common sizes for new guards and replacements.",
+              "Make a size list for every site before you order. Our size chart shows the measurements for each size.",
+            ],
+          },
+          `Our security guard uniform is a poly viscose shirt and trousers set, in sizes S to XXL, at ${priceOf("security-uniform", "security-guard-uniform")}, with a minimum order of 10 sets. Bulk orders can carry your agency's name or logo.`,
+        ],
+      },
+    ],
+    related: [
+      { href: "/products/security-uniform/security-guard-uniform/", label: "Security guard uniform set" },
+      { href: "/size-guide/", label: "Size guide" },
+      { href: "/guides/uniforms-with-company-logo/", label: "Uniforms with your company logo" },
+    ],
+  },
+  {
+    slug: "housekeeping-uniforms-for-contractors",
+    title: "Housekeeping uniforms for haulage and housekeeping contractors",
+    description:
+      "Housekeeping uniforms for men and contractor crews at IOCL, BPCL and HPCL LPG plants, terminals and depots: fabric, colour, reflective tape, sizes and ordering.",
+    summary: "What housekeeping and haulage contractors at oil company plants should order for their crews.",
+    keywords: ["housekeeping uniform", "housekeeping uniform male", "uniform for housekeeping staff", "iocl housekeeping uniform", "haulage and housekeeping contractor uniform", "housekeeping dress male"],
+    sections: [
+      {
+        heading: "Who this is for",
+        body: [
+          "Oil companies award haulage and housekeeping contracts at LPG bottling plants, terminals and depots, many of them through GeM. The crews load and unload cylinders and keep the plant clean, and the contract usually asks the contractor to give every worker a uniform.",
+          "This guide is for those contractors, and for facility managers buying housekeeping uniforms for men at factories, warehouses and offices.",
+        ],
+      },
+      {
+        heading: "Check the contract first",
+        body: [
+          {
+            list: [
+              "The garment: pant-shirt or one-piece suit.",
+              "The colour, and whether the company's name or the contractor's name goes on the chest or back.",
+              "Reflective tape, for crews who work near trucks and on plant roads.",
+              "How many sets each worker gets, and when they must be handed over.",
+            ],
+          },
+          "Send these points to us with your enquiry, or a photo of the uniform the site uses, and we will quote for the same garment.",
+        ],
+      },
+      {
+        heading: "What works for plant housekeeping crews",
+        body: [
+          {
+            list: [
+              "Cotton drill fabric: cool in hot cylinder sheds and strong enough for loading work.",
+              "Plenty of pockets with flaps, so tools and phones do not fall out.",
+              "50 mm retro-reflective tape on the shoulders, so workers are seen by truck drivers.",
+              "Adjustable button cuffs, which stay out of the way when handling cylinders.",
+              "Sizes from M up to 5XL, with a few spares in the common sizes for workers who join mid-contract.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Our housekeeping uniforms",
+        body: [
+          `Our yellow IOCL housekeeping pant-shirt is made in cotton drill with six pockets, button cuffs, a pen pocket on the sleeve and 50 mm retro-reflective tape on the shoulders, at ${priceOf("industrial-uniform", "yellow-iocl-indian-oil-housekeeping-pant-shirt-boiler-suit-manufacturer")}. It can be made in other colours on order.`,
+          `We also make a general housekeeping uniform for staff at ${priceOf("industrial-uniform", "housekeeping-uniform")}, and supply almost all LPG bottling plants of ${site.lpgBottlers.join(", ")}.`,
+        ],
+      },
+    ],
+    related: [
+      { href: "/products/industrial-uniform/yellow-iocl-indian-oil-housekeeping-pant-shirt-boiler-suit-manufacturer/", label: "Yellow IOCL housekeeping pant-shirt" },
+      { href: "/products/industrial-uniform/housekeeping-uniform/", label: "Housekeeping uniform" },
+      { href: "/guides/workwear-for-oil-and-gas-contractors/", label: "Workwear for IOCL, BPCL and HPCL contractors" },
     ],
   },
 ];
