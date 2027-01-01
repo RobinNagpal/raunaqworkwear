@@ -8,7 +8,7 @@ import { ImageGallery } from "@/components/ImageGallery";
 import { ProductGrid } from "@/components/ProductCard";
 import { SizeChart } from "@/components/SizeChart";
 import { categories, formatPrice, getCategory, getProduct, relatedProducts } from "@/lib/catalog";
-import { extendedSizesLine, productTitles } from "@/lib/seo";
+import { extendedSizesLine, keywordsForProduct, productTitles } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { sizeChartsFor } from "@/lib/sizeCharts";
 
@@ -22,7 +22,9 @@ export async function generateMetadata({ params }: PageProps<"/products/[categor
   const { category, product } = await params;
   const p = getProduct(category, product);
   if (!p) return {};
+  const keywords = keywordsForProduct(p.slug, p.name);
   return {
+    keywords,
     title: productTitles[p.slug] ?? `${p.name} | ${site.brand}`,
     description: `${site.brand} ${p.name} — ${formatPrice(p)}. ${p.features.slice(0, 3).map((f) => `${f}.`).join(" ")}`,
     openGraph: { images: p.images.slice(0, 1) },

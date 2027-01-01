@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { BrandMark, ShieldIcon } from "@/components/Brand";
@@ -12,7 +13,10 @@ import { comparison } from "@/lib/comparison";
 import { industries } from "@/lib/industries";
 import { keywordGroups } from "@/lib/keywords";
 import { faqs } from "@/lib/faq";
+import { pageKeywordTags } from "@/lib/seo";
 import { reviews, site } from "@/lib/site";
+
+export const metadata: Metadata = { keywords: pageKeywordTags["/"] };
 
 const faqJsonLd = {
   "@context": "https://schema.org",

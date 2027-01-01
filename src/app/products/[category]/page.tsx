@@ -5,7 +5,7 @@ import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { ProductGrid } from "@/components/ProductCard";
 import { PageHeader } from "@/components/Section";
 import { categories, getCategory } from "@/lib/catalog";
-import { categorySeo } from "@/lib/seo";
+import { categoryKeywordTags, categorySeo } from "@/lib/seo";
 import { categoryKeywords } from "@/lib/keywords";
 
 export const dynamicParams = false;
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PageProps<"/products/[categor
   const category = getCategory((await params).category);
   if (!category) return {};
   // Categories without their own keyword group keep the site-wide keywords from the layout.
-  const keywords = categoryKeywords(category.slug);
+  const keywords = categoryKeywordTags[category.slug] ?? categoryKeywords(category.slug);
   const seo = categorySeo[category.slug];
   return { title: seo?.title ?? category.name, description: seo?.intro ?? category.description, ...(keywords && { keywords }) };
 }

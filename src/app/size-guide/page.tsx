@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageKeywordTags } from "@/lib/seo";
 import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { PageHeader, Section } from "@/components/Section";
 import { SizeChart } from "@/components/SizeChart";
@@ -6,6 +7,7 @@ import { site } from "@/lib/site";
 import { coverallChart, pantShirtChart } from "@/lib/sizeCharts";
 
 export const metadata: Metadata = {
+  keywords: pageKeywordTags["/size-guide/"],
   title: "Boiler Suit & Coverall Size Chart India (S to 5XL)",
   description: `${site.brand} size charts in inches for Boiler Suits, Coveralls, Dangri Suits and two-piece pant-shirt uniforms, sizes S to 5XL.`,
 };

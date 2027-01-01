@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageKeywordTags } from "@/lib/seo";
 import { EnquiryButtons } from "@/components/EnquiryButtons";
 import { IndiaMap } from "@/components/IndiaMap";
 import { indanePlants } from "@/lib/lpgPlants";
@@ -7,6 +8,7 @@ import { regionCount, suppliedCount, suppliedStates, suppliedTerritories } from 
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  keywords: pageKeywordTags["/locations/"],
   title: "Uniform Manufacturer in Punjab, Supplying All India",
   description: `${site.brand} workwear has been supplied to ${suppliedCount} of India's ${regionCount} states and union territories, including major refineries, LPG bottling plants and shipyards.`,
 };
