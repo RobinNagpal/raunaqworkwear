@@ -6,7 +6,6 @@ import { FactoryTour } from "@/components/FactoryTour";
 import { HeroVideo } from "@/components/HeroVideo";
 import { IndustryTabs } from "@/components/IndustryTabs";
 import { ProductGrid } from "@/components/ProductCard";
-import { QuoteForm } from "@/components/QuoteForm";
 import { Section } from "@/components/Section";
 import { categories, featured, productCount } from "@/lib/catalog";
 import { comparison } from "@/lib/comparison";
@@ -117,15 +116,25 @@ export default function Home() {
             </Link>
           </div>
 
-          {/* Quote form, so visitors can ask for a price without leaving the top of the page. */}
-          <div id="quote" className="scroll-mt-24 rounded-2xl bg-white p-6 text-navy-900 shadow-2xl sm:p-8">
-            <h2 className="text-2xl font-extrabold">Get a free quote</h2>
-            <p className="mt-1 text-sm text-slate-600">
-              Tell us the product, quantity and sizes. We&apos;ll send you our best price.
-            </p>
-            <div className="mt-6">
-              <QuoteForm />
-            </div>
+          {/* Two product photos in place of the quote form; each opens its product page. */}
+          <div className="grid grid-cols-2 gap-4">
+            {[
+              { href: "/products/industrial-uniform/orange-cotton-boiler-suit/", src: "/images/products/orange-cotton-boiler-suit-1.webp", w: 315, name: "Orange Cotton Boiler Suit" },
+              { href: "/products/poly-cotton-boiler-suit/dangri-dress-for-men/", src: "/images/products/dangri-dress-for-men-1.webp", w: 333, name: "Dangri Dress for Men" },
+            ].map((ph) => (
+              <Link key={ph.src} href={ph.href} className="group overflow-hidden rounded-2xl bg-white shadow-2xl">
+                <Image
+                  src={ph.src}
+                  alt={`${ph.name} by ${site.brand}`}
+                  width={ph.w}
+                  height={500}
+                  priority
+                  sizes="(min-width:1024px) 17rem, 50vw"
+                  className="aspect-[2/3] w-full object-contain transition group-hover:scale-105"
+                />
+                <p className="border-t-4 border-safety-500 px-3 py-2 text-sm font-bold text-navy-900">{ph.name} →</p>
+              </Link>
+            ))}
           </div>
         </div>
         <div className="hazard relative h-2" aria-hidden />
@@ -274,7 +283,7 @@ export default function Home() {
           ))}
         </ol>
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-          <a href="#quote" className="rounded-lg bg-safety-500 px-6 py-3 font-bold text-white transition hover:bg-safety-600">
+          <a href="/contact/" className="rounded-lg bg-safety-500 px-6 py-3 font-bold text-white transition hover:bg-safety-600">
             Start with a free quote
           </a>
           <p className="text-sm text-slate-500">Or call or WhatsApp us on {site.phones[0]}.</p>
@@ -477,7 +486,7 @@ export default function Home() {
             <h2 className="text-2xl font-extrabold text-white sm:text-3xl">Need uniforms for your team?</h2>
             <p className="mt-2 text-safety-50">Tell us the product, quantity and sizes — we&apos;ll send you the best quote.</p>
           </div>
-          <a href="#quote" className="rounded-lg bg-navy-900 px-6 py-3 font-bold text-white hover:bg-navy-800">
+          <a href="/contact/" className="rounded-lg bg-navy-900 px-6 py-3 font-bold text-white hover:bg-navy-800">
             Request a bulk quote
           </a>
         </div>
