@@ -6,15 +6,15 @@ import { site } from "@/lib/site";
 import { coverallChart, pantShirtChart } from "@/lib/sizeCharts";
 
 export const metadata: Metadata = {
-  title: "Size Guide",
-  description: `${site.brand} size charts in inches for Boiler Suits, Coveralls, Dangri Suits and two-piece pant-shirt uniforms, sizes S to 4XL.`,
+  title: "Boiler Suit & Coverall Size Chart India (S to 5XL)",
+  description: `${site.brand} size charts in inches for Boiler Suits, Coveralls, Dangri Suits and two-piece pant-shirt uniforms, sizes S to 5XL.`,
 };
 
 export default function SizeGuidePage() {
   return (
     <>
       <PageHeader
-        title="Size Guide"
+        title="Boiler Suit & Coverall Size Chart"
         intro="Our standard sizes, in inches. Every bulk order can also be made to your own measurements."
       />
       <Section eyebrow={coverallChart.title} title="One-piece suits" intro={`${coverallChart.appliesTo}.`}>
@@ -30,7 +30,7 @@ export default function SizeGuidePage() {
       </Section>
       <Section title="Need a different size?">
         <p className="max-w-2xl text-lg leading-8 text-slate-600">
-          Send us your team&apos;s sizes, or your own measurements, with your order.
+          Sizes go up to 5XL. Send us your team&apos;s sizes, or your own measurements, with your order.
         </p>
         <div className="mt-6">
           <EnquiryButtons subject="Size enquiry" message={`Hello ${site.name}, I have a question about sizes.`} />

@@ -21,7 +21,7 @@ const display = Barlow_Semi_Condensed({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.brand} by ${site.name} | Boiler Suits, Coveralls & Dangri Suits Manufacturer in India`,
+    default: `Boiler Suit Manufacturer & Supplier in India | Coveralls & Dangri Suits | ${site.brand}`,
     template: `%s | ${site.name}`,
   },
   description: site.description,

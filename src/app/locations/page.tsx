@@ -7,7 +7,7 @@ import { regionCount, suppliedCount, suppliedStates, suppliedTerritories } from 
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Locations We Serve",
+  title: "Uniform Manufacturer in Punjab, Supplying All India",
   description: `${site.brand} workwear has been supplied to ${suppliedCount} of India's ${regionCount} states and union territories, including major refineries, LPG bottling plants and shipyards.`,
 };
 
@@ -38,7 +38,7 @@ export default function LocationsPage() {
     <>
       <PageHeader
         title="Locations We Serve"
-        intro={`We have supplied workwear to buyers in ${suppliedCount} of India's ${regionCount} states and union territories, from our factory in Raman, Punjab.`}
+        intro={`We have supplied workwear to buyers in ${suppliedCount} of India's ${regionCount} states and union territories, from our factory in Raman, Punjab. As a uniform manufacturer in Punjab, we deliver to Ludhiana, Chandigarh, Bathinda, Delhi NCR, Haryana, Jaipur and the rest of Rajasthan, and all over India.`}
       />
 
       <Section eyebrow="Across India" title={`${suppliedCount} of ${regionCount} states and union territories`} intro={referenceLine}>

@@ -32,6 +32,8 @@ export const coverallChart: SizeChart = {
         // Not on the original chart: the owner asked for 4XL as XXXL + 2" chest and waist
         // (December 2026), and body length + 2".
         { size: "4XL", values: [54, 50, 64] },
+        // 5XL: the owner asked for 4XL + 2" in every measurement (January 2027).
+        { size: "5XL", values: [56, 52, 66] },
       ],
     },
   ],
@@ -54,6 +56,7 @@ export const pantShirtChart: SizeChart = {
         { size: "2XL", values: [44, 43, 25, 10] },
         { size: "3XL", values: [46, 45, 25, 10.5] },
         { size: "4XL", values: [48, 47, 26, 10.5] },
+        { size: "5XL", values: [50, 49, 27, 11] }, // 4XL + 2" chest and back; sleeve + 1" and cuff + 0.5" like the other sizes (owner, January 2027)
       ],
     },
     {
@@ -68,6 +71,7 @@ export const pantShirtChart: SizeChart = {
         { size: "2XL", values: [38, 42, 32.5, 30] },
         { size: "3XL", values: [40, 44, 33, 32] },
         { size: "4XL", values: [42, 44, 33, 34] },
+        { size: "5XL", values: [44, 46, 35, 36] }, // 4XL + 2" in every measurement (owner, January 2027)
       ],
     },
   ],

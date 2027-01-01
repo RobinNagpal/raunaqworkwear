@@ -8,6 +8,7 @@ import { ImageGallery } from "@/components/ImageGallery";
 import { ProductGrid } from "@/components/ProductCard";
 import { SizeChart } from "@/components/SizeChart";
 import { categories, formatPrice, getCategory, getProduct, relatedProducts } from "@/lib/catalog";
+import { extendedSizesLine, productTitles } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { sizeChartsFor } from "@/lib/sizeCharts";
 
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: PageProps<"/products/[categor
   const p = getProduct(category, product);
   if (!p) return {};
   return {
-    title: `${p.name} | ${site.brand}`,
+    title: productTitles[p.slug] ?? `${p.name} | ${site.brand}`,
     description: `${site.brand} ${p.name} — ${formatPrice(p)}. ${p.features.slice(0, 3).map((f) => `${f}.`).join(" ")}`,
     openGraph: { images: p.images.slice(0, 1) },
   };
@@ -115,7 +116,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
           </Link>
         </div>
         <p className="mt-1 text-sm text-slate-600">
-          Not sure of your size? Tell us your measurements when you order. Custom sizes can be made on order.
+          Not sure of your size? Tell us your measurements when you order. {extendedSizesLine} Custom sizes can be made on order.
         </p>
         <div className="mt-5 space-y-10">
           {sizeChartsFor(product).map((chart) => (
