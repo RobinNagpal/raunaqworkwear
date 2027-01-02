@@ -9,6 +9,7 @@ import { site } from "@/lib/site";
 // Besides page views it records the actions that matter to the business, as GA4 events:
 //   generate_lead   the quote form was sent (by email or WhatsApp)
 //   contact_click   a phone, WhatsApp or email link was clicked (method: phone | whatsapp | email)
+//                   and, with it, the Google Ads conversion ads_conversion_Contact_Us_1
 // Mark generate_lead and contact_click as "key events" in Analytics to count them as enquiries.
 export function Analytics() {
   const ids = site.googleTagIds;
@@ -26,7 +27,11 @@ export function Analytics() {
           : href.startsWith("mailto:")
             ? "email"
             : null;
-      if (method) track("contact_click", { method, page: location.pathname });
+      if (method) {
+        track("contact_click", { method, page: location.pathname });
+        // Google Ads conversion "Contact Us" (set up in the Google Ads account, sent via G-NCTEGHDMKE).
+        track("ads_conversion_Contact_Us_1", { method });
+      }
       else if (href.includes("amazon.in/")) track("amazon_click", { page: location.pathname });
     }
     document.addEventListener("click", onClick);
